@@ -13,7 +13,6 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 // the pitch detector reads ~85 ms of audio, so it hears a note about 30 ms after it starts;
 // a microphone adds its own delay on top, which the player sets in Soundcheck
 const DETECTOR_LAG_MS = 30;
-const TIER_NAMES = { 1: "High-quality checks", 2: "Medium-quality checks", 3: "Low-quality checks" };
 
 const state = {
   songs: [],
@@ -215,17 +214,17 @@ function renderSongGrid() {
   }
   const card = (s) => {
     const best = bestFor(s.slug, LEVEL);
-    return `<button class="song-card${s.slug === state.selected?.slug ? " selected" : ""}" data-slug="${s.slug}" aria-label="${esc(s.title)}, ${esc(s.artist || "")}">
+    // small tags on the cover: the songs whose lyrics follow the singer best, and English songs
+    // (or the name of a local collection)
+    const tags = [s.tier === 1 ? '<span class="card-tag hq">High quality</span>' : "", s.group ? `<span class="card-tag">${esc(s.group)}</span>` : ""].join("");
+    return `<button class="song-card${s.slug === state.selected?.slug ? " selected" : ""}" data-slug="${s.slug}" aria-label="${esc(s.title)}, ${esc(s.artist || "")}${s.tier === 1 ? ", high quality" : ""}${s.group ? `, ${esc(s.group)}` : ""}">
+      ${tags ? `<div class="card-tags">${tags}</div>` : ""}
       ${coverHtml(s)}
       <div class="meta"><div class="t">${esc(s.title)}</div><div class="sub-row"><span class="a">${esc(s.artist || "")}</span>${best ? `<span class="best-pts">Best ${bestText(best)}</span>` : ""}</div></div>
     </button>`;
   };
-  // songs are grouped by how closely their lyrics follow the singer; songs with a group of their own
-  // (local collections, e.g. "Rock Band") get their own section at the bottom, alphabetical
-  const head = (name, list) => (list.length ? `<h3 class="grid-head">${esc(name)}</h3>${list.map(card).join("")}` : "");
-  const named = [...new Set(shown.map((s) => s.group).filter(Boolean))];
-  g.innerHTML = [1, 2, 3].map((t) => head(TIER_NAMES[t], shown.filter((s) => !s.group && (s.tier || 2) === t))).join("")
-    + named.map((n) => head(n, shown.filter((s) => s.group === n).sort((a, b) => a.title.localeCompare(b.title)))).join("");
+  // one list, A to Z (quality and language are tags on each card)
+  g.innerHTML = [...shown].sort((a, b) => a.title.localeCompare(b.title)).map(card).join("");
   $$(".song-card", g).forEach((c) => c.addEventListener("click", async () => {
     // a second click (or tap) on the same card within 450 ms starts the song
     const now = performance.now(), again = lastCardClick.slug === c.dataset.slug && now - lastCardClick.t < 450;
