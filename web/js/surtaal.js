@@ -3177,8 +3177,11 @@ let lastCardClick = { slug: null, t: 0 };
 function completedScores() {
   const rows = [];
   for (const s of state.songs) {
-    const b = bestFor(s.slug, LEVEL);
-    if (b) rows.push({ slug: s.slug, title: s.title, artist: s.artist || "", b });
+    // the whole song and its 1-minute snippet each have their own best: both go on the list
+    for (const snip of [false, true]) {
+      const b = bestFor(s.slug, scoreLevel(snip));
+      if (b) rows.push({ slug: s.slug, snip, title: s.title, artist: s.artist || "", b });
+    }
   }
   // the Score first; old records from before the Score existed have only points, so they go last
   return rows.sort((x, y) => (y.b.pct ?? -1) - (x.b.pct ?? -1) || (y.b.score || 0) - (x.b.score || 0) || x.title.localeCompare(y.title));
@@ -3191,14 +3194,17 @@ const boldText = (t) => t.replace(/[A-Za-z0-9]/g, (ch) => {
   const c = ch.codePointAt(0);
   return String.fromCodePoint(c <= 57 ? 0x1d7ec + c - 48 : c <= 90 ? 0x1d5d4 + c - 65 : 0x1d5ee + c - 97);
 });
-function scoresText(rows, boldSlug = null) {
+const songCount = (rows) => new Set(rows.map((r) => r.slug)).size;
+// bold: the run just finished, { slug, snip } (the whole song or its snippet)
+function scoresText(rows, bold = null) {
   const lines = rows.map((r, i) => {
     const icon = MEDALS[i] || bandEmoji(r.b.pct);
     const diyas = r.b.diyas ? ` ${"🪔".repeat(r.b.diyas)}` : "";
-    const text = `${bestText(r.b)} · ${r.title}${r.artist ? ` (${r.artist})` : ""}`;
-    return `${icon} ${r.slug === boldSlug ? boldText(text) : text}${diyas}`;
+    const text = `${bestText(r.b)} · ${r.title}${r.artist ? ` (${r.artist})` : ""}${r.snip ? " · 1-min snippet" : ""}`;
+    return `${icon} ${bold && r.slug === bold.slug && r.snip === bold.snip ? boldText(text) : text}${diyas}`;
   });
-  return [`🎤 My Surtaal scores (${rows.length} song${rows.length === 1 ? "" : "s"})`, "", ...lines].join("\n");
+  const n = songCount(rows);
+  return [`🎤 My Surtaal scores (${n} song${n === 1 ? "" : "s"})`, "", ...lines].join("\n");
 }
 function updateCopyScores() { $("#btn-copy-scores").hidden = !completedScores().length; }
 async function copyText(text) {
@@ -3211,11 +3217,11 @@ async function copyText(text) {
   ta.remove();
   return ok;
 }
-async function shareScores(boldSlug = null) {
+async function shareScores(bold = null) {
   const rows = completedScores();
   if (!rows.length) return;
-  const ok = await copyText(scoresText(rows, boldSlug));
-  toast(ok ? `Copied your scores for ${rows.length} song${rows.length === 1 ? "" : "s"}. Paste them anywhere.` : "Could not copy here. Try another browser.");
+  const ok = await copyText(scoresText(rows, bold));
+  toast(ok ? `Copied your scores for ${songCount(rows)} song${songCount(rows) === 1 ? "" : "s"}. Paste them anywhere.` : "Could not copy here. Try another browser.");
 }
 $("#btn-copy-scores").addEventListener("click", () => shareScores());
 
@@ -3977,7 +3983,7 @@ function showResults(game) {
   // your scores so far, ready to paste, with this song in bold (after this run's best is saved)
   const share = $("#res-share");
   share.hidden = a.demo || !completedScores().length;
-  share.onclick = () => shareScores(slug);
+  share.onclick = () => shareScores({ slug: game.song.slug, snip: !!game.opts.snippet });
   const rp = $("#res-practice");
   if (rp) rp.onclick = () => launch(a.worst[0]?.i ?? firstSungLine());
 }
