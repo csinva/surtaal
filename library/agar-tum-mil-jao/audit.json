@@ -17,12 +17,24 @@
  "silent_words": [],
  "missing_lyrics": [
   {
+   "t0": 13.58,
+   "t1": 15.37
+  },
+  {
+   "t0": 19.09,
+   "t1": 23.92
+  },
+  {
    "t0": 86.54,
    "t1": 88.42
   },
   {
    "t0": 187.51,
    "t1": 194.43
+  },
+  {
+   "t0": 250.0,
+   "t1": 263.84
   }
  ],
  "lyric_coverage": 0.75,
@@ -36,7 +48,7 @@
   "flagged": [],
   "overruled": [
    {
-    "line": 55,
+    "line": 52,
     "t": 333.2,
     "off": -6.07,
     "text": "Zamaana chhod denge ham"
@@ -45,6 +57,7 @@
  },
  "verdict": "WARN",
  "reasons": [
-  "2 sung stretches without lyrics"
- ]
+  "5 sung stretches without lyrics"
+ ],
+ "tier": 1
 }

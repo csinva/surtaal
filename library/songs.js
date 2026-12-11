@@ -88,25 +88,25 @@ surtaalData("songs", [
   "tier": 1
  },
  {
-  "slug": "kal-ho-naa-ho",
-  "title": "Kal Ho Naa Ho",
-  "artist": "Sonu Nigam",
-  "film": "Kal Ho Naa Ho",
-  "duration": 322.79,
-  "tonic": 9,
-  "tonic_name": "A",
+  "slug": "kabhi-kabhi-mere-dil-mein",
+  "title": "Kabhi Kabhi Mere Dil Mein",
+  "artist": "Mukesh",
+  "film": "Kabhi Kabhie",
+  "duration": 330.0,
+  "tonic": 8,
+  "tonic_name": "G#",
   "mode": "minor",
   "range": [
-   41,
-   68
+   36,
+   80
   ],
-  "has_cover": true,
-  "lyrics_source": "lrclib:8966355, last line split",
-  "processed_at": "2026-12-09 16:12",
+  "has_cover": null,
+  "lyrics_source": "user",
+  "processed_at": "2026-12-11 17:35",
   "group": null,
-  "n_lines": 30,
-  "n_notes": 599,
-  "has_album": 1796755042,
+  "n_lines": 40,
+  "n_notes": 790,
+  "has_album": 1797018606,
   "tier": 1
  },
  {
@@ -198,6 +198,28 @@ surtaalData("songs", [
   "tier": 1
  },
  {
+  "slug": "rimjhim-gire-sawan",
+  "title": "Rimjhim Gire Sawan",
+  "artist": "Kishore Kumar",
+  "film": "Manzil",
+  "duration": 243.01,
+  "tonic": 2,
+  "tonic_name": "D",
+  "mode": "major",
+  "range": [
+   38,
+   68
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:7679655",
+  "processed_at": "2026-12-11 00:04",
+  "group": null,
+  "n_lines": 32,
+  "n_notes": 385,
+  "has_album": 1796962183,
+  "tier": 1
+ },
+ {
   "slug": "tera-ban-jaunga",
   "title": "Tera Ban Jaunga",
   "artist": "Akhil Sachdeva, Tulsi Kumar",
@@ -242,47 +264,47 @@ surtaalData("songs", [
   "tier": 1
  },
  {
-  "slug": "tum-se-hi",
-  "title": "Tum Se Hi",
-  "artist": "Mohit Chauhan",
-  "film": "Jab We Met",
-  "duration": 321.26,
-  "tonic": 10,
-  "tonic_name": "A#",
-  "mode": "minor",
+  "slug": "ye-kahan-aa-gaye-hum",
+  "title": "Ye Kahan Aa Gaye Hum",
+  "artist": "Lata Mangeshkar, Amitabh Bachchan",
+  "film": "Silsila",
+  "duration": 457.92,
+  "tonic": 3,
+  "tonic_name": "D#",
+  "mode": "major",
   "range": [
-   37,
-   81
+   36,
+   80
   ],
-  "has_cover": true,
-  "lyrics_source": "lrclib:34291699",
-  "processed_at": "2026-12-09 16:14",
+  "has_cover": null,
+  "lyrics_source": "lrclib:6583608",
+  "processed_at": "2026-12-11 17:32",
   "group": null,
-  "n_lines": 44,
-  "n_notes": 407,
-  "has_album": 1796755099,
+  "n_lines": 56,
+  "n_notes": 636,
+  "has_album": 1797018235,
   "tier": 1
  },
  {
-  "slug": "yeh-shaam-mastani",
-  "title": "Yeh Shaam Mastani",
-  "artist": "Kishore Kumar",
-  "film": "Kati Patang",
-  "duration": 276.41,
-  "tonic": 6,
-  "tonic_name": "F#",
+  "slug": "yeh-dil-tum-bin-kahin-lagta-nahin",
+  "title": "Yeh Dil Tum Bin Kahin Lagta Nahin",
+  "artist": "Lata Mangeshkar",
+  "film": "Izzat",
+  "duration": 370.0,
+  "tonic": 7,
+  "tonic_name": "G",
   "mode": "major",
   "range": [
-   40,
-   76
+   47,
+   79
   ],
-  "has_cover": true,
-  "lyrics_source": "lrclib:17762603",
-  "processed_at": "2026-12-09 16:14",
+  "has_cover": null,
+  "lyrics_source": "lrclib:4844238+retimed",
+  "processed_at": "2026-12-11 00:08",
   "group": null,
-  "n_lines": 25,
-  "n_notes": 542,
-  "has_album": 1796755105,
+  "n_lines": 60,
+  "n_notes": 1068,
+  "has_album": 1796961011,
   "tier": 1
  },
  {
@@ -396,24 +418,46 @@ surtaalData("songs", [
   "tier": 2
  },
  {
-  "slug": "breaking-free",
-  "title": "Breaking Free",
-  "artist": "Zac Efron",
-  "film": "High School Musical",
-  "duration": 215.18,
-  "tonic": 10,
-  "tonic_name": "A#",
+  "slug": "blitzkrieg-bop",
+  "title": "Blitzkrieg Bop",
+  "artist": "Ramones",
+  "film": "",
+  "duration": 134.47,
+  "tonic": 4,
+  "tonic_name": "E",
   "mode": "major",
   "range": [
-   36,
-   82
+   57,
+   77
   ],
   "has_cover": null,
-  "lyrics_source": "lrclib:30657146",
-  "processed_at": "2026-12-10 22:22",
+  "lyrics_source": "lrclib:17354928",
+  "processed_at": "2026-12-10 20:06",
   "group": "English",
-  "n_lines": 67,
-  "n_notes": 385,
+  "n_lines": 33,
+  "n_notes": 108,
+  "has_album": 1796951185,
+  "tier": 2
+ },
+ {
+  "slug": "brand-new-chanels",
+  "title": "Brand New Chanels",
+  "artist": "Slayyyter",
+  "film": "",
+  "duration": 239.12,
+  "tonic": 6,
+  "tonic_name": "F#",
+  "mode": "major",
+  "range": [
+   54,
+   81
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:37558709",
+  "processed_at": "2026-12-10 23:08",
+  "group": "English",
+  "n_lines": 49,
+  "n_notes": 354,
   "has_album": 0,
   "tier": 2
  },
@@ -484,6 +528,28 @@ surtaalData("songs", [
   "tier": 2
  },
  {
+  "slug": "dead-on-arrival",
+  "title": "Dead on Arrival",
+  "artist": "Fall Out Boy",
+  "film": "",
+  "duration": 194.62,
+  "tonic": 0,
+  "tonic_name": "C",
+  "mode": "major",
+  "range": [
+   48,
+   80
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:13466220",
+  "processed_at": "2026-12-10 22:36",
+  "group": "English",
+  "n_lines": 41,
+  "n_notes": 297,
+  "has_album": 1796952019,
+  "tier": 2
+ },
+ {
   "slug": "deewani-mastani",
   "title": "Deewani Mastani",
   "artist": "Shreya Ghoshal",
@@ -525,6 +591,28 @@ surtaalData("songs", [
   "n_lines": 44,
   "n_notes": 474,
   "has_album": 1796755037,
+  "tier": 2
+ },
+ {
+  "slug": "hume-tumse-pyar-kitna",
+  "title": "Hume Tumse Pyar Kitna",
+  "artist": "Kishore Kumar",
+  "film": "Kudrat",
+  "duration": 220.14,
+  "tonic": 10,
+  "tonic_name": "A#",
+  "mode": "minor",
+  "range": [
+   46,
+   66
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:1026042+retimed",
+  "processed_at": "2026-12-11 00:11",
+  "group": null,
+  "n_lines": 20,
+  "n_notes": 398,
+  "has_album": 1796962847,
   "tier": 2
  },
  {
@@ -594,6 +682,28 @@ surtaalData("songs", [
   "tier": 2
  },
  {
+  "slug": "kal-ho-naa-ho",
+  "title": "Kal Ho Naa Ho",
+  "artist": "Sonu Nigam",
+  "film": "Kal Ho Naa Ho",
+  "duration": 322.79,
+  "tonic": 9,
+  "tonic_name": "A",
+  "mode": "minor",
+  "range": [
+   41,
+   68
+  ],
+  "has_cover": true,
+  "lyrics_source": "lrclib:8966355, last line split",
+  "processed_at": "2026-12-09 16:12",
+  "group": null,
+  "n_lines": 30,
+  "n_notes": 599,
+  "has_album": 1796755042,
+  "tier": 2
+ },
+ {
   "slug": "kaun-tujhe",
   "title": "Kaun Tujhe",
   "artist": "Palak Muchhal",
@@ -613,6 +723,28 @@ surtaalData("songs", [
   "n_lines": 19,
   "n_notes": 495,
   "has_album": 1796755048,
+  "tier": 2
+ },
+ {
+  "slug": "khaike-paan-banaraswala",
+  "title": "Khaike Paan Banaraswala",
+  "artist": "Kishore Kumar",
+  "film": "Don",
+  "duration": 260.09,
+  "tonic": 8,
+  "tonic_name": "G#",
+  "mode": "major",
+  "range": [
+   49,
+   78
+  ],
+  "has_cover": null,
+  "lyrics_source": "user",
+  "processed_at": "2026-12-11 17:41",
+  "group": null,
+  "n_lines": 46,
+  "n_notes": 337,
+  "has_album": 1797018440,
   "tier": 2
  },
  {
@@ -660,6 +792,50 @@ surtaalData("songs", [
   "tier": 2
  },
  {
+  "slug": "love-is-an-open-door",
+  "title": "Love Is an Open Door",
+  "artist": "Kristen Bell",
+  "film": "Frozen",
+  "duration": 125.23,
+  "tonic": 4,
+  "tonic_name": "E",
+  "mode": "major",
+  "range": [
+   40,
+   77
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:30640030",
+  "processed_at": "2026-12-10 22:32",
+  "group": "English",
+  "n_lines": 50,
+  "n_notes": 278,
+  "has_album": 1796959919,
+  "tier": 2
+ },
+ {
+  "slug": "lute-koi-man-ka-nagar",
+  "title": "Lute Koi Man Ka Nagar",
+  "artist": "Lata Mangeshkar",
+  "film": "Abhimaan",
+  "duration": 237.69,
+  "tonic": 7,
+  "tonic_name": "G",
+  "mode": "minor",
+  "range": [
+   48,
+   76
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:6010746+retimed",
+  "processed_at": "2026-12-11 00:08",
+  "group": null,
+  "n_lines": 44,
+  "n_notes": 420,
+  "has_album": 1796963163,
+  "tier": 2
+ },
+ {
   "slug": "mera-joota-hai-japani",
   "title": "Mera Joota Hai Japani",
   "artist": "Mukesh",
@@ -679,6 +855,28 @@ surtaalData("songs", [
   "n_lines": 51,
   "n_notes": 462,
   "has_album": 1797018777,
+  "tier": 2
+ },
+ {
+  "slug": "mere-mehboob-qayamat-hogi",
+  "title": "Mere Mehboob Qayamat Hogi",
+  "artist": "Kishore Kumar",
+  "film": "Mr. X in Bombay",
+  "duration": 272.21,
+  "tonic": 8,
+  "tonic_name": "G#",
+  "mode": "minor",
+  "range": [
+   46,
+   68
+  ],
+  "has_cover": null,
+  "lyrics_source": "user",
+  "processed_at": "2026-12-11 17:32",
+  "group": null,
+  "n_lines": 36,
+  "n_notes": 601,
+  "has_album": 1797017911,
   "tier": 2
  },
  {
@@ -745,6 +943,28 @@ surtaalData("songs", [
   "n_lines": 59,
   "n_notes": 656,
   "has_album": 1797019467,
+  "tier": 2
+ },
+ {
+  "slug": "mississippi-queen",
+  "title": "Mississippi Queen",
+  "artist": "Mountain",
+  "film": "",
+  "duration": 150.93,
+  "tonic": 7,
+  "tonic_name": "G",
+  "mode": "minor",
+  "range": [
+   59,
+   84
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:4221199",
+  "processed_at": "2026-12-10 22:52",
+  "group": "English",
+  "n_lines": 26,
+  "n_notes": 152,
+  "has_album": 1796953586,
   "tier": 2
  },
  {
@@ -902,25 +1122,25 @@ surtaalData("songs", [
   "tier": 2
  },
  {
-  "slug": "rimjhim-gire-sawan",
-  "title": "Rimjhim Gire Sawan",
-  "artist": "Kishore Kumar",
-  "film": "Manzil",
-  "duration": 243.01,
-  "tonic": 2,
-  "tonic_name": "D",
+  "slug": "rahe-na-rahe-hum",
+  "title": "Rahe Na Rahe Hum",
+  "artist": "Lata Mangeshkar",
+  "film": "Mamta",
+  "duration": 162.4,
+  "tonic": 8,
+  "tonic_name": "G#",
   "mode": "major",
   "range": [
-   38,
-   68
+   49,
+   79
   ],
   "has_cover": null,
-  "lyrics_source": "lrclib:7679655",
-  "processed_at": "2026-12-11 00:04",
+  "lyrics_source": "lrclib:17120320+retimed",
+  "processed_at": "2026-12-11 00:09",
   "group": null,
-  "n_lines": 32,
-  "n_notes": 385,
-  "has_album": 1796962183,
+  "n_lines": 20,
+  "n_notes": 405,
+  "has_album": 1796960712,
   "tier": 2
  },
  {
@@ -968,28 +1188,6 @@ surtaalData("songs", [
   "tier": 2
  },
  {
-  "slug": "tu-shayar-hai-main-teri-shayari",
-  "title": "Tu Shayar Hai Main Teri Shayari",
-  "artist": "Alka Yagnik",
-  "film": "Saajan",
-  "duration": 361.69,
-  "tonic": 9,
-  "tonic_name": "A",
-  "mode": "minor",
-  "range": [
-   57,
-   85
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:15180858",
-  "processed_at": "2026-12-10 22:43",
-  "group": null,
-  "n_lines": 37,
-  "n_notes": 686,
-  "has_album": 1796960454,
-  "tier": 2
- },
- {
   "slug": "tujh-mein-rab-dikhta-hai",
   "title": "Tujh Mein Rab Dikhta Hai",
   "artist": "Roop Kumar Rathod",
@@ -1009,6 +1207,50 @@ surtaalData("songs", [
   "n_lines": 44,
   "n_notes": 675,
   "has_album": 1796755089,
+  "tier": 2
+ },
+ {
+  "slug": "tujhe-dekha-to",
+  "title": "Tujhe Dekha To",
+  "artist": "Lata Mangeshkar, Kumar Sanu",
+  "film": "Dilwale Dulhania Le Jayenge",
+  "duration": 279.49,
+  "tonic": 4,
+  "tonic_name": "E",
+  "mode": "minor",
+  "range": [
+   49,
+   79
+  ],
+  "has_cover": true,
+  "lyrics_source": "lrclib:28686858",
+  "processed_at": "2026-12-09 16:15",
+  "group": null,
+  "n_lines": 40,
+  "n_notes": 510,
+  "has_album": 1796755093,
+  "tier": 2
+ },
+ {
+  "slug": "tum-se-hi",
+  "title": "Tum Se Hi",
+  "artist": "Mohit Chauhan",
+  "film": "Jab We Met",
+  "duration": 321.26,
+  "tonic": 10,
+  "tonic_name": "A#",
+  "mode": "minor",
+  "range": [
+   37,
+   81
+  ],
+  "has_cover": true,
+  "lyrics_source": "lrclib:34291699",
+  "processed_at": "2026-12-09 16:14",
+  "group": null,
+  "n_lines": 44,
+  "n_notes": 407,
+  "has_album": 1796755099,
   "tier": 2
  },
  {
@@ -1034,6 +1276,28 @@ surtaalData("songs", [
   "tier": 2
  },
  {
+  "slug": "yeh-shaam-mastani",
+  "title": "Yeh Shaam Mastani",
+  "artist": "Kishore Kumar",
+  "film": "Kati Patang",
+  "duration": 276.41,
+  "tonic": 6,
+  "tonic_name": "F#",
+  "mode": "major",
+  "range": [
+   40,
+   76
+  ],
+  "has_cover": true,
+  "lyrics_source": "lrclib:17762603",
+  "processed_at": "2026-12-09 16:14",
+  "group": null,
+  "n_lines": 25,
+  "n_notes": 542,
+  "has_album": 1796755105,
+  "tier": 2
+ },
+ {
   "slug": "are-you-gonna-be-my-girl",
   "title": "Are You Gonna Be My Girl",
   "artist": "Jet",
@@ -1056,46 +1320,24 @@ surtaalData("songs", [
   "tier": 3
  },
  {
-  "slug": "blitzkrieg-bop",
-  "title": "Blitzkrieg Bop",
-  "artist": "Ramones",
-  "film": "",
-  "duration": 134.47,
-  "tonic": 4,
-  "tonic_name": "E",
+  "slug": "breaking-free",
+  "title": "Breaking Free",
+  "artist": "Zac Efron",
+  "film": "High School Musical",
+  "duration": 215.18,
+  "tonic": 10,
+  "tonic_name": "A#",
   "mode": "major",
   "range": [
-   57,
-   77
+   36,
+   82
   ],
   "has_cover": null,
-  "lyrics_source": "lrclib:17354928",
-  "processed_at": "2026-12-10 20:06",
+  "lyrics_source": "lrclib:30657146",
+  "processed_at": "2026-12-10 22:22",
   "group": "English",
-  "n_lines": 33,
-  "n_notes": 108,
-  "has_album": 1796951185,
-  "tier": 3
- },
- {
-  "slug": "brand-new-chanels",
-  "title": "Brand New Chanels",
-  "artist": "Slayyyter",
-  "film": "",
-  "duration": 239.12,
-  "tonic": 6,
-  "tonic_name": "F#",
-  "mode": "major",
-  "range": [
-   54,
-   81
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:37558709",
-  "processed_at": "2026-12-10 23:08",
-  "group": "English",
-  "n_lines": 49,
-  "n_notes": 354,
+  "n_lines": 67,
+  "n_notes": 385,
   "has_album": 0,
   "tier": 3
  },
@@ -1141,28 +1383,6 @@ surtaalData("songs", [
   "n_lines": 50,
   "n_notes": 432,
   "has_album": 1796951847,
-  "tier": 3
- },
- {
-  "slug": "dead-on-arrival",
-  "title": "Dead on Arrival",
-  "artist": "Fall Out Boy",
-  "film": "",
-  "duration": 194.62,
-  "tonic": 0,
-  "tonic_name": "C",
-  "mode": "major",
-  "range": [
-   48,
-   80
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:13466220",
-  "processed_at": "2026-12-10 22:36",
-  "group": "English",
-  "n_lines": 41,
-  "n_notes": 297,
-  "has_album": 1796952019,
   "tier": 3
  },
  {
@@ -1232,28 +1452,6 @@ surtaalData("songs", [
   "tier": 3
  },
  {
-  "slug": "hume-tumse-pyar-kitna",
-  "title": "Hume Tumse Pyar Kitna",
-  "artist": "Kishore Kumar",
-  "film": "Kudrat",
-  "duration": 220.14,
-  "tonic": 10,
-  "tonic_name": "A#",
-  "mode": "minor",
-  "range": [
-   46,
-   66
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:1026042+retimed",
-  "processed_at": "2026-12-11 00:11",
-  "group": null,
-  "n_lines": 20,
-  "n_notes": 398,
-  "has_album": 1796962847,
-  "tier": 3
- },
- {
   "slug": "i-think-im-paranoid",
   "title": "I Think I'm Paranoid",
   "artist": "Garbage",
@@ -1320,28 +1518,6 @@ surtaalData("songs", [
   "tier": 3
  },
  {
-  "slug": "kabhi-kabhi-mere-dil-mein",
-  "title": "Kabhi Kabhi Mere Dil Mein",
-  "artist": "Mukesh",
-  "film": "Kabhi Kabhie",
-  "duration": 330.0,
-  "tonic": 8,
-  "tonic_name": "G#",
-  "mode": "minor",
-  "range": [
-   36,
-   80
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:16703952",
-  "processed_at": "2026-12-11 14:51",
-  "group": null,
-  "n_lines": 40,
-  "n_notes": 790,
-  "has_album": 1797018606,
-  "tier": 3
- },
- {
   "slug": "kamli",
   "title": "Kamli",
   "artist": "Sunidhi Chauhan",
@@ -1364,94 +1540,6 @@ surtaalData("songs", [
   "tier": 3
  },
  {
-  "slug": "khaike-paan-banaraswala",
-  "title": "Khaike Paan Banaraswala",
-  "artist": "Kishore Kumar",
-  "film": "Don",
-  "duration": 260.09,
-  "tonic": 8,
-  "tonic_name": "G#",
-  "mode": "major",
-  "range": [
-   51,
-   69
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:16486612",
-  "processed_at": "2026-12-11 14:48",
-  "group": null,
-  "n_lines": 49,
-  "n_notes": 345,
-  "has_album": 1797018440,
-  "tier": 3
- },
- {
-  "slug": "love-is-an-open-door",
-  "title": "Love Is an Open Door",
-  "artist": "Kristen Bell",
-  "film": "Frozen",
-  "duration": 125.23,
-  "tonic": 4,
-  "tonic_name": "E",
-  "mode": "major",
-  "range": [
-   40,
-   77
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:30640030",
-  "processed_at": "2026-12-10 22:32",
-  "group": "English",
-  "n_lines": 50,
-  "n_notes": 278,
-  "has_album": 1796959919,
-  "tier": 3
- },
- {
-  "slug": "lute-koi-man-ka-nagar",
-  "title": "Lute Koi Man Ka Nagar",
-  "artist": "Lata Mangeshkar",
-  "film": "Abhimaan",
-  "duration": 237.69,
-  "tonic": 7,
-  "tonic_name": "G",
-  "mode": "minor",
-  "range": [
-   48,
-   76
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:6010746+retimed",
-  "processed_at": "2026-12-11 00:08",
-  "group": null,
-  "n_lines": 44,
-  "n_notes": 420,
-  "has_album": 1796963163,
-  "tier": 3
- },
- {
-  "slug": "mere-mehboob-qayamat-hogi",
-  "title": "Mere Mehboob Qayamat Hogi",
-  "artist": "Kishore Kumar",
-  "film": "Mr. X in Bombay",
-  "duration": 272.21,
-  "tonic": 8,
-  "tonic_name": "G#",
-  "mode": "minor",
-  "range": [
-   46,
-   68
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:27003260",
-  "processed_at": "2026-12-11 15:15",
-  "group": null,
-  "n_lines": 35,
-  "n_notes": 619,
-  "has_album": 1797017911,
-  "tier": 3
- },
- {
   "slug": "mere-naseeb-mein-tu-hai-ki-nahin",
   "title": "Mere Naseeb Mein Tu Hai Ki Nahin",
   "artist": "Lata Mangeshkar",
@@ -1471,50 +1559,6 @@ surtaalData("songs", [
   "n_lines": 67,
   "n_notes": 849,
   "has_album": 0,
-  "tier": 3
- },
- {
-  "slug": "mississippi-queen",
-  "title": "Mississippi Queen",
-  "artist": "Mountain",
-  "film": "",
-  "duration": 150.93,
-  "tonic": 7,
-  "tonic_name": "G",
-  "mode": "minor",
-  "range": [
-   59,
-   84
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:4221199",
-  "processed_at": "2026-12-10 22:52",
-  "group": "English",
-  "n_lines": 26,
-  "n_notes": 152,
-  "has_album": 1796953586,
-  "tier": 3
- },
- {
-  "slug": "rahe-na-rahe-hum",
-  "title": "Rahe Na Rahe Hum",
-  "artist": "Lata Mangeshkar",
-  "film": "Mamta",
-  "duration": 162.4,
-  "tonic": 8,
-  "tonic_name": "G#",
-  "mode": "major",
-  "range": [
-   49,
-   79
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:17120320+retimed",
-  "processed_at": "2026-12-11 00:09",
-  "group": null,
-  "n_lines": 20,
-  "n_notes": 405,
-  "has_album": 1796960712,
   "tier": 3
  },
  {
@@ -1628,69 +1672,25 @@ surtaalData("songs", [
   "tier": 3
  },
  {
-  "slug": "tujhe-dekha-to",
-  "title": "Tujhe Dekha To",
-  "artist": "Lata Mangeshkar, Kumar Sanu",
-  "film": "Dilwale Dulhania Le Jayenge",
-  "duration": 279.49,
-  "tonic": 4,
-  "tonic_name": "E",
+  "slug": "tu-shayar-hai-main-teri-shayari",
+  "title": "Tu Shayar Hai Main Teri Shayari",
+  "artist": "Alka Yagnik",
+  "film": "Saajan",
+  "duration": 361.69,
+  "tonic": 9,
+  "tonic_name": "A",
   "mode": "minor",
   "range": [
-   49,
-   79
-  ],
-  "has_cover": true,
-  "lyrics_source": "lrclib:28686858",
-  "processed_at": "2026-12-09 16:15",
-  "group": null,
-  "n_lines": 40,
-  "n_notes": 510,
-  "has_album": 1796755093,
-  "tier": 3
- },
- {
-  "slug": "ye-kahan-aa-gaye-hum",
-  "title": "Ye Kahan Aa Gaye Hum",
-  "artist": "Lata Mangeshkar, Amitabh Bachchan",
-  "film": "Silsila",
-  "duration": 457.92,
-  "tonic": 3,
-  "tonic_name": "D#",
-  "mode": "major",
-  "range": [
-   36,
-   80
+   57,
+   85
   ],
   "has_cover": null,
-  "lyrics_source": "lrclib:6583608",
-  "processed_at": "2026-12-11 15:10",
+  "lyrics_source": "lrclib:15180858",
+  "processed_at": "2026-12-10 22:43",
   "group": null,
-  "n_lines": 55,
-  "n_notes": 627,
-  "has_album": 1797018235,
-  "tier": 3
- },
- {
-  "slug": "yeh-dil-tum-bin-kahin-lagta-nahin",
-  "title": "Yeh Dil Tum Bin Kahin Lagta Nahin",
-  "artist": "Lata Mangeshkar",
-  "film": "Izzat",
-  "duration": 370.0,
-  "tonic": 7,
-  "tonic_name": "G",
-  "mode": "major",
-  "range": [
-   47,
-   79
-  ],
-  "has_cover": null,
-  "lyrics_source": "lrclib:4844238+retimed",
-  "processed_at": "2026-12-11 00:08",
-  "group": null,
-  "n_lines": 60,
-  "n_notes": 1068,
-  "has_album": 1796961011,
+  "n_lines": 37,
+  "n_notes": 686,
+  "has_album": 1796960454,
   "tier": 3
  },
  {

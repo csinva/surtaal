@@ -1066,7 +1066,9 @@ def analyse(out, meta, vocals, lyr=None, plain_lyrics=None, progress=None):
     # the word aligner is skipped, since in a song of repeated lines it can move one onto the wrong
     # repeat; the transcript snap below still fine-tunes them
     hand = HAND_TAG in ((lyr or {}).get("lrc") or "")
+    meta.pop("hand_timed", None)
     if hand:
+        meta["hand_timed"] = True   # (the song list grades these on the audit alone, see audit.song_tier)
         print("  hand-timed lyrics: keeping their line times", flush=True)
     if ALIGN["enabled"] and not hand and any(s.strip() for _, s in lyric_lines):
         try:

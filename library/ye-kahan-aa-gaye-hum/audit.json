@@ -39,10 +39,6 @@
   {
    "t0": 307.06,
    "t1": 309.22
-  },
-  {
-   "t0": 315.92,
-   "t1": 324.15
   }
  ],
  "lyric_coverage": 0.79,
@@ -74,17 +70,11 @@
   {
    "line": 25,
    "t": 197.33,
-   "gap": 0.39,
+   "gap": 0.4,
    "text": "Ki jabki mujhko bhi ye khabar hai"
   },
   {
-   "line": 41,
-   "t": 374.42,
-   "gap": 0.33,
-   "text": "Majboor ye haalaat idhar bhi hai, udhar bhi"
-  },
-  {
-   "line": 49,
+   "line": 50,
    "t": 406.24,
    "gap": 0.31,
    "text": "Ab dil mein yahi baat idhar bhi hai, udhar bhi"
@@ -100,8 +90,8 @@
  },
  "verdict": "FAIL",
  "reasons": [
-  "7 lines where lyric and note start apart",
-  "7 sung stretches without lyrics"
+  "6 lines where lyric and note start apart",
+  "6 sung stretches without lyrics"
  ],
- "tier": 3
+ "tier": 1
 }

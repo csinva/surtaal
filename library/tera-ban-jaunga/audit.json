@@ -35,7 +35,7 @@
  "lyric_coverage": 0.88,
  "notes": [
   {
-   "line": 35,
+   "line": 33,
    "t": 220.1,
    "gap": 0.27,
    "text": "Ishq mera tu beshak hai"
@@ -49,7 +49,7 @@
   "lines_checked": 27,
   "flagged": [
    {
-    "line": 28,
+    "line": 26,
     "t": 172.52,
     "off": 5.01,
     "text": "Main tera ban jaaunga, main tera ban jaaunga"
@@ -70,5 +70,6 @@
   "1 lines disagree with the speech model",
   "1 lines where lyric and note start apart",
   "2 sung stretches without lyrics"
- ]
+ ],
+ "tier": 1
 }

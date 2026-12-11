@@ -28,7 +28,12 @@
   "within_100ms": 1.0
  },
  "silent_words": [],
- "missing_lyrics": [],
+ "missing_lyrics": [
+  {
+   "t0": 89.43,
+   "t1": 95.93
+  }
+ ],
  "lyric_coverage": 0.75,
  "notes": [],
  "asr": {
@@ -39,7 +44,7 @@
   "lines_checked": 20,
   "flagged": [
    {
-    "line": 24,
+    "line": 22,
     "t": 224.16,
     "off": 39.44,
     "text": "Jo tum na ho..."
@@ -50,6 +55,8 @@
  "verdict": "WARN",
  "reasons": [
   "2 line starts off",
-  "1 lines disagree with the speech model"
- ]
+  "1 lines disagree with the speech model",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

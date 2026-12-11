@@ -15,11 +15,16 @@
   "within_100ms": 0.5
  },
  "silent_words": [],
- "missing_lyrics": [],
+ "missing_lyrics": [
+  {
+   "t0": 15.85,
+   "t1": 38.72
+  }
+ ],
  "lyric_coverage": 0.75,
  "notes": [
   {
-   "line": 15,
+   "line": 13,
    "t": 177.31,
    "gap": 0.88,
    "text": "Jaise keh rahi thi tum, mujhe baandh lo bandhan mein"
@@ -35,6 +40,8 @@
  },
  "verdict": "WARN",
  "reasons": [
-  "1 lines where lyric and note start apart"
- ]
+  "1 lines where lyric and note start apart",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 1
 }

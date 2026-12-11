@@ -1,7 +1,7 @@
 {
  "lines": {
   "Kabhi-kabhi mere dil mein khyaal aathaa hai": "Sometimes a thought comes to my heart",
-  "Ki zindagi teri zulfon kee narm chhaanv me guzar naa paati": "That had life passed in the soft shade of your tresses",
+  "Ki zindagi teri zulfon kee narm chhaanv me guzar naa paati, to shaadaab ho bhee sakati thi": "That had life passed in the soft shade of your tresses, it could have bloomed",
   "Ye ranj-o-gam kee syaahi jo dil pe chai hai": "This ink of grief and sorrow that has spread over my heart",
   "Teri nazar kee shuaa'on mein kho bhee sakati thi": "Could have been lost in the rays of your gaze",
   "Magar ye ho naa sakaa, aur ab ye aalam hai": "But that could not be, and now this is the state",
@@ -36,7 +36,7 @@
    "comes",
    ""
   ],
-  "Ki zindagi teri zulfon kee narm chhaanv me guzar naa paati": [
+  "Ki zindagi teri zulfon kee narm chhaanv me guzar naa paati, to shaadaab ho bhee sakati thi": [
    "That",
    "life,",
    "in your",
@@ -47,6 +47,12 @@
    "",
    "could pass",
    "",
+   "",
+   "then",
+   "flourishing",
+   "",
+   "",
+   "it could have been",
    ""
   ],
   "Ye ranj-o-gam kee syaahi jo dil pe chai hai": [

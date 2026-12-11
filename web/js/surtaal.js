@@ -1335,6 +1335,7 @@ class Game {
     this.initCrowd();
     this.running = false;
     this.practice = opts.practiceLine != null;
+    this.t0 = opts.from || 0;   // where the song (or the 1-minute snippet) starts
     this.setup();
   }
 
@@ -1439,7 +1440,7 @@ class Game {
     this.mic.resetLeak();
     if (this.practice) this.startPracticeLoop();
     else {
-      this.player.play(-lead, 0);
+      this.player.play(this.t0 - lead, 0);   // (a snippet starts part-way into the song)
       this.player.drone(this.tonic, lead);
       this.countdown(lead);
       this.recording = this.mic.startRecording();
@@ -1478,7 +1479,7 @@ class Game {
     if (this.practice) this.startPracticeLoop();
     else {
       const off = this.player.offset;
-      if (off < 0) this.player.play(off, 0.2);        // paused during the count-in
+      if (off < this.t0) this.player.play(off, 0.2);  // paused during the count-in
       else {
         // replay the last 2 s so you can find your place; scoring resumes where you paused
         this.freezeUntil = off;
@@ -1542,13 +1543,13 @@ class Game {
     this.lastEval = t;
     const frozen = t < this.freezeUntil;          // replaying after a pause
     if (frozen) dt = 0;
-    if (t > -0.5 && !frozen) this.trace.push({ t, m: user });
+    if (t > this.t0 - 0.5 && !frozen) this.trace.push({ t, m: user });
     if (this.trace.length > 90000) this.trace.splice(0, 10000);
 
     // speaker leak: learn during the count-in drone and instrumental gaps
-    if (t < -0.4 && !this.practice) this.mic.learnLeak();
+    if (t < this.t0 - 0.4 && !this.practice) this.mic.learnLeak();
     // (the count-in can be too soft or too bassy for small speakers, so keep checking after it)
-    if (!this.speakersHandled && t > 0 && !this.practice && !this.opts.demo) {
+    if (!this.speakersHandled && t > this.t0 && !this.practice && !this.opts.demo) {
       if (this.mic.leakK <= 0.05) this.speakersSince = null;
       else if (this.speakersSince == null) this.speakersSince = t;
       else if (t - this.speakersSince > 1.5 || t < this.speakersSince) {   // steady, not a blip
@@ -2538,7 +2539,8 @@ class Game {
     this.put("mehfil", Math.round(this.mehfil * 1000) / 10, (v) => { e.mehfil.style.transform = `translateX(${v - 100}%)`; });
     const acc = this.accuracy(), pct = acc == null ? null : Math.round(acc * 100);
     this.put("acc", pct, (v) => { e.acc.textContent = v == null ? "--" : `${v}`; e.acc.style.color = v == null ? "" : pctColor(v / 100); });
-    this.put("progress", Math.round(clamp(t / (this.player.duration || 1), 0, 1) * 1000) / 10, (v) => { e.progress.style.transform = `scaleX(${v / 100})`; });
+    const span = (this.opts.until ?? this.player.duration ?? 1) - this.t0;
+    this.put("progress", Math.round(clamp((t - this.t0) / (span || 1), 0, 1) * 1000) / 10, (v) => { e.progress.style.transform = `scaleX(${v / 100})`; });
     const g = this.gapInfo;
     this.put("skip", !g || this.practice, (v) => { e.skip.hidden = v; });
     if (g) this.put("skipLeft", fmtTime(g.left), (v) => { e.skipLeft.textContent = v; });
@@ -3044,7 +3046,7 @@ const state = {
   songs: [],
   song: null,
   selected: null,
-  settings: Object.assign({ lyricSize: 1, difficulty: "medium", latency: 120, nofail: true, meend: true, guideVol: 15, duck: true, translate: false, lyricsOnly: false }, store.get("settings", {})),
+  settings: Object.assign({ lyricSize: 1, difficulty: "medium", latency: 120, nofail: true, meend: true, guideVol: 15, duck: true, translate: false, lyricsOnly: false, snippet: false }, store.get("settings", {})),
   game: null,
   screen: "songs",
   practiceStart: 0,
@@ -3285,6 +3287,42 @@ function closeSongModal() {
 // game uses, so the download is not wasted if you then sing it.
 const PREVIEW_VOL = 0.3, PREVIEW_SEC = 30;
 let chorus = null;   // the preview playing now: { slug, stopAt }
+// ---------------------------------------------------------------- 1-minute snippet
+// The minute of the song with the most singing in it, preferring one that holds the chorus (the
+// most repeated line). Starts a moment before a line and ends just after one, never mid-line.
+const SNIPPET_SEC = 60;
+const sungLines = (full) => full.lines.filter((l) => !l.alaap && !l.hidden && l.words?.length);
+function snippetWindow(full) {
+  if (full._snip !== undefined) return full._snip;
+  const ls = sungLines(full);
+  const norm = (t) => t.toLowerCase().replace(/[^a-z]/g, "");
+  const count = new Map();
+  for (const l of ls) count.set(norm(l.text), (count.get(norm(l.text)) || 0) + 1);
+  const hookN = Math.max(0, ...count.values());
+  let best = null;
+  for (let i = 0; i < ls.length; i++) {
+    const a = Math.max(0, ls[i].t0 - 1.5);
+    let sung = 0, hook = false, last = null;
+    for (let j = i; j < ls.length && ls[j].t1 <= a + SNIPPET_SEC; j++) {
+      sung += ls[j].t1 - ls[j].t0; last = ls[j];
+      if (hookN > 1 && count.get(norm(ls[j].text)) === hookN) hook = true;
+    }
+    if (!last) continue;
+    const score = sung + (hook ? 8 : 0);
+    if (!best || score > best.score) best = { a, b: Math.min(full.duration || 1e9, last.t1 + 1.5), score };
+  }
+  // (a song barely longer than a minute has no snippet: sing it all)
+  full._snip = best && (full.duration || 0) > SNIPPET_SEC + 15 ? { a: best.a, b: best.b } : null;
+  return full._snip;
+}
+// the song cut down to its snippet: only the lines and notes inside it are sung and scored
+function clipSong(song, w) {
+  const lines = song.lines.filter((l) => l.t0 >= w.a - 0.01 && l.t1 <= w.b + 0.01);
+  const notes = song.notes.filter((n) => n.t0 >= w.a - 0.2 && n.t0 < w.b);
+  return { ...song, lines, notes };
+}
+const scoreLevel = (snippet) => (snippet ? `${LEVEL}:snippet` : LEVEL);   // a snippet keeps its own best
+
 function chorusStart(full) {
   const norm = (t) => t.toLowerCase().replace(/[^a-z]/g, "");
   const sung = full.lines.filter((l) => !l.alaap && l.text);
@@ -3349,8 +3387,9 @@ async function selectSong(slug) {
   loadData(`${slug}/translation`, `../library/${slug}/translation.js`, { fresh: true })
     .then((t) => { if (state.song === full) { full.translation = t?.lines || null; full.translationWords = t?.words || null; } })
     .catch(() => {});
-  const b = bestFor(slug, LEVEL);
-  const rows = b ? `<tr><td>Your best</td><td><span class="gold">${"★".repeat(b.diyas)}</span>${"☆".repeat(5 - b.diyas)}  ${bestText(b)}</td></tr>` : "";
+  const bestRow = (label, b) => (b ? `<tr><td>${label}</td><td><span class="gold">${"★".repeat(b.diyas)}</span>${"☆".repeat(5 - b.diyas)}  ${bestText(b)}</td></tr>` : "");
+  const win = snippetWindow(full);
+  const rows = bestRow("Your best", bestFor(slug, LEVEL)) + (win ? bestRow("Snippet best", bestFor(slug, scoreLevel(true))) : "");
   const span = full.range ? full.range[1] - full.range[0] : null;
   $("#song-detail").innerHTML = `<div class="panel">
     ${coverHtml(s, "detail-hero cover")}
@@ -3372,6 +3411,12 @@ async function selectSong(slug) {
         <span class="key-label">Vocals</span>
         ${VOCALS.map((v) => `<button class="seg-btn vocal-btn" data-v="${v.vol}" type="button" title="${v.tip}">${v.label}</button>`).join("")}
       </div>
+      ${win ? `<div class="seg-row" role="group" aria-label="How much of the song">
+        <span class="key-label">Length</span>
+        <button class="seg-btn len-btn" data-snip="0" type="button" title="Sing the whole song">Full song</button>
+        <button class="seg-btn len-btn" data-snip="1" type="button" title="Just the best minute: ${fmtTime(win.a)} to ${fmtTime(win.b)}">1-min snippet</button>
+        <span class="key-note snip-note" id="snip-note"></span>
+      </div>` : ""}
       <label class="check lyrics-only-opt" title="Hide the pitch graph and show just the lyrics, like a classic karaoke screen (your singing is still scored)"><input type="checkbox" id="opt-lyrics-only"> Lyrics only (hide the pitch graph)</label>
       ${rows ? `<table class="best-table">${rows}</table>` : ""}
       <div class="detail-actions">
@@ -3402,6 +3447,14 @@ async function selectSong(slug) {
     state.settings.guideVol = +b.dataset.v; saveSettings(); showVocals();
   }));
   showVocals();
+  // the whole song, or the best minute of it (remembered for every song)
+  const showLen = () => {
+    $$("#song-detail .len-btn").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.snip === (state.settings.snippet ? 1 : 0))));
+    const n = $("#snip-note");
+    if (n && win) n.textContent = state.settings.snippet ? `${fmtTime(win.a)} to ${fmtTime(win.b)}` : "";
+  };
+  $$("#song-detail .len-btn").forEach((b) => b.addEventListener("click", () => { state.settings.snippet = b.dataset.snip === "1"; saveSettings(); showLen(); }));
+  showLen();
   $("#opt-lyrics-only").checked = !!state.settings.lyricsOnly;
   $("#opt-lyrics-only").onchange = (e) => { state.settings.lyricsOnly = e.target.checked; saveSettings(); };
 }
@@ -3644,9 +3697,13 @@ function startGame(practiceLine = null) {
   els.micPill.hidden = state.demo;
   const guide = S.guideVol / 100;
   player.setGuide(state.demo ? 1 : guide);
+  const win = S.snippet && practiceLine == null ? snippetWindow(state.song) : null;
+  if (win) $("#hud-diff").textContent = state.demo ? "Demo · 1-min snippet" : "1-min snippet";
+  const song = transposeSong(state.song, player.key || 0);
   state.game = new Game({
-    song: transposeSong(state.song, player.key || 0),
+    song: win ? clipSong(song, win) : song,
     opts: { difficulty: S.difficulty, latency: state.demo ? DETECTOR_LAG_MS : S.latency, demo: state.demo, nofail: S.nofail, duck: S.duck, translate: S.translate, lyricsOnly: !!S.lyricsOnly,
+      snippet: !!win, from: win?.a, until: win?.b,
       practiceLine, lyricSize: S.lyricSize, lyricShift: store.get(`lyrShift:${state.song.slug}`, 0), practiceGuide: Math.max(guide, 0.3) },
     player, mic, els,
     onEnd: showResults,
@@ -3886,7 +3943,7 @@ window.addEventListener("pagehide", () => autoPause());
 // ---------------------------------------------------------------- results
 function showResults(game) {
   const a = analyse(game);
-  const slug = game.song.slug, diff = game.opts.difficulty;
+  const slug = game.song.slug, diff = game.opts.snippet ? `${game.opts.difficulty}:snippet` : game.opts.difficulty;   // a snippet keeps its own best
   const history = store.get("history", { songsCompleted: 0, seconds: 0, points: 0 });
   const prev = store.get(`last:${slug}:${diff}`, null);
   const prevBestRec = bestFor(slug, diff);
@@ -3895,7 +3952,7 @@ function showResults(game) {
   const g = grade(a);
   state.game = null;
   go("results");
-  $("#results-title").textContent = a.demo ? "Demo results" : "Your performance";
+  $("#results-title").textContent = (a.demo ? "Demo results" : "Your performance") + (game.opts.snippet ? " (1-min snippet)" : "");
   renderResults($("#results"), game, a, {
     prev, prevBest, badges,
     onPractice: (line) => launch(line),

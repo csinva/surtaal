@@ -42,5 +42,6 @@
  "verdict": "WARN",
  "reasons": [
   "2 line starts off"
- ]
+ ],
+ "tier": 2
 }

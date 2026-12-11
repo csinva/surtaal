@@ -36,6 +36,10 @@
  ],
  "missing_lyrics": [
   {
+   "t0": 126.39,
+   "t1": 147.29
+  },
+  {
    "t0": 224.04,
    "t1": 231.17
   }
@@ -54,6 +58,7 @@
  "reasons": [
   "2 line starts off",
   "1 words shown over silence",
-  "1 sung stretches without lyrics"
- ]
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

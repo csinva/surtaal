@@ -21,7 +21,7 @@
     "text": "Poochho na poochho"
    },
    {
-    "line": 26,
+    "line": 23,
     "t": 169.56,
     "err": -0.54,
     "text": "Mujhe to mila tu hi"
@@ -40,7 +40,7 @@
    "word": "hai"
   },
   {
-   "line": 44,
+   "line": 41,
    "t": 262.58,
    "word": "haan"
   }
@@ -51,20 +51,28 @@
    "t1": 19.35
   },
   {
+   "t0": 71.9,
+   "t1": 74.05
+  },
+  {
    "t0": 78.29,
    "t1": 82.82
+  },
+  {
+   "t0": 138.49,
+   "t1": 149.78
   }
  ],
  "lyric_coverage": 0.82,
  "notes": [
   {
-   "line": 15,
+   "line": 14,
    "t": 106.51,
    "gap": 0.42,
    "text": "Dekho na dekho"
   },
   {
-   "line": 29,
+   "line": 26,
    "t": 181.82,
    "gap": 0.33,
    "text": "Dekho na dekho"
@@ -83,6 +91,7 @@
   "3 line starts off",
   "2 words shown over silence",
   "2 lines where lyric and note start apart",
-  "2 sung stretches without lyrics"
- ]
+  "4 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

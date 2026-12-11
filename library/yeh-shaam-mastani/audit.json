@@ -17,6 +17,14 @@
  "silent_words": [],
  "missing_lyrics": [
   {
+   "t0": 123.34,
+   "t1": 133.39
+  },
+  {
+   "t0": 134.02,
+   "t1": 135.63
+  },
+  {
    "t0": 268.09,
    "t1": 276.16
   }
@@ -31,7 +39,7 @@
   "lines_checked": 20,
   "flagged": [
    {
-    "line": 2,
+    "line": 1,
     "t": 26.69,
     "off": 0.91,
     "text": "Ye shaam mastaani madahosh kiye jae"
@@ -42,6 +50,7 @@
  "verdict": "WARN",
  "reasons": [
   "1 lines disagree with the speech model",
-  "1 sung stretches without lyrics"
- ]
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 1
 }

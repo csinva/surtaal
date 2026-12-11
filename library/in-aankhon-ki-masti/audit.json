@@ -9,7 +9,7 @@
   "within_200ms": 0.91,
   "flagged": [
    {
-    "line": 16,
+    "line": 15,
     "t": 157.29,
     "err": 0.36,
     "text": "In aankhon ki masti ke..."
@@ -23,15 +23,23 @@
  },
  "silent_words": [
   {
-   "line": 1,
+   "line": 0,
    "t": 42.34,
    "word": "ke..."
   }
  ],
  "missing_lyrics": [
   {
+   "t0": 0.72,
+   "t1": 34.43
+  },
+  {
    "t0": 188.44,
    "t1": 190.65
+  },
+  {
+   "t0": 239.45,
+   "t1": 270.96
   }
  ],
  "lyric_coverage": 0.69,
@@ -44,7 +52,7 @@
   "lines_checked": 26,
   "flagged": [
    {
-    "line": 37,
+    "line": 35,
     "t": 329.88,
     "off": 0.76,
     "text": "Afsaane hazaaron hain"
@@ -52,13 +60,13 @@
   ],
   "overruled": [
    {
-    "line": 1,
+    "line": 0,
     "t": 36.97,
     "off": 0.7,
     "text": "In aankhon ki masti ke..."
    },
    {
-    "line": 33,
+    "line": 31,
     "t": 298.64,
     "off": -0.64,
     "text": "Is shamm-e-farozaan ke parvaane hazaaron hain"
@@ -70,6 +78,7 @@
   "1 line starts off",
   "1 lines disagree with the speech model",
   "1 words shown over silence",
-  "1 sung stretches without lyrics"
- ]
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

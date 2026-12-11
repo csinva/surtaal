@@ -94,5 +94,6 @@
   "2 lines disagree with the speech model",
   "2 words shown over silence",
   "1 sung stretches without lyrics"
- ]
+ ],
+ "tier": 2
 }

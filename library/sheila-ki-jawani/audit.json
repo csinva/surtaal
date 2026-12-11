@@ -148,5 +148,6 @@
   "1 words shown over silence",
   "5 lines where lyric and note start apart",
   "2 sung stretches without lyrics"
- ]
+ ],
+ "tier": 3
 }

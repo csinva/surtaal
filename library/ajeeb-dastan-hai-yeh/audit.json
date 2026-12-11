@@ -44,6 +44,14 @@
    "t1": 83.9
   },
   {
+   "t0": 163.82,
+   "t1": 165.84
+  },
+  {
+   "t0": 173.24,
+   "t1": 174.76
+  },
+  {
    "t0": 236.23,
    "t1": 240.37
   }
@@ -72,13 +80,13 @@
   ],
   "overruled": [
    {
-    "line": 36,
+    "line": 33,
     "t": 241.37,
     "off": 0.52,
     "text": "Kisi ka pyaar leke tum"
    },
    {
-    "line": 39,
+    "line": 36,
     "t": 255.4,
     "off": 0.64,
     "text": "Naya jahan basaaoge"
@@ -89,6 +97,7 @@
  "reasons": [
   "1 line starts off",
   "2 lines disagree with the speech model",
-  "6 sung stretches without lyrics"
- ]
+  "8 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

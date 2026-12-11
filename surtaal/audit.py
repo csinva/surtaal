@@ -265,19 +265,41 @@ def check_asr(meta, asr):
 
 # ----------------------------------------------------------------- song groups
 def song_tier(rep, meta):
-    """How well a song plays, for grouping it in the song list.
-    1: the acoustic model placed (nearly) every line word by word, line starts land on the
-       voice, the speech model agrees, nothing hidden.  3: the audit fails, several lines
-       are hidden, or most lines could only be timed roughly.  2: everything else."""
+    """How well a song plays, for grouping it in the song list (1 high, 2 medium, 3 low).
+    Judged on what the audit measured rather than its verdict alone: a FAIL that only says the
+    notes start a little before the lyric (common in rock songs, harmless to sing along to) is
+    not a low-quality song, while lyrics that leave much of the singing bare are not high.
+    1: the lines were placed where the words are heard (by the word aligner, or by hand from the
+       transcript), line starts land on the voice, the speech model agrees, nothing hidden,
+       at most one word over silence, lyrics on at least 75% of the singing, and enough of the
+       song measured to be sure.
+    3: real timing trouble: data problems, several hidden lines, many line starts off, many
+       lines the speech model disagrees with, words over silence, most of the singing bare,
+       or the aligner placed few lines and the other checks do not vouch for them.
+    2: everything else."""
     n = max(1, rep.get("lyric_lines") or 0)
     al = meta.get("alignment") or {}
     heard = al.get("aligned_lines", 0) / max(1, al.get("lines", 1))
+    # lyrics timed by hand where the words are heard skip the word aligner on purpose: no "heard"
+    # share to go by, so they are judged on what the audit measures (line starts, speech model, silence)
+    lrc = LIBRARY / str(meta.get("slug")) / "lyrics.lrc"
+    if meta.get("hand_timed") or (lrc.exists() and "[re:heard-times]" in lrc.read_text()):
+        heard = 1.0
     hidden = len(meta.get("dropped_lines") or [])
-    asr = (rep.get("asr") or {}).get("flagged", [])
-    if rep["verdict"] == "FAIL" or hidden >= 3 or heard < 0.5:
+    asr = rep.get("asr") or {}
+    asr_share = len(asr.get("flagged", [])) / n
+    ls = rep["line_starts"]
+    starts = ls["within_200ms"] if ls["measured"] >= 8 else None   # too few measured to judge on
+    silent = len(rep["silent_words"])
+    cover = rep.get("lyric_coverage", 1.0)
+    if (rep.get("integrity") or hidden >= 3 or (starts is not None and starts < 0.7) or asr_share > 0.12
+            or silent >= 4 or cover < 0.6
+            or (heard < 0.5 and (asr_share > 0.05 or (starts is not None and starts < 0.85)))):
         return 3
-    if (heard >= 0.85 and rep["line_starts"]["within_200ms"] >= 0.85 and len(asr) / n <= 0.05
-            and hidden == 0 and len(rep["silent_words"]) <= 1):
+    sure = ls["measured"] >= 3 or asr.get("matched", 0) >= 20
+    off = round(ls["measured"] * (1 - ls["within_200ms"]))   # (with few measured: at most one may be off)
+    if (heard >= 0.85 and (starts >= 0.85 if starts is not None else off <= 1) and asr_share <= 0.05 and hidden == 0
+            and silent <= 1 and cover >= 0.75 and sure):
         return 1
     return 2
 

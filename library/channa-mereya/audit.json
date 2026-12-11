@@ -15,7 +15,7 @@
     "text": "Andhera tera maine le liya"
    },
    {
-    "line": 31,
+    "line": 30,
     "t": 203.86,
     "err": 0.36,
     "text": "(Channa mereya-mereya, oh, piya)"
@@ -28,7 +28,12 @@
   "within_100ms": 0.0
  },
  "silent_words": [],
- "missing_lyrics": [],
+ "missing_lyrics": [
+  {
+   "t0": 118.16,
+   "t1": 120.39
+  }
+ ],
  "lyric_coverage": 0.88,
  "notes": [
   {
@@ -53,7 +58,7 @@
     "text": "Piya, piya"
    },
    {
-    "line": 33,
+    "line": 32,
     "t": 214.59,
     "off": 1.65,
     "text": "Tere rukh se apna raasta mod ke chala"
@@ -63,6 +68,8 @@
  "verdict": "WARN",
  "reasons": [
   "2 line starts off",
-  "1 lines where lyric and note start apart"
- ]
+  "1 lines where lyric and note start apart",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

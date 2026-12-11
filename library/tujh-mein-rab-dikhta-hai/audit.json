@@ -9,13 +9,13 @@
   "within_200ms": 0.88,
   "flagged": [
    {
-    "line": 15,
+    "line": 14,
     "t": 103.72,
     "err": 0.21,
     "text": "Ho-ho-ho, kabhi teri khushbu"
    },
    {
-    "line": 28,
+    "line": 27,
     "t": 166.22,
     "err": 0.55,
     "text": "Rab ne bana di jodi, haay"
@@ -29,6 +29,10 @@
  },
  "silent_words": [],
  "missing_lyrics": [
+  {
+   "t0": 81.36,
+   "t1": 86.24
+  },
   {
    "t0": 86.97,
    "t1": 91.4
@@ -50,19 +54,19 @@
     "text": "Tujhmen rab dikhta hai, yaara main kya karun"
    },
    {
-    "line": 22,
+    "line": 21,
     "t": 132.82,
     "off": 5.55,
     "text": "Tujhmen rab dikhta hai, yaara main kya karun"
    },
    {
-    "line": 39,
+    "line": 38,
     "t": 228.82,
     "off": 5.67,
     "text": "Tujhmen rab dikhta hai, yaara main kya karun"
    },
    {
-    "line": 44,
+    "line": 43,
     "t": 265.56,
     "off": 2.87,
     "text": "Rab ne bana di jodi, haay"
@@ -70,7 +74,7 @@
   ],
   "overruled": [
    {
-    "line": 13,
+    "line": 12,
     "t": 96.08,
     "off": 0.6,
     "text": "Kaisi majboori"
@@ -81,6 +85,7 @@
  "reasons": [
   "2 line starts off",
   "4 lines disagree with the speech model",
-  "1 sung stretches without lyrics"
- ]
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 2
 }

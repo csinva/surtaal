@@ -1,49 +1,37 @@
 {
  "slug": "mere-mehboob-qayamat-hogi",
  "title": "Mere Mehboob Qayamat Hogi",
- "lyric_lines": 30,
+ "lyric_lines": 35,
  "integrity": [],
  "line_starts": {
-  "measured": 15,
+  "measured": 17,
   "median_ms": 20,
-  "within_200ms": 0.67,
+  "within_200ms": 0.82,
   "flagged": [
    {
     "line": 1,
-    "t": 28.86,
-    "err": 0.5,
+    "t": 28.8,
+    "err": 0.44,
     "text": "Aaj rusva teri galiyon mein mohabbat hogi"
    },
    {
     "line": 17,
-    "t": 146.08,
-    "err": 0.44,
+    "t": 145.38,
+    "err": -0.26,
     "text": "Tujhse suna na jaata, sanam"
    },
    {
-    "line": 25,
-    "t": 205.06,
-    "err": 0.51,
+    "line": 26,
+    "t": 204.97,
+    "err": 0.42,
     "text": "Aur rahe vo tujh se pare"
-   },
-   {
-    "line": 30,
-    "t": 235.22,
-    "err": 0.56,
-    "text": "Mere mahboob, qayaamat hogi"
-   },
-   {
-    "line": 32,
-    "t": 251.89,
-    "err": 0.32,
-    "text": "Meri nazren to gila karti hain"
    }
   ]
  },
  "word_entries": {
-  "measured": 7,
-  "median_ms": 20,
-  "within_100ms": 0.57
+  "measured": 6,
+  "median_ms": 340,
+  "within_100ms": 0.0
  },
  "silent_words": [],
  "missing_lyrics": [
@@ -60,54 +48,34 @@
    "t1": 189.94
   }
  ],
- "lyric_coverage": 0.74,
+ "lyric_coverage": 0.87,
  "notes": [],
  "asr": {
-  "matched": 115,
-  "bias_ms": 220,
-  "median_ms": 180,
-  "within300": 0.58,
-  "lines_checked": 24,
-  "flagged": [
-   {
-    "line": 10,
-    "t": 85.81,
-    "off": -16.7,
-    "text": "Mere mahboob, qayaamat hogi"
-   },
-   {
-    "line": 11,
-    "t": 93.24,
-    "off": -16.06,
-    "text": "Aaj rusva teri galiyon mein mohabbat hogi"
-   },
-   {
-    "line": 14,
-    "t": 118.96,
-    "off": 0.52,
-    "text": "Mere mahboob"
-   },
-   {
-    "line": 34,
-    "t": 268.74,
-    "off": 0.51,
-    "text": "Mere mahboob"
-   }
-  ],
+  "matched": 164,
+  "bias_ms": 350,
+  "median_ms": 280,
+  "within300": 0.54,
+  "lines_checked": 34,
+  "flagged": [],
   "overruled": [
    {
+    "line": 5,
+    "t": 61.9,
+    "off": -0.58,
+    "text": "Mere sanam ke dar se agar"
+   },
+   {
     "line": 22,
-    "t": 176.32,
-    "off": 0.53,
+    "t": 176.34,
+    "off": 0.52,
     "text": "Mere mahboob"
    }
   ]
  },
- "verdict": "FAIL",
+ "verdict": "WARN",
  "reasons": [
-  "5/30 line starts off",
-  "4/30 lines disagree with the speech model",
+  "3 line starts off",
   "3 sung stretches without lyrics"
  ],
- "tier": 3
+ "tier": 2
 }

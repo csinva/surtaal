@@ -51,5 +51,6 @@
  "reasons": [
   "1 line starts off",
   "1 words shown over silence"
- ]
+ ],
+ "tier": 1
 }

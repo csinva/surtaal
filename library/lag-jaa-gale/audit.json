@@ -79,5 +79,6 @@
   "1 words shown over silence",
   "1 lines where lyric and note start apart",
   "1 sung stretches without lyrics"
- ]
+ ],
+ "tier": 2
 }

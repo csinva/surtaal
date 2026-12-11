@@ -2,9 +2,6 @@
  "lines": {
   "Mere mahboob, qayaamat hogi": "My beloved, doomsday will come",
   "Aaj rusva teri galiyon mein mohabbat hogi": "Today love will be disgraced in your lanes",
-  "se shikaayat hogi": "will have a grievance against you",
-  "sanam, tujh se shikaayat hogi": "beloved, will have a grievance against you",
-  "o, sanam, dhaae hain sitam": "O beloved, you have wreaked such cruelty",
   "Meri nazren to gila karti hain": "My eyes do complain",
   "Tere dil ko bhi sanam, tujh se shikaayat hogi": "Even your own heart, beloved, will have a grievance against you",
   "Mere mahboob": "My beloved",
@@ -19,7 +16,15 @@
   "Aur rahe vo tujh se pare": "And may they stay beyond your reach",
   "Toone, o, sanam, dhaae hain sitam": "You, O beloved, have wreaked such cruelty",
   "To ye tu bhool na jaana": "So do not forget this",
-  "Ki na tujhpe bhi inaayat hogi": "That no kindness will be shown to you either"
+  "Ki na tujhpe bhi inaayat hogi": "That no kindness will be shown to you either",
+  "Naam niklega tera hi lab se": "Only your name will come from my lips",
+  "Jaan jab is dil-e-naakaam se rukhsat hogi": "When life departs from this luckless heart",
+  "Mere sanam ke dar se agar": "If past my beloved's door",
+  "Baad-e-saba ho tera guzar": "You, morning breeze, should happen to pass",
+  "Kehna sitamgar, kuchh hai khabar": "Tell that cruel one, do you have any idea",
+  "Tera naam liya, jab tak bhi jiya": "I took your name for as long as I lived",
+  "Ae shama, tera parvaana": "O flame, your moth",
+  "Jisse ab tak tujhe nafrat hogi": "The one you must have hated until now"
  },
  "words": {
   "Mere mahboob, qayaamat hogi": [
@@ -36,25 +41,6 @@
    "",
    "love",
    "will be"
-  ],
-  "se shikaayat hogi": [
-   "Against you",
-   "a grievance",
-   "there'll be"
-  ],
-  "sanam, tujh se shikaayat hogi": [
-   "Beloved,",
-   "against you",
-   "",
-   "a grievance",
-   "there'll be"
-  ],
-  "o, sanam, dhaae hain sitam": [
-   "Oh,",
-   "beloved,",
-   "wreaked",
-   "have been",
-   "cruelties"
   ],
   "Meri nazren to gila karti hain": [
    "My",
@@ -168,6 +154,67 @@
    "either",
    "will kindness",
    "be shown"
+  ],
+  "Naam niklega tera hi lab se": [
+   "A name",
+   "will come out",
+   "your",
+   "only",
+   "lips",
+   "from"
+  ],
+  "Jaan jab is dil-e-naakaam se rukhsat hogi": [
+   "Life",
+   "when",
+   "this",
+   "luckless heart",
+   "from",
+   "departs",
+   "will"
+  ],
+  "Mere sanam ke dar se agar": [
+   "My",
+   "beloved's",
+   "",
+   "door",
+   "past",
+   "if"
+  ],
+  "Baad-e-saba ho tera guzar": [
+   "Morning breeze,",
+   "should be",
+   "your",
+   "passing"
+  ],
+  "Kehna sitamgar, kuchh hai khabar": [
+   "Tell",
+   "the cruel one,",
+   "any",
+   "is there",
+   "idea"
+  ],
+  "Tera naam liya, jab tak bhi jiya": [
+   "Your",
+   "name",
+   "I took,",
+   "as",
+   "long",
+   "even",
+   "as I lived"
+  ],
+  "Ae shama, tera parvaana": [
+   "O",
+   "flame,",
+   "your",
+   "moth"
+  ],
+  "Jisse ab tak tujhe nafrat hogi": [
+   "Whom",
+   "until",
+   "now",
+   "you",
+   "hatred",
+   "must have felt"
   ]
  }
 }

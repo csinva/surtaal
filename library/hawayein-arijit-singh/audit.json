@@ -42,5 +42,6 @@
  "verdict": "WARN",
  "reasons": [
   "1 sung stretches without lyrics"
- ]
+ ],
+ "tier": 2
 }

@@ -94,5 +94,6 @@
  "reasons": [
   "2 line starts off",
   "4 lines disagree with the speech model"
- ]
+ ],
+ "tier": 2
 }

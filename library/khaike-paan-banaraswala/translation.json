@@ -15,8 +15,6 @@
   "Kahaan jaan phansaai": "Where have I gotten myself trapped",
   "Main to sooli pe charh gaya, haay haay": "I've climbed right onto the gallows, oh oh",
   "Kaisa seedha saada, main kaisa bhola bhaala, haan haan": "How simple and plain, how naive and innocent I am, yes yes",
-  "Arre, kaisa seedha saada main kaiisa bhola bhaala": "Hey, how simple and plain I am, how naive and innocent",
-  "Jaane kaun ghadi mein pad gaya parhe-likhon se paala": "Who knows at what hour I got tangled up with educated folk",
   "Meethi chhoori se, meethi chhoori se hua halaal": "With a sweet knife, with a sweet knife I was slaughtered",
   "Chhora ganga kinaare vaala": "The lad from the banks of the Ganga",
   "Khul jaae band akal ka taala": "The lock on a closed mind springs open",
@@ -28,8 +26,8 @@
   "Vaah vaah": "Wow, wow",
   "Arre kaisi gori gori, vo teekhi teekhi chhori": "Hey, how fair she is, that fiery girl",
   "Karke jora-zori": "By using force",
-  "Mili chhori to, mili chhori to hua nihaal": "Got the girl, got the girl, and I was overjoyed",
-  "bhang ka rang jama ho chakaachak": "once the bhang's high sets in brilliantly"
+  "Arre, kaisa seedha saada main kaisa bhola bhaala, jaane kaun ghadi mein pad gaya parhe-likhon se paala": "Hey, how simple and plain I am, how naive and innocent; who knows at what hour I had to deal with the learned folk",
+  "Kar gayi hamre dil ki chori, mili chhori to, mili chhori to hua nihaal": "She stole my heart; I got the girl, I got the girl, and I was overjoyed"
  },
  "words": {
   "Arre bhang ka rang jama ho chakaachak": [
@@ -145,27 +143,6 @@
    "yes",
    "yes"
   ],
-  "Arre, kaisa seedha saada main kaiisa bhola bhaala": [
-   "Hey,",
-   "how",
-   "simple",
-   "and plain",
-   "I am,",
-   "how",
-   "naive",
-   "and innocent"
-  ],
-  "Jaane kaun ghadi mein pad gaya parhe-likhon se paala": [
-   "Who knows",
-   "at what",
-   "hour",
-   "",
-   "I",
-   "had to deal",
-   "with the learned",
-   "",
-   ""
-  ],
   "Meethi chhoori se, meethi chhoori se hua halaal": [
    "With a sweet",
    "knife,",
@@ -246,8 +223,33 @@
    "Having used",
    "force"
   ],
-  "Mili chhori to, mili chhori to hua nihaal": [
-   "Got",
+  "Arre, kaisa seedha saada main kaisa bhola bhaala, jaane kaun ghadi mein pad gaya parhe-likhon se paala": [
+   "Hey,",
+   "how",
+   "simple",
+   "and plain",
+   "I am,",
+   "how",
+   "naive",
+   "and innocent;",
+   "who knows",
+   "at what",
+   "hour",
+   "",
+   "I",
+   "had to deal",
+   "with the learned",
+   "",
+   ""
+  ],
+  "Kar gayi hamre dil ki chori, mili chhori to, mili chhori to hua nihaal": [
+   "She stole",
+   "",
+   "my",
+   "heart",
+   "",
+   "away;",
+   "got",
    "the girl",
    "then,",
    "got",
@@ -255,14 +257,6 @@
    "then",
    "I was",
    "overjoyed"
-  ],
-  "bhang ka rang jama ho chakaachak": [
-   "The bhang's",
-   "",
-   "high",
-   "sets in",
-   "",
-   "brilliantly"
   ]
  }
 }

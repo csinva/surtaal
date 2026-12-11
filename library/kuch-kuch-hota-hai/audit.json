@@ -37,5 +37,6 @@
  "verdict": "WARN",
  "reasons": [
   "1 lines disagree with the speech model"
- ]
+ ],
+ "tier": 1
 }

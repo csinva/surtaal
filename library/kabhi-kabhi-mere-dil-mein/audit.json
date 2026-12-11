@@ -23,9 +23,9 @@
   ]
  },
  "word_entries": {
-  "measured": 7,
+  "measured": 8,
   "median_ms": 10,
-  "within_100ms": 0.57
+  "within_100ms": 0.62
  },
  "silent_words": [
   {
@@ -34,12 +34,7 @@
    "word": "hai"
   }
  ],
- "missing_lyrics": [
-  {
-   "t0": 8.73,
-   "t1": 10.5
-  }
- ],
+ "missing_lyrics": [],
  "lyric_coverage": 0.94,
  "notes": [
   {
@@ -86,7 +81,7 @@
   }
  ],
  "asr": {
-  "matched": 288,
+  "matched": 297,
   "bias_ms": 160,
   "median_ms": 100,
   "within300": 0.73,
@@ -111,8 +106,7 @@
  "reasons": [
   "7 lines where lyric and note start apart",
   "2 line starts off",
-  "1 words shown over silence",
-  "1 sung stretches without lyrics"
+  "1 words shown over silence"
  ],
- "tier": 3
+ "tier": 1
 }

@@ -15,7 +15,7 @@
     "text": "Teri baanhon mein mar jaayein hum"
    },
    {
-    "line": 15,
+    "line": 14,
     "t": 123.37,
     "err": 0.35,
     "text": "Aankhein meri, sapne tere"
@@ -67,19 +67,19 @@
    "text": "Ab yahaan se kahaan jaayein hum?"
   },
   {
-   "line": 19,
+   "line": 18,
    "t": 138.1,
    "gap": 0.3,
    "text": "Jaan teri, saansein teri"
   },
   {
-   "line": 26,
+   "line": 25,
    "t": 173.1,
    "gap": -0.44,
    "text": "Tujhe dekha toh yeh jaana, sanam"
   },
   {
-   "line": 38,
+   "line": 37,
    "t": 253.78,
    "gap": 0.71,
    "text": "Teri baanhon mein mar jaayein hum"
@@ -99,13 +99,13 @@
     "text": "Teri baanhon mein mar jaayein hum"
    },
    {
-    "line": 25,
+    "line": 24,
     "t": 168.1,
     "off": 0.77,
     "text": "Teri baanhon mein mar jaayein hum"
    },
    {
-    "line": 32,
+    "line": 31,
     "t": 224.32,
     "off": 0.91,
     "text": "Pyaar se hai badi kya qasam?"
@@ -119,5 +119,6 @@
   "2 line starts off",
   "3 lines disagree with the speech model",
   "4 sung stretches without lyrics"
- ]
+ ],
+ "tier": 3
 }

@@ -470,5 +470,6 @@ summary:focus-visible, input[type=range]:focus-visible, .check input:focus-visib
 .seg-btn:first-of-type { border-radius: 6px 0 0 6px; margin-left: 0; }
 .seg-btn:last-of-type { border-radius: 0 6px 6px 0; }
 .seg-btn[aria-pressed="true"] { background: var(--accent, #5fd6c9); border-color: var(--accent, #5fd6c9); color: #0f1615; }
+.seg-row .snip-note { margin-left: 10px; }
 .lyrics-only-opt { font-size: .86rem; margin: -6px 0 14px; color: var(--ink-2); }
 .song-modal-box .facts { grid-template-columns: repeat(2, 1fr); }

@@ -9,7 +9,7 @@
   "within_200ms": 0.8,
   "flagged": [
    {
-    "line": 34,
+    "line": 33,
     "t": 176.76,
     "err": 0.38,
     "text": "Na to maeeya ki lori"
@@ -33,31 +33,31 @@
   "lines_checked": 33,
   "flagged": [
    {
-    "line": 15,
+    "line": 14,
     "t": 85.92,
     "off": 0.73,
     "text": "Ghar more pardesiya"
    },
    {
-    "line": 60,
+    "line": 59,
     "t": 273.84,
     "off": 14.27,
     "text": "Gai panghat par bharan bharan paniya, deevaani"
    },
    {
-    "line": 68,
+    "line": 67,
     "t": 297.6,
     "off": -8.72,
     "text": "Aao padhaaro piya"
    },
    {
-    "line": 69,
+    "line": 68,
     "t": 301.81,
     "off": -15.03,
     "text": "Ghar more pardesiya"
    },
    {
-    "line": 70,
+    "line": 69,
     "t": 306.29,
     "off": -15.68,
     "text": "Aao padhaaro piya"
@@ -69,5 +69,6 @@
  "reasons": [
   "1 line starts off",
   "5 lines disagree with the speech model"
- ]
+ ],
+ "tier": 3
 }

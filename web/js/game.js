@@ -32,6 +32,7 @@ export class Game {
     this.initCrowd();
     this.running = false;
     this.practice = opts.practiceLine != null;
+    this.t0 = opts.from || 0;   // where the song (or the 1-minute snippet) starts
     this.setup();
   }
 
@@ -136,7 +137,7 @@ export class Game {
     this.mic.resetLeak();
     if (this.practice) this.startPracticeLoop();
     else {
-      this.player.play(-lead, 0);
+      this.player.play(this.t0 - lead, 0);   // (a snippet starts part-way into the song)
       this.player.drone(this.tonic, lead);
       this.countdown(lead);
       this.recording = this.mic.startRecording();
@@ -175,7 +176,7 @@ export class Game {
     if (this.practice) this.startPracticeLoop();
     else {
       const off = this.player.offset;
-      if (off < 0) this.player.play(off, 0.2);        // paused during the count-in
+      if (off < this.t0) this.player.play(off, 0.2);  // paused during the count-in
       else {
         // replay the last 2 s so you can find your place; scoring resumes where you paused
         this.freezeUntil = off;
@@ -239,13 +240,13 @@ export class Game {
     this.lastEval = t;
     const frozen = t < this.freezeUntil;          // replaying after a pause
     if (frozen) dt = 0;
-    if (t > -0.5 && !frozen) this.trace.push({ t, m: user });
+    if (t > this.t0 - 0.5 && !frozen) this.trace.push({ t, m: user });
     if (this.trace.length > 90000) this.trace.splice(0, 10000);
 
     // speaker leak: learn during the count-in drone and instrumental gaps
-    if (t < -0.4 && !this.practice) this.mic.learnLeak();
+    if (t < this.t0 - 0.4 && !this.practice) this.mic.learnLeak();
     // (the count-in can be too soft or too bassy for small speakers, so keep checking after it)
-    if (!this.speakersHandled && t > 0 && !this.practice && !this.opts.demo) {
+    if (!this.speakersHandled && t > this.t0 && !this.practice && !this.opts.demo) {
       if (this.mic.leakK <= 0.05) this.speakersSince = null;
       else if (this.speakersSince == null) this.speakersSince = t;
       else if (t - this.speakersSince > 1.5 || t < this.speakersSince) {   // steady, not a blip
@@ -1235,7 +1236,8 @@ export class Game {
     this.put("mehfil", Math.round(this.mehfil * 1000) / 10, (v) => { e.mehfil.style.transform = `translateX(${v - 100}%)`; });
     const acc = this.accuracy(), pct = acc == null ? null : Math.round(acc * 100);
     this.put("acc", pct, (v) => { e.acc.textContent = v == null ? "--" : `${v}`; e.acc.style.color = v == null ? "" : pctColor(v / 100); });
-    this.put("progress", Math.round(clamp(t / (this.player.duration || 1), 0, 1) * 1000) / 10, (v) => { e.progress.style.transform = `scaleX(${v / 100})`; });
+    const span = (this.opts.until ?? this.player.duration ?? 1) - this.t0;
+    this.put("progress", Math.round(clamp((t - this.t0) / (span || 1), 0, 1) * 1000) / 10, (v) => { e.progress.style.transform = `scaleX(${v / 100})`; });
     const g = this.gapInfo;
     this.put("skip", !g || this.practice, (v) => { e.skip.hidden = v; });
     if (g) this.put("skipLeft", fmtTime(g.left), (v) => { e.skipLeft.textContent = v; });

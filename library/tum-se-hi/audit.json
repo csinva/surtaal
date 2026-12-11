@@ -27,6 +27,10 @@
   {
    "t0": 181.77,
    "t1": 183.42
+  },
+  {
+   "t0": 185.05,
+   "t1": 188.1
   }
  ],
  "lyric_coverage": 0.66,
@@ -39,7 +43,7 @@
   "lines_checked": 40,
   "flagged": [
    {
-    "line": 15,
+    "line": 11,
     "t": 89.36,
     "off": 1.53,
     "text": "Na khona hi hai"
@@ -47,7 +51,7 @@
   ],
   "overruled": [
    {
-    "line": 6,
+    "line": 2,
     "t": 44.0,
     "off": 0.5,
     "text": "Tera na hona jaane"
@@ -57,6 +61,7 @@
  "verdict": "WARN",
  "reasons": [
   "1 lines disagree with the speech model",
-  "3 sung stretches without lyrics"
- ]
+  "4 sung stretches without lyrics"
+ ],
+ "tier": 1
 }

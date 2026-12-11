@@ -9,7 +9,7 @@
   "within_200ms": 0.9,
   "flagged": [
    {
-    "line": 42,
+    "line": 40,
     "t": 223.05,
     "err": 0.62,
     "text": "Kabhi hogi mukhtasar bhi"
@@ -23,6 +23,10 @@
  },
  "silent_words": [],
  "missing_lyrics": [
+  {
+   "t0": 10.12,
+   "t1": 13.47
+  },
   {
    "t0": 244.8,
    "t1": 263.89
@@ -38,31 +42,31 @@
   "lines_checked": 18,
   "flagged": [
    {
-    "line": 14,
+    "line": 12,
     "t": 91.86,
     "off": 1.91,
     "text": "Jo kahi gai na mujhse"
    },
    {
-    "line": 20,
+    "line": 18,
     "t": 113.55,
     "off": 1.95,
     "text": "Ki fasaana ban gai hai"
    },
    {
-    "line": 24,
+    "line": 22,
     "t": 141.44,
     "off": 17.47,
     "text": "Yun hi koi mil gaya tha"
    },
    {
-    "line": 51,
+    "line": 49,
     "t": 278.38,
     "off": -6.96,
     "text": "Ye chiraagh bujh rahe hain"
    },
    {
-    "line": 52,
+    "line": 50,
     "t": 280.74,
     "off": -22.67,
     "text": "Ye chiraagh bujh rahe hain"
@@ -70,13 +74,13 @@
   ],
   "overruled": [
    {
-    "line": 19,
+    "line": 17,
     "t": 109.61,
     "off": 5.1,
     "text": "Ki fasaana..."
    },
    {
-    "line": 35,
+    "line": 33,
     "t": 198.48,
     "off": -33.39,
     "text": "Yun hi koi mil gaya tha"
@@ -87,6 +91,7 @@
  "reasons": [
   "5/42 lines disagree with the speech model",
   "1 line starts off",
-  "1 sung stretches without lyrics"
- ]
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 3
 }

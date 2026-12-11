@@ -39,6 +39,10 @@
   {
    "t0": 321.11,
    "t1": 323.32
+  },
+  {
+   "t0": 328.42,
+   "t1": 330.67
   }
  ],
  "lyric_coverage": 0.83,
@@ -62,7 +66,7 @@
  "verdict": "WARN",
  "reasons": [
   "1 lines disagree with the speech model",
-  "6 sung stretches without lyrics"
+  "7 sung stretches without lyrics"
  ],
  "tier": 1
 }
