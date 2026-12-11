@@ -1,0 +1,46 @@
+{
+ "slug": "raabta",
+ "title": "Raabta",
+ "lyric_lines": 41,
+ "integrity": [],
+ "line_starts": {
+  "measured": 7,
+  "median_ms": 10,
+  "within_200ms": 0.71,
+  "flagged": [
+   {
+    "line": 14,
+    "t": 81.55,
+    "err": 0.29,
+    "text": "Kaise hum jaanein humein kya pata"
+   },
+   {
+    "line": 25,
+    "t": 138.88,
+    "err": 0.28,
+    "text": "Guzarta sa lamha ek daaman bhar gaya"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 1,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.83,
+ "notes": [],
+ "asr": {
+  "matched": 190,
+  "bias_ms": 120,
+  "median_ms": 45,
+  "within300": 0.97,
+  "lines_checked": 39,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off"
+ ]
+}

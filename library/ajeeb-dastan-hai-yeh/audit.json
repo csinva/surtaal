@@ -1,0 +1,94 @@
+{
+ "slug": "ajeeb-dastan-hai-yeh",
+ "title": "Ajeeb Dastan Hai Yeh",
+ "lyric_lines": 38,
+ "integrity": [],
+ "line_starts": {
+  "measured": 18,
+  "median_ms": 10,
+  "within_200ms": 0.94,
+  "flagged": [
+   {
+    "line": 11,
+    "t": 100.92,
+    "err": 0.77,
+    "text": "Yeh roshni ke saath kyoon"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 11.85,
+   "t1": 15.7
+  },
+  {
+   "t0": 16.15,
+   "t1": 20.76
+  },
+  {
+   "t0": 25.57,
+   "t1": 30.07
+  },
+  {
+   "t0": 30.61,
+   "t1": 36.88
+  },
+  {
+   "t0": 82.27,
+   "t1": 83.9
+  },
+  {
+   "t0": 236.23,
+   "t1": 240.37
+  }
+ ],
+ "lyric_coverage": 0.74,
+ "notes": [],
+ "asr": {
+  "matched": 112,
+  "bias_ms": 160,
+  "median_ms": 105,
+  "within300": 0.63,
+  "lines_checked": 32,
+  "flagged": [
+   {
+    "line": 11,
+    "t": 100.92,
+    "off": 1.74,
+    "text": "Yeh roshni ke saath kyoon"
+   },
+   {
+    "line": 13,
+    "t": 109.97,
+    "off": 1.36,
+    "text": "Yeh roshni ke saath kyoon"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 36,
+    "t": 241.37,
+    "off": 0.52,
+    "text": "Kisi ka pyaar leke tum"
+   },
+   {
+    "line": 39,
+    "t": 255.4,
+    "off": 0.64,
+    "text": "Naya jahan basaaoge"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "2 lines disagree with the speech model",
+  "6 sung stretches without lyrics"
+ ]
+}

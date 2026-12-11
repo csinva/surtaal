@@ -1,0 +1,83 @@
+{
+ "slug": "lag-jaa-gale",
+ "title": "Lag Jaa Gale",
+ "lyric_lines": 21,
+ "integrity": [],
+ "line_starts": {
+  "measured": 17,
+  "median_ms": 10,
+  "within_200ms": 0.94,
+  "flagged": [
+   {
+    "line": 21,
+    "t": 209.04,
+    "err": -0.22,
+    "text": "Aankhon se phir ye pyaar ki barsaat ho na ho"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 17,
+  "median_ms": 40,
+  "within_100ms": 0.65
+ },
+ "silent_words": [
+  {
+   "line": 5,
+   "t": 39.75,
+   "word": "is"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 169.81,
+   "t1": 171.73
+  }
+ ],
+ "lyric_coverage": 0.87,
+ "notes": [
+  {
+   "line": 21,
+   "t": 209.04,
+   "gap": 0.27,
+   "text": "Aankhon se phir ye pyaar ki barsaat ho na ho"
+  }
+ ],
+ "asr": {
+  "matched": 74,
+  "bias_ms": 355,
+  "median_ms": 180,
+  "within300": 0.64,
+  "lines_checked": 16,
+  "flagged": [
+   {
+    "line": 14,
+    "t": 119.11,
+    "off": 1.66,
+    "text": "Ji bhar ke dekh lijiye hamako qareeb se"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 2,
+    "t": 14.6,
+    "off": 4.08,
+    "text": "Haseen raat"
+   },
+   {
+    "line": 18,
+    "t": 173.84,
+    "off": 0.74,
+    "text": "Paas aaiye ki ham nahin aaenge baar-baar"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "1 words shown over silence",
+  "1 lines where lyric and note start apart",
+  "1 sung stretches without lyrics"
+ ]
+}

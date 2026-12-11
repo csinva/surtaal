@@ -1,0 +1,32 @@
+{
+ "slug": "rahe-na-rahe-hum",
+ "title": "Rahe Na Rahe Hum",
+ "lyric_lines": 16,
+ "integrity": [],
+ "line_starts": {
+  "measured": 1,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.73,
+ "notes": [],
+ "asr": {
+  "matched": 26,
+  "bias_ms": 220,
+  "median_ms": 225,
+  "within300": 0.77,
+  "lines_checked": 9,
+  "flagged": []
+ },
+ "verdict": "PASS",
+ "reasons": [],
+ "tier": 3
+}

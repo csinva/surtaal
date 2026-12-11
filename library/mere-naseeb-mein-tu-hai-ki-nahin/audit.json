@@ -1,0 +1,96 @@
+{
+ "slug": "mere-naseeb-mein-tu-hai-ki-nahin",
+ "title": "Mere Naseeb Mein Tu Hai Ki Nahin",
+ "lyric_lines": 62,
+ "integrity": [],
+ "line_starts": {
+  "measured": 12,
+  "median_ms": 25,
+  "within_200ms": 0.67,
+  "flagged": [
+   {
+    "line": 6,
+    "t": 66.4,
+    "err": -0.74,
+    "text": "Jisne likha hai sab ka naseeb"
+   },
+   {
+    "line": 14,
+    "t": 134.62,
+    "err": -0.97,
+    "text": "Dekhkar jo mujhe phool sa khil gaya"
+   },
+   {
+    "line": 15,
+    "t": 145.69,
+    "err": 0.46,
+    "text": "Sharma gayi main haay haay"
+   },
+   {
+    "line": 42,
+    "t": 348.2,
+    "err": -0.84,
+    "text": "Ham kaheen phir mile"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 5,
+  "median_ms": 220,
+  "within_100ms": 0.2
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 0.76,
+   "t1": 9.36
+  },
+  {
+   "t0": 13.98,
+   "t1": 19.39
+  },
+  {
+   "t0": 34.36,
+   "t1": 39.17
+  },
+  {
+   "t0": 198.94,
+   "t1": 206.17
+  },
+  {
+   "t0": 303.5,
+   "t1": 308.84
+  }
+ ],
+ "lyric_coverage": 0.82,
+ "notes": [],
+ "asr": {
+  "matched": 176,
+  "bias_ms": 40,
+  "median_ms": 135,
+  "within300": 0.68,
+  "lines_checked": 33,
+  "flagged": [
+   {
+    "line": 59,
+    "t": 416.31,
+    "off": -29.1,
+    "text": "Mere naseeb mein tu hai ke naheen"
+   },
+   {
+    "line": 60,
+    "t": 419.78,
+    "off": -30.3,
+    "text": "Tere naseeb mein main hun ke naheen"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "4 line starts off",
+  "2 lines disagree with the speech model",
+  "5 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

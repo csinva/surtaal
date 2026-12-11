@@ -1,0 +1,38 @@
+{
+ "slug": "ae-dil-hai-mushkil",
+ "title": "Ae Dil Hai Mushkil",
+ "lyric_lines": 24,
+ "integrity": [],
+ "line_starts": {
+  "measured": 4,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 20,
+  "median_ms": 40,
+  "within_100ms": 0.55
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 87.57,
+   "t1": 91.26
+  }
+ ],
+ "lyric_coverage": 0.95,
+ "notes": [],
+ "asr": {
+  "matched": 165,
+  "bias_ms": 235,
+  "median_ms": 145,
+  "within300": 0.74,
+  "lines_checked": 24,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 sung stretches without lyrics"
+ ]
+}

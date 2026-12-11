@@ -1,0 +1,123 @@
+{
+ "slug": "tujhe-dekha-to",
+ "title": "Tujhe Dekha To",
+ "lyric_lines": 35,
+ "integrity": [],
+ "line_starts": {
+  "measured": 8,
+  "median_ms": 65,
+  "within_200ms": 0.75,
+  "flagged": [
+   {
+    "line": 5,
+    "t": 59.21,
+    "err": 0.24,
+    "text": "Teri baanhon mein mar jaayein hum"
+   },
+   {
+    "line": 15,
+    "t": 123.37,
+    "err": 0.35,
+    "text": "Aankhein meri, sapne tere"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 235,
+  "within_100ms": 0.5
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 8.01,
+   "t1": 19.97
+  },
+  {
+   "t0": 100.34,
+   "t1": 109.81
+  },
+  {
+   "t0": 194.11,
+   "t1": 196.64
+  },
+  {
+   "t0": 258.91,
+   "t1": 278.99
+  }
+ ],
+ "lyric_coverage": 0.71,
+ "notes": [
+  {
+   "line": 3,
+   "t": 49.09,
+   "gap": 0.43,
+   "text": "Pyaar hota hai deewana, sanam"
+  },
+  {
+   "line": 5,
+   "t": 59.21,
+   "gap": 0.65,
+   "text": "Teri baanhon mein mar jaayein hum"
+  },
+  {
+   "line": 8,
+   "t": 74.51,
+   "gap": 0.34,
+   "text": "Ab yahaan se kahaan jaayein hum?"
+  },
+  {
+   "line": 19,
+   "t": 138.1,
+   "gap": 0.3,
+   "text": "Jaan teri, saansein teri"
+  },
+  {
+   "line": 26,
+   "t": 173.1,
+   "gap": -0.44,
+   "text": "Tujhe dekha toh yeh jaana, sanam"
+  },
+  {
+   "line": 38,
+   "t": 253.78,
+   "gap": 0.71,
+   "text": "Teri baanhon mein mar jaayein hum"
+  }
+ ],
+ "asr": {
+  "matched": 130,
+  "bias_ms": 150,
+  "median_ms": 90,
+  "within300": 0.7,
+  "lines_checked": 28,
+  "flagged": [
+   {
+    "line": 9,
+    "t": 79.71,
+    "off": 0.8,
+    "text": "Teri baanhon mein mar jaayein hum"
+   },
+   {
+    "line": 25,
+    "t": 168.1,
+    "off": 0.77,
+    "text": "Teri baanhon mein mar jaayein hum"
+   },
+   {
+    "line": 32,
+    "t": 224.32,
+    "off": 0.91,
+    "text": "Pyaar se hai badi kya qasam?"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "6 lines where lyric and note start apart",
+  "2 line starts off",
+  "3 lines disagree with the speech model",
+  "4 sung stretches without lyrics"
+ ]
+}

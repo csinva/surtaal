@@ -1,0 +1,75 @@
+{
+ "slug": "mississippi-queen",
+ "title": "Mississippi Queen",
+ "lyric_lines": 26,
+ "integrity": [],
+ "line_starts": {
+  "measured": 22,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 175,
+  "within_100ms": 0.5
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 38.46,
+   "t1": 40.59
+  },
+  {
+   "t0": 59.49,
+   "t1": 61.05
+  },
+  {
+   "t0": 64.76,
+   "t1": 68.29
+  }
+ ],
+ "lyric_coverage": 0.8,
+ "notes": [
+  {
+   "line": 13,
+   "t": 69.37,
+   "gap": -0.35,
+   "text": "She taught me everything"
+  },
+  {
+   "line": 15,
+   "t": 76.28,
+   "gap": 0.37,
+   "text": "If I would be her man"
+  },
+  {
+   "line": 17,
+   "t": 83.14,
+   "gap": 0.45,
+   "text": "I'd do what I can"
+  }
+ ],
+ "asr": {
+  "matched": 69,
+  "bias_ms": 140,
+  "median_ms": 70,
+  "within300": 0.84,
+  "lines_checked": 18,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 6,
+    "t": 41.89,
+    "off": -0.53,
+    "text": "Aboard the mississippi queen"
+   }
+  ]
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "3 lines where lyric and note start apart",
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

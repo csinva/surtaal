@@ -1,0 +1,59 @@
+{
+ "slug": "barso-re",
+ "title": "Barso Re",
+ "lyric_lines": 58,
+ "integrity": [],
+ "line_starts": {
+  "measured": 25,
+  "median_ms": 10,
+  "within_200ms": 0.92,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 20.67,
+    "err": 0.38,
+    "text": "Na-na re, na-na re, na-na re, na-na re"
+   },
+   {
+    "line": 15,
+    "t": 85.87,
+    "err": 0.78,
+    "text": "Chal, chal, bahta chal"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 20,
+  "within_100ms": 0.67
+ },
+ "silent_words": [
+  {
+   "line": 14,
+   "t": 84.8,
+   "word": "chal,"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 224.04,
+   "t1": 231.17
+  }
+ ],
+ "lyric_coverage": 0.88,
+ "notes": [],
+ "asr": {
+  "matched": 101,
+  "bias_ms": 140,
+  "median_ms": 110,
+  "within300": 0.7,
+  "lines_checked": 20,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "1 words shown over silence",
+  "1 sung stretches without lyrics"
+ ]
+}

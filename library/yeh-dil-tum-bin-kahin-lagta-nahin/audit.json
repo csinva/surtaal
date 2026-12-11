@@ -1,0 +1,62 @@
+{
+ "slug": "yeh-dil-tum-bin-kahin-lagta-nahin",
+ "title": "Yeh Dil Tum Bin Kahin Lagta Nahin",
+ "lyric_lines": 60,
+ "integrity": [],
+ "line_starts": {
+  "measured": 29,
+  "median_ms": 20,
+  "within_200ms": 0.97,
+  "flagged": [
+   {
+    "line": 58,
+    "t": 359.6,
+    "err": -0.7,
+    "text": "Ye dil tum bin kaheen lagta naheen"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 13,
+  "median_ms": 340,
+  "within_100ms": 0.31
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.98,
+ "notes": [],
+ "asr": {
+  "matched": 274,
+  "bias_ms": 420,
+  "median_ms": 220,
+  "within300": 0.67,
+  "lines_checked": 60,
+  "flagged": [
+   {
+    "line": 7,
+    "t": 57.22,
+    "off": 0.5,
+    "text": "Jaanevfa ham kya karen"
+   },
+   {
+    "line": 37,
+    "t": 238.38,
+    "off": 0.6,
+    "text": "Tanha naheen ham kya karen"
+   },
+   {
+    "line": 58,
+    "t": 359.6,
+    "off": -0.59,
+    "text": "Ye dil tum bin kaheen lagta naheen"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "3 lines disagree with the speech model"
+ ],
+ "tier": 3
+}

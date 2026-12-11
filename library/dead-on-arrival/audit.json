@@ -1,0 +1,118 @@
+{
+ "slug": "dead-on-arrival",
+ "title": "Dead on Arrival",
+ "lyric_lines": 40,
+ "integrity": [],
+ "line_starts": {
+  "measured": 33,
+  "median_ms": 10,
+  "within_200ms": 0.85,
+  "flagged": [
+   {
+    "line": 9,
+    "t": 44.22,
+    "err": 0.51,
+    "text": "I know I'm not your favorite record"
+   },
+   {
+    "line": 18,
+    "t": 95.0,
+    "err": 0.38,
+    "text": "A rivalry goes so deep"
+   },
+   {
+    "line": 23,
+    "t": 115.81,
+    "err": 0.64,
+    "text": "The songs you grow to like never stick at first (songs you grow to like)"
+   },
+   {
+    "line": 35,
+    "t": 164.32,
+    "err": -0.67,
+    "text": "Flip me over"
+   },
+   {
+    "line": 36,
+    "t": 167.8,
+    "err": 0.44,
+    "text": "I know I'm not your favorite record"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 15,
+  "median_ms": 30,
+  "within_100ms": 0.6
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.94,
+ "notes": [
+  {
+   "line": 8,
+   "t": 41.23,
+   "gap": 0.35,
+   "text": "Flip me over"
+  },
+  {
+   "line": 19,
+   "t": 99.85,
+   "gap": 0.32,
+   "text": "Between me and this loss of sleep over you"
+  },
+  {
+   "line": 20,
+   "t": 104.3,
+   "gap": -0.45,
+   "text": "This is side one (this is my side one)"
+  },
+  {
+   "line": 31,
+   "t": 149.88,
+   "gap": 0.34,
+   "text": "So"
+  },
+  {
+   "line": 33,
+   "t": 157.74,
+   "gap": 1.04,
+   "text": "Flip me over"
+  },
+  {
+   "line": 34,
+   "t": 162.59,
+   "gap": 1.22,
+   "text": "This is side one"
+  },
+  {
+   "line": 37,
+   "t": 172.39,
+   "gap": 0.42,
+   "text": "The songs you grow to like never stick at first"
+  }
+ ],
+ "asr": {
+  "matched": 191,
+  "bias_ms": 160,
+  "median_ms": 120,
+  "within300": 0.75,
+  "lines_checked": 38,
+  "flagged": [
+   {
+    "line": 25,
+    "t": 121.8,
+    "off": -0.6,
+    "text": "And here is your..."
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "7 lines where lyric and note start apart",
+  "5 line starts off",
+  "1 lines disagree with the speech model"
+ ],
+ "tier": 3
+}

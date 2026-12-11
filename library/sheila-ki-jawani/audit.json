@@ -1,0 +1,152 @@
+{
+ "slug": "sheila-ki-jawani",
+ "title": "Sheila Ki Jawani",
+ "lyric_lines": 94,
+ "integrity": [],
+ "line_starts": {
+  "measured": 15,
+  "median_ms": 120,
+  "within_200ms": 0.6,
+  "flagged": [
+   {
+    "line": 1,
+    "t": 10.92,
+    "err": 0.77,
+    "text": "But you're never gonna get it"
+   },
+   {
+    "line": 2,
+    "t": 12.07,
+    "err": -0.59,
+    "text": "Tere haath kabhi na aani"
+   },
+   {
+    "line": 10,
+    "t": 33.9,
+    "err": 0.34,
+    "text": "Maane na maane koi"
+   },
+   {
+    "line": 17,
+    "t": 48.24,
+    "err": 0.36,
+    "text": "(What's my name?, What's my name?, What's my name?...)"
+   },
+   {
+    "line": 63,
+    "t": 205.72,
+    "err": 0.74,
+    "text": "But you're never gonna get it"
+   },
+   {
+    "line": 87,
+    "t": 257.28,
+    "err": 0.3,
+    "text": "(sheila)ain't nobody got a body like (sheila)"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 10,
+  "median_ms": 180,
+  "within_100ms": 0.3
+ },
+ "silent_words": [
+  {
+   "line": 27,
+   "t": 99.91,
+   "word": "silly!)"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 88.27,
+   "t1": 90.79
+  },
+  {
+   "t0": 93.15,
+   "t1": 94.76
+  }
+ ],
+ "lyric_coverage": 0.88,
+ "notes": [
+  {
+   "line": 33,
+   "t": 114.69,
+   "gap": 1.36,
+   "text": "Haaye re aise tarse humko"
+  },
+  {
+   "line": 47,
+   "t": 171.6,
+   "gap": 0.27,
+   "text": "Paisa, gaadi, mehenga ghar"
+  },
+  {
+   "line": 56,
+   "t": 190.73,
+   "gap": 1.36,
+   "text": "Haaye re aise tarse humko"
+  },
+  {
+   "line": 58,
+   "t": 195.47,
+   "gap": 0.34,
+   "text": "Sookhey dil pe megha ban ke"
+  },
+  {
+   "line": 68,
+   "t": 214.03,
+   "gap": 0.26,
+   "text": "Ab dil karta hai haule haule se"
+  }
+ ],
+ "asr": {
+  "matched": 223,
+  "bias_ms": 110,
+  "median_ms": 140,
+  "within300": 0.7,
+  "lines_checked": 58,
+  "flagged": [
+   {
+    "line": 25,
+    "t": 66.73,
+    "off": -0.57,
+    "text": "Main tere haath na aani"
+   },
+   {
+    "line": 35,
+    "t": 120.59,
+    "off": -0.84,
+    "text": "Teri nazariya barse re..."
+   },
+   {
+    "line": 61,
+    "t": 201.46,
+    "off": 1.18,
+    "text": "But you're never gonna get it"
+   },
+   {
+    "line": 72,
+    "t": 224.34,
+    "off": 1.09,
+    "text": "(What's my name?, What's my name?, What's my name?...)"
+   },
+   {
+    "line": 92,
+    "t": 269.42,
+    "off": -1.09,
+    "text": "Drive you crazy coz my name is (sheila)"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "6 line starts off",
+  "5 lines disagree with the speech model",
+  "1 words shown over silence",
+  "5 lines where lyric and note start apart",
+  "2 sung stretches without lyrics"
+ ]
+}

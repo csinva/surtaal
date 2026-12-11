@@ -1,0 +1,67 @@
+{
+ "slug": "raataan-lambiyan",
+ "title": "Raataan Lambiyan",
+ "lyric_lines": 41,
+ "integrity": [],
+ "line_starts": {
+  "measured": 11,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 8,
+  "median_ms": 190,
+  "within_100ms": 0.0
+ },
+ "silent_words": [
+  {
+   "line": 46,
+   "t": 218.09,
+   "word": "re"
+  },
+  {
+   "line": 47,
+   "t": 221.17,
+   "word": "re"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 12.07,
+   "t1": 14.24
+  },
+  {
+   "t0": 18.0,
+   "t1": 21.43
+  },
+  {
+   "t0": 77.3,
+   "t1": 80.51
+  }
+ ],
+ "lyric_coverage": 0.78,
+ "notes": [],
+ "asr": {
+  "matched": 61,
+  "bias_ms": 150,
+  "median_ms": 90,
+  "within300": 0.72,
+  "lines_checked": 17,
+  "flagged": [
+   {
+    "line": 41,
+    "t": 185.95,
+    "off": 5.93,
+    "text": "Katein tere sang aan, sang aan re"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines disagree with the speech model",
+  "2 words shown over silence",
+  "3 sung stretches without lyrics"
+ ]
+}

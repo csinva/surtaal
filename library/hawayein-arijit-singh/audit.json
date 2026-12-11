@@ -1,0 +1,46 @@
+{
+ "slug": "hawayein-arijit-singh",
+ "title": "Hawayein",
+ "lyric_lines": 44,
+ "integrity": [],
+ "line_starts": {
+  "measured": 6,
+  "median_ms": 5,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 105.64,
+   "t1": 107.42
+  }
+ ],
+ "lyric_coverage": 0.97,
+ "notes": [],
+ "asr": {
+  "matched": 142,
+  "bias_ms": 120,
+  "median_ms": 70,
+  "within300": 0.8,
+  "lines_checked": 29,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 2,
+    "t": 38.04,
+    "off": 1.01,
+    "text": "Main jo tera na hua"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 sung stretches without lyrics"
+ ]
+}

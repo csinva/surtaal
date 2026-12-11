@@ -1,0 +1,75 @@
+{
+ "slug": "in-aankhon-ki-masti",
+ "title": "In Aankhon Ki Masti",
+ "lyric_lines": 34,
+ "integrity": [],
+ "line_starts": {
+  "measured": 11,
+  "median_ms": 20,
+  "within_200ms": 0.91,
+  "flagged": [
+   {
+    "line": 16,
+    "t": 157.29,
+    "err": 0.36,
+    "text": "In aankhon ki masti ke..."
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 9,
+  "median_ms": 10,
+  "within_100ms": 0.89
+ },
+ "silent_words": [
+  {
+   "line": 1,
+   "t": 42.34,
+   "word": "ke..."
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 188.44,
+   "t1": 190.65
+  }
+ ],
+ "lyric_coverage": 0.69,
+ "notes": [],
+ "asr": {
+  "matched": 110,
+  "bias_ms": 240,
+  "median_ms": 230,
+  "within300": 0.56,
+  "lines_checked": 26,
+  "flagged": [
+   {
+    "line": 37,
+    "t": 329.88,
+    "off": 0.76,
+    "text": "Afsaane hazaaron hain"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 1,
+    "t": 36.97,
+    "off": 0.7,
+    "text": "In aankhon ki masti ke..."
+   },
+   {
+    "line": 33,
+    "t": 298.64,
+    "off": -0.64,
+    "text": "Is shamm-e-farozaan ke parvaane hazaaron hain"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "1 words shown over silence",
+  "1 sung stretches without lyrics"
+ ]
+}

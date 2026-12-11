@@ -1,0 +1,60 @@
+{
+ "slug": "mere-sapnon-ki-rani",
+ "title": "Mere Sapnon Ki Rani",
+ "lyric_lines": 41,
+ "integrity": [],
+ "line_starts": {
+  "measured": 9,
+  "median_ms": 20,
+  "within_200ms": 0.78,
+  "flagged": [
+   {
+    "line": 11,
+    "t": 101.46,
+    "err": 0.71,
+    "text": "Pyaar kee galiyaan, baagon kee kaliyaan"
+   },
+   {
+    "line": 22,
+    "t": 172.02,
+    "err": 0.27,
+    "text": "Door se mil ke chain naa aaye"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 10,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.93,
+ "notes": [
+  {
+   "line": 13,
+   "t": 117.61,
+   "gap": 0.28,
+   "text": "Pyaar kee galiyaan, baagon kee kaliyaan"
+  },
+  {
+   "line": 41,
+   "t": 279.98,
+   "gap": 0.29,
+   "text": "Beetee jae zindgaani, kab aaegee too?"
+  }
+ ],
+ "asr": {
+  "matched": 176,
+  "bias_ms": 145,
+  "median_ms": 85,
+  "within300": 0.84,
+  "lines_checked": 38,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "2 lines where lyric and note start apart"
+ ]
+}

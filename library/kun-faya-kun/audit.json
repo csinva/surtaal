@@ -1,0 +1,98 @@
+{
+ "slug": "kun-faya-kun",
+ "title": "Kun Faya Kun",
+ "lyric_lines": 39,
+ "integrity": [],
+ "line_starts": {
+  "measured": 18,
+  "median_ms": 10,
+  "within_200ms": 0.89,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 68.85,
+    "err": 0.47,
+    "text": "Rangreza, rangreza rangreza ho, rangreza, rangreza"
+   },
+   {
+    "line": 26,
+    "t": 355.09,
+    "err": 0.44,
+    "text": "Mann ke mere ye bharam Kachche mere ye karam"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 18,
+  "median_ms": 15,
+  "within_100ms": 0.78
+ },
+ "silent_words": [
+  {
+   "line": 12,
+   "t": 196.91,
+   "word": "Le-le"
+  },
+  {
+   "line": 38,
+   "t": 456.6,
+   "word": "hu"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 174.9,
+   "t1": 178.67
+  }
+ ],
+ "lyric_coverage": 0.98,
+ "notes": [],
+ "asr": {
+  "matched": 183,
+  "bias_ms": 250,
+  "median_ms": 190,
+  "within300": 0.63,
+  "lines_checked": 25,
+  "flagged": [
+   {
+    "line": 8,
+    "t": 131.28,
+    "off": -10.99,
+    "text": "Wo jo mujhmein samaaya, wo jo tujhmein samaaya Maula wahi-wahi maaya"
+   },
+   {
+    "line": 32,
+    "t": 387.78,
+    "off": 1.19,
+    "text": "Haq tuhi hai khudaya, sach tuhi hai khudaya"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 6,
+    "t": 109.31,
+    "off": -10.96,
+    "text": "Jab kahin pe kuch nahi, bhi nahi tha Wahi tha, wahi tha, wahi tha, wahi tha"
+   },
+   {
+    "line": 10,
+    "t": 152.96,
+    "off": 0.58,
+    "text": "Kun fayakun Kun fayakun Sadq allahu ali ul azeem"
+   },
+   {
+    "line": 14,
+    "t": 213.55,
+    "off": 2.6,
+    "text": "Sajra savera mere tann barse Kajra andhera teri jalti lau"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "2 lines disagree with the speech model",
+  "2 words shown over silence",
+  "1 sung stretches without lyrics"
+ ]
+}

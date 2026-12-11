@@ -1,0 +1,182 @@
+{
+ "slug": "rewrite-the-stars",
+ "title": "Rewrite the Stars",
+ "lyric_lines": 50,
+ "integrity": [],
+ "line_starts": {
+  "measured": 21,
+  "median_ms": 10,
+  "within_200ms": 0.86,
+  "flagged": [
+   {
+    "line": 5,
+    "t": 53.12,
+    "err": -0.27,
+    "text": "And fate is pulling you miles away"
+   },
+   {
+    "line": 17,
+    "t": 108.72,
+    "err": null,
+    "text": "You think it's easy",
+    "why": "starts in silence"
+   },
+   {
+    "line": 25,
+    "t": 145.1,
+    "err": 0.26,
+    "text": "No one can rewrite the stars"
+   },
+   {
+    "line": 49,
+    "t": 240.51,
+    "err": -0.28,
+    "text": "It's not a secret I try to hide"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 25,
+  "median_ms": 50,
+  "within_100ms": 0.68
+ },
+ "silent_words": [
+  {
+   "line": 16,
+   "t": 100.16,
+   "word": "tonight"
+  },
+  {
+   "line": 17,
+   "t": 108.72,
+   "word": "You"
+  },
+  {
+   "line": 17,
+   "t": 109.6,
+   "word": "think"
+  },
+  {
+   "line": 49,
+   "t": 240.51,
+   "word": "It's"
+  },
+  {
+   "line": 49,
+   "t": 242.67,
+   "word": "to"
+  },
+  {
+   "line": 49,
+   "t": 242.75,
+   "word": "hide"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 19.29,
+   "t1": 21.3
+  },
+  {
+   "t0": 24.02,
+   "t1": 26.48
+  }
+ ],
+ "lyric_coverage": 0.91,
+ "notes": [
+  {
+   "line": 17,
+   "t": 108.72,
+   "gap": 1.44,
+   "text": "You think it's easy"
+  },
+  {
+   "line": 18,
+   "t": 113.67,
+   "gap": 0.3,
+   "text": "You think I don't want to run to you"
+  },
+  {
+   "line": 19,
+   "t": 117.55,
+   "gap": -0.27,
+   "text": "But there are mountains"
+  },
+  {
+   "line": 26,
+   "t": 148.95,
+   "gap": 0.34,
+   "text": "How can you say you'll be mine?"
+  },
+  {
+   "line": 29,
+   "t": 160.36,
+   "gap": 0.36,
+   "text": "It's not up to you, it's not up to me"
+  },
+  {
+   "line": 31,
+   "t": 168.22,
+   "gap": 0.31,
+   "text": "How can we rewrite the stars?"
+  },
+  {
+   "line": 37,
+   "t": 191.92,
+   "gap": 0.37,
+   "text": "Is it impossible? Say that it's possible"
+  },
+  {
+   "line": 42,
+   "t": 208.28,
+   "gap": 0.33,
+   "text": "'Cause you are the one I was meant to find"
+  },
+  {
+   "line": 43,
+   "t": 212.48,
+   "gap": 0.38,
+   "text": "It's up to you, and it's up to me"
+  },
+  {
+   "line": 44,
+   "t": 216.04,
+   "gap": -0.37,
+   "text": "No one can say what we get to be"
+  },
+  {
+   "line": 49,
+   "t": 240.51,
+   "gap": 0.36,
+   "text": "It's not a secret I try to hide"
+  },
+  {
+   "line": 50,
+   "t": 244.38,
+   "gap": 0.45,
+   "text": "But I can't have you"
+  },
+  {
+   "line": 51,
+   "t": 248.27,
+   "gap": 0.31,
+   "text": "We're bound to break and my hands are tied"
+  }
+ ],
+ "asr": {
+  "matched": 347,
+  "bias_ms": 140,
+  "median_ms": 90,
+  "within300": 0.82,
+  "lines_checked": 50,
+  "flagged": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "13 lines where lyric and note start apart",
+  "4 line starts off",
+  "6 words shown over silence",
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

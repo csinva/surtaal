@@ -1,0 +1,118 @@
+{
+ "slug": "kabhi-kabhi-mere-dil-mein",
+ "title": "Kabhi Kabhi Mere Dil Mein",
+ "lyric_lines": 40,
+ "integrity": [],
+ "line_starts": {
+  "measured": 21,
+  "median_ms": 0,
+  "within_200ms": 0.9,
+  "flagged": [
+   {
+    "line": 21,
+    "t": 140.31,
+    "err": 0.89,
+    "text": "Kabhi-kabhi mere dil mein khyaal aathaa hai"
+   },
+   {
+    "line": 29,
+    "t": 226.25,
+    "err": 0.27,
+    "text": "Ki jaise bajati hain shehanaiyaan see raahoon mein"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 7,
+  "median_ms": 10,
+  "within_100ms": 0.57
+ },
+ "silent_words": [
+  {
+   "line": 39,
+   "t": 329.7,
+   "word": "hai"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 8.73,
+   "t1": 10.5
+  }
+ ],
+ "lyric_coverage": 0.94,
+ "notes": [
+  {
+   "line": 3,
+   "t": 15.67,
+   "gap": 0.84,
+   "text": "Teri nazar kee shuaa'on mein kho bhee sakati thi"
+  },
+  {
+   "line": 6,
+   "t": 29.99,
+   "gap": 0.29,
+   "text": "Guzar rahee hai kuch is tarah zindagi"
+  },
+  {
+   "line": 7,
+   "t": 32.73,
+   "gap": -0.41,
+   "text": "Jaise ise kisi ke sahare kee aarazu bhee nahin"
+  },
+  {
+   "line": 9,
+   "t": 44.26,
+   "gap": 0.39,
+   "text": "Bhatak rahee hai andheron mein zindagi meri"
+  },
+  {
+   "line": 11,
+   "t": 51.89,
+   "gap": 0.41,
+   "text": "Main jaanata hoon, meri hamanafaj"
+  },
+  {
+   "line": 12,
+   "t": 54.92,
+   "gap": 0.39,
+   "text": "Magar yoon hee kabhi-kabhi mere dil mein khyaal aathaa hai"
+  },
+  {
+   "line": 30,
+   "t": 234.69,
+   "gap": 0.32,
+   "text": "Suhagaraat hai, ghunghat utaa raha hoon main"
+  }
+ ],
+ "asr": {
+  "matched": 288,
+  "bias_ms": 160,
+  "median_ms": 100,
+  "within300": 0.73,
+  "lines_checked": 40,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 4,
+    "t": 22.2,
+    "off": 2.52,
+    "text": "Magar ye ho naa sakaa, aur ab ye aalam hai"
+   },
+   {
+    "line": 13,
+    "t": 62.8,
+    "off": 0.59,
+    "text": "Kabhi-kabhi mere dil mein khyaal aathaa hai"
+   }
+  ]
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "7 lines where lyric and note start apart",
+  "2 line starts off",
+  "1 words shown over silence",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

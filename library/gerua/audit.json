@@ -1,0 +1,68 @@
+{
+ "slug": "gerua",
+ "title": "Gerua",
+ "lyric_lines": 35,
+ "integrity": [],
+ "line_starts": {
+  "measured": 4,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 4,
+  "median_ms": 10,
+  "within_100ms": 0.75
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 12.17,
+   "t1": 14.86
+  },
+  {
+   "t0": 139.28,
+   "t1": 140.8
+  },
+  {
+   "t0": 216.65,
+   "t1": 224.76
+  },
+  {
+   "t0": 302.55,
+   "t1": 313.87
+  },
+  {
+   "t0": 316.18,
+   "t1": 320.13
+  },
+  {
+   "t0": 321.11,
+   "t1": 323.32
+  }
+ ],
+ "lyric_coverage": 0.83,
+ "notes": [],
+ "asr": {
+  "matched": 182,
+  "bias_ms": 160,
+  "median_ms": 60,
+  "within300": 0.75,
+  "lines_checked": 35,
+  "flagged": [
+   {
+    "line": 25,
+    "t": 244.97,
+    "off": 0.61,
+    "text": "Darja mujhe haasil hua"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines disagree with the speech model",
+  "6 sung stretches without lyrics"
+ ],
+ "tier": 1
+}

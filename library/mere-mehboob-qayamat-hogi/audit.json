@@ -1,0 +1,113 @@
+{
+ "slug": "mere-mehboob-qayamat-hogi",
+ "title": "Mere Mehboob Qayamat Hogi",
+ "lyric_lines": 30,
+ "integrity": [],
+ "line_starts": {
+  "measured": 15,
+  "median_ms": 20,
+  "within_200ms": 0.67,
+  "flagged": [
+   {
+    "line": 1,
+    "t": 28.86,
+    "err": 0.5,
+    "text": "Aaj rusva teri galiyon mein mohabbat hogi"
+   },
+   {
+    "line": 17,
+    "t": 146.08,
+    "err": 0.44,
+    "text": "Tujhse suna na jaata, sanam"
+   },
+   {
+    "line": 25,
+    "t": 205.06,
+    "err": 0.51,
+    "text": "Aur rahe vo tujh se pare"
+   },
+   {
+    "line": 30,
+    "t": 235.22,
+    "err": 0.56,
+    "text": "Mere mahboob, qayaamat hogi"
+   },
+   {
+    "line": 32,
+    "t": 251.89,
+    "err": 0.32,
+    "text": "Meri nazren to gila karti hain"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 7,
+  "median_ms": 20,
+  "within_100ms": 0.57
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 11.32,
+   "t1": 17.3
+  },
+  {
+   "t0": 124.47,
+   "t1": 127.48
+  },
+  {
+   "t0": 182.44,
+   "t1": 189.94
+  }
+ ],
+ "lyric_coverage": 0.74,
+ "notes": [],
+ "asr": {
+  "matched": 115,
+  "bias_ms": 220,
+  "median_ms": 180,
+  "within300": 0.58,
+  "lines_checked": 24,
+  "flagged": [
+   {
+    "line": 10,
+    "t": 85.81,
+    "off": -16.7,
+    "text": "Mere mahboob, qayaamat hogi"
+   },
+   {
+    "line": 11,
+    "t": 93.24,
+    "off": -16.06,
+    "text": "Aaj rusva teri galiyon mein mohabbat hogi"
+   },
+   {
+    "line": 14,
+    "t": 118.96,
+    "off": 0.52,
+    "text": "Mere mahboob"
+   },
+   {
+    "line": 34,
+    "t": 268.74,
+    "off": 0.51,
+    "text": "Mere mahboob"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 22,
+    "t": 176.32,
+    "off": 0.53,
+    "text": "Mere mahboob"
+   }
+  ]
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "5/30 line starts off",
+  "4/30 lines disagree with the speech model",
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

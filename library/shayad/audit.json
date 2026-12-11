@@ -1,0 +1,55 @@
+{
+ "slug": "shayad",
+ "title": "Shayad",
+ "lyric_lines": 21,
+ "integrity": [],
+ "line_starts": {
+  "measured": 9,
+  "median_ms": 130,
+  "within_200ms": 0.78,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 36.02,
+    "err": 0.54,
+    "text": "Milo mujhe kahin pe gum shayad"
+   },
+   {
+    "line": 4,
+    "t": 42.14,
+    "err": 0.51,
+    "text": "Jo tum na ho, rahenge hum nahin"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 25,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.75,
+ "notes": [],
+ "asr": {
+  "matched": 94,
+  "bias_ms": 185,
+  "median_ms": 80,
+  "within300": 0.76,
+  "lines_checked": 20,
+  "flagged": [
+   {
+    "line": 24,
+    "t": 224.16,
+    "off": 39.44,
+    "text": "Jo tum na ho..."
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "1 lines disagree with the speech model"
+ ]
+}

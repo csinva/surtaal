@@ -1,0 +1,64 @@
+{
+ "slug": "lute-koi-man-ka-nagar",
+ "title": "Lute Koi Man Ka Nagar",
+ "lyric_lines": 42,
+ "integrity": [],
+ "line_starts": {
+  "measured": 5,
+  "median_ms": 40,
+  "within_200ms": 0.8,
+  "flagged": [
+   {
+    "line": 25,
+    "t": 157.4,
+    "err": -0.95,
+    "text": "Mere dil ka chain"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 415,
+  "within_100ms": 0.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 0.2,
+   "t1": 20.74
+  },
+  {
+   "t0": 76.63,
+   "t1": 79.69
+  },
+  {
+   "t0": 212.79,
+   "t1": 217.09
+  }
+ ],
+ "lyric_coverage": 0.71,
+ "notes": [],
+ "asr": {
+  "matched": 92,
+  "bias_ms": 50,
+  "median_ms": 150,
+  "within300": 0.68,
+  "lines_checked": 26,
+  "flagged": [
+   {
+    "line": 5,
+    "t": 52.1,
+    "off": 0.52,
+    "text": "Ye to bada dhokha hai"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

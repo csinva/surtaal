@@ -1,0 +1,192 @@
+{
+ "slug": "here-it-goes-again",
+ "title": "Here It Goes Again",
+ "lyric_lines": 37,
+ "integrity": [],
+ "line_starts": {
+  "measured": 11,
+  "median_ms": 370,
+  "within_200ms": 0.09,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 19.54,
+    "err": 0.24,
+    "text": "It could be ten but then again"
+   },
+   {
+    "line": 8,
+    "t": 54.09,
+    "err": 0.69,
+    "text": "Oh, oh, here it goes again"
+   },
+   {
+    "line": 11,
+    "t": 74.8,
+    "err": 0.25,
+    "text": "Oh, just when you think, you're in control"
+   },
+   {
+    "line": 15,
+    "t": 97.81,
+    "err": 0.41,
+    "text": "Oh, oh, here it goes again"
+   },
+   {
+    "line": 16,
+    "t": 102.56,
+    "err": 0.3,
+    "text": "Oh, oh"
+   },
+   {
+    "line": 17,
+    "t": 105.77,
+    "err": 0.28,
+    "text": "Oh, here it goes*"
+   },
+   {
+    "line": 19,
+    "t": 116.22,
+    "err": 0.88,
+    "text": "Hey, hey"
+   },
+   {
+    "line": 20,
+    "t": 125.32,
+    "err": 0.97,
+    "text": "I guess there's got to be a break in the monotony"
+   },
+   {
+    "line": 21,
+    "t": 127.78,
+    "err": -0.37,
+    "text": "But Jesus when it rains how it pours"
+   },
+   {
+    "line": 22,
+    "t": 131.66,
+    "err": 0.7,
+    "text": "Throw on your clothes the second side of Surfer Rosa"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 270,
+  "within_100ms": 0.17
+ },
+ "silent_words": [
+  {
+   "line": 10,
+   "t": 63.83,
+   "word": "Now"
+  },
+  {
+   "line": 21,
+   "t": 127.78,
+   "word": "But"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 138.5,
+   "t1": 177.08
+  }
+ ],
+ "lyric_coverage": 0.69,
+ "notes": [
+  {
+   "line": 21,
+   "t": 127.78,
+   "gap": 0.41,
+   "text": "But Jesus when it rains how it pours"
+  },
+  {
+   "line": 26,
+   "t": 149.7,
+   "gap": 0.31,
+   "text": "Oh, here it goes"
+  },
+  {
+   "line": 31,
+   "t": 161.84,
+   "gap": 0.28,
+   "text": "Oh, here it"
+  },
+  {
+   "line": 32,
+   "t": 165.11,
+   "gap": 0.32,
+   "text": "I should have"
+  },
+  {
+   "line": 33,
+   "t": 167.84,
+   "gap": 0.51,
+   "text": "I should have known"
+  }
+ ],
+ "asr": {
+  "matched": 126,
+  "bias_ms": 240,
+  "median_ms": 280,
+  "within300": 0.52,
+  "lines_checked": 24,
+  "flagged": [
+   {
+    "line": 7,
+    "t": 42.7,
+    "off": 3.32,
+    "text": "Oh, here it goes again"
+   },
+   {
+    "line": 15,
+    "t": 97.72,
+    "off": 7.59,
+    "text": "Oh, oh, here it goes again"
+   },
+   {
+    "line": 17,
+    "t": 105.75,
+    "off": 11.94,
+    "text": "Oh, here it goes*"
+   },
+   {
+    "line": 25,
+    "t": 143.25,
+    "off": 7.35,
+    "text": "Oh, here it goes again"
+   },
+   {
+    "line": 26,
+    "t": 149.7,
+    "off": 6.78,
+    "text": "Oh, here it goes"
+   },
+   {
+    "line": 36,
+    "t": 174.59,
+    "off": 22.11,
+    "text": "Oh, oh, here it goes it again"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 18,
+    "t": 112.32,
+    "off": 13.84,
+    "text": "Yeah, oh, here it goes again"
+   }
+  ]
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "line starts off by 370 ms (median)",
+  "10/37 line starts off",
+  "6/37 lines disagree with the speech model",
+  "5 lines where lyric and note start apart",
+  "2 words shown over silence",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

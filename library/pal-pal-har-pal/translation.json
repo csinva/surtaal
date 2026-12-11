@@ -1,0 +1,342 @@
+{
+ "lines": {
+  "Pal pal pal pal, har pal, har pal": "Moment, moment, moment, moment, every moment, every moment",
+  "Kaise katega pal, har pal, har pal": "How will each moment pass, every moment, every moment",
+  "Dil dil dil dil mein machi hai machi": "In my heart, heart, heart, heart, a stir has arisen, arisen",
+  "Machi hai halchal halchal halchal": "A turmoil has arisen, turmoil, turmoil",
+  "Ha ha ha ha ha ha la la la la la la": "Ha ha ha ha ha ha la la la la la la",
+  "O hamasphar, lagta hai dar": "O companion, I feel afraid",
+  "Raat kate na kabhi ho sahar": "May the night never end, may dawn never come",
+  "Is pal mein, simte umar": "In this moment, let a whole lifetime be folded",
+  "Raat kate na kabhi ho sahar (raat kate na kabhi ho sahar)": "May the night never end, may dawn never come (may the night never end, may dawn never come)",
+  "Tu jo hai saath mere to dagar": "Since you are with me, the path",
+  "Lage ke jaise khubsoorat ghar": "Seems like a beautiful home",
+  "Tu jo hai saath to ye ambar": "Since you are with me, this sky",
+  "Lage ke jaise saaya ho sar par": "Seems as if a shade is over my head",
+  "Tere kaandhe par rakhkar sar": "Resting my head on your shoulder",
+  "Yun hi kat jaae saari umar": "May my whole life pass just like this",
+  "Ha ha ha ha la la la la la la hamm hamm": "Ha ha ha ha la la la la la la hamm hamm",
+  "Kal kya ho, kisko khabar": "What tomorrow holds, who knows",
+  "Lagta hai dar, lagta hai dar": "I feel afraid, I feel afraid",
+  "A a a a": "Ah ah ah ah",
+  "Achchha bataao": "Okay, tell me",
+  "Dil ki itni saari baaten": "So many things the heart holds",
+  "Kaise likhoge is chhote khat par": "How will you write them on this little letter?",
+  "Dil par toota hai ye kaisa kahar": "What a calamity has struck my heart",
+  "Tumko paakar khone ka hai dar": "Having found you, I fear losing you",
+  "Pyaar ka ye rhaai aakhar": "These two and a half letters of love",
+  "Pal pal pal, har pal, har pal": "Moment, moment, moment, every moment, every moment",
+  "Dil dil dil dil mein machi hai machi (dil dil dil dil mein machi hai machi)": "In my heart a stir has arisen, arisen (in my heart a stir has arisen, arisen)",
+  "Machi hai halchal halchal halchal (machi hai halchal halchal halchal)": "A turmoil has arisen, turmoil, turmoil (a turmoil has arisen, turmoil, turmoil)",
+  "Kaise katega pal, har pal, har pal (kaise katega pal, har pal, har pal)": "How will each moment pass, every moment, every moment (how will each moment pass, every moment, every moment)",
+  "La la la la la la la la (ha ha ha ha ha ha ha la la)": "La la la la la la la la (ha ha ha ha ha ha ha la la)",
+  "La la la la la la la la (la la la la la la hamm ha)": "La la la la la la la la (la la la la la la hamm ha)"
+ },
+ "words": {
+  "Pal pal pal pal, har pal, har pal": [
+   "Moment",
+   "moment",
+   "moment",
+   "moment,",
+   "every",
+   "moment,",
+   "every",
+   "moment"
+  ],
+  "Kaise katega pal, har pal, har pal": [
+   "How",
+   "will pass",
+   "the moment,",
+   "every",
+   "moment,",
+   "every",
+   "moment"
+  ],
+  "Dil dil dil dil mein machi hai machi": [
+   "In the heart",
+   "heart",
+   "heart",
+   "heart",
+   "",
+   "has arisen",
+   "",
+   "arisen"
+  ],
+  "Machi hai halchal halchal halchal": [
+   "Has arisen",
+   "",
+   "turmoil",
+   "turmoil",
+   "turmoil"
+  ],
+  "Ha ha ha ha ha ha la la la la la la": [
+   "Ha",
+   "ha",
+   "ha",
+   "ha",
+   "ha",
+   "ha",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la"
+  ],
+  "O hamasphar, lagta hai dar": [
+   "O",
+   "companion,",
+   "I feel",
+   "",
+   "afraid"
+  ],
+  "Raat kate na kabhi ho sahar": [
+   "May the night",
+   "end",
+   "not,",
+   "never",
+   "come",
+   "the dawn"
+  ],
+  "Is pal mein, simte umar": [
+   "In this",
+   "moment",
+   "",
+   "let fold up",
+   "a lifetime"
+  ],
+  "Raat kate na kabhi ho sahar (raat kate na kabhi ho sahar)": [
+   "May the night",
+   "end",
+   "not,",
+   "never",
+   "come",
+   "the dawn",
+   "(may the night",
+   "end",
+   "not,",
+   "never",
+   "come",
+   "the dawn)"
+  ],
+  "Tu jo hai saath mere to dagar": [
+   "Since you",
+   "",
+   "are",
+   "with",
+   "me,",
+   "so the",
+   "path"
+  ],
+  "Lage ke jaise khubsoorat ghar": [
+   "Seems",
+   "",
+   "like a",
+   "beautiful",
+   "home"
+  ],
+  "Tu jo hai saath to ye ambar": [
+   "Since you",
+   "",
+   "are",
+   "with me,",
+   "then",
+   "this",
+   "sky"
+  ],
+  "Lage ke jaise saaya ho sar par": [
+   "Seems",
+   "",
+   "as if",
+   "a shade",
+   "is",
+   "over my head",
+   ""
+  ],
+  "Tere kaandhe par rakhkar sar": [
+   "On your",
+   "shoulder",
+   "",
+   "resting",
+   "my head"
+  ],
+  "Yun hi kat jaae saari umar": [
+   "Just",
+   "like this",
+   "may pass",
+   "",
+   "all my",
+   "life"
+  ],
+  "Ha ha ha ha la la la la la la hamm hamm": [
+   "Ha",
+   "ha",
+   "ha",
+   "ha",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "hamm",
+   "hamm"
+  ],
+  "Kal kya ho, kisko khabar": [
+   "Tomorrow",
+   "what",
+   "may be,",
+   "who",
+   "knows"
+  ],
+  "Lagta hai dar, lagta hai dar": [
+   "I feel",
+   "",
+   "afraid,",
+   "I feel",
+   "",
+   "afraid"
+  ],
+  "A a a a": [
+   "Ah",
+   "ah",
+   "ah",
+   "ah"
+  ],
+  "Achchha bataao": [
+   "Okay,",
+   "tell me"
+  ],
+  "Dil ki itni saari baaten": [
+   "Of the heart",
+   "",
+   "so",
+   "many",
+   "things"
+  ],
+  "Kaise likhoge is chhote khat par": [
+   "How",
+   "will you write",
+   "on this",
+   "little",
+   "letter?",
+   ""
+  ],
+  "Dil par toota hai ye kaisa kahar": [
+   "Upon my heart",
+   "",
+   "has struck",
+   "",
+   "",
+   "what a",
+   "calamity"
+  ],
+  "Tumko paakar khone ka hai dar": [
+   "Having found you,",
+   "",
+   "to lose you",
+   "",
+   "is the",
+   "fear"
+  ],
+  "Pyaar ka ye rhaai aakhar": [
+   "Of love",
+   "",
+   "these",
+   "two and a half",
+   "letters"
+  ],
+  "Pal pal pal, har pal, har pal": [
+   "Moment",
+   "moment",
+   "moment,",
+   "every",
+   "moment,",
+   "every",
+   "moment"
+  ],
+  "Dil dil dil dil mein machi hai machi (dil dil dil dil mein machi hai machi)": [
+   "In the heart",
+   "heart",
+   "heart",
+   "heart",
+   "",
+   "has arisen",
+   "",
+   "arisen",
+   "(in the heart",
+   "heart",
+   "heart",
+   "heart",
+   "",
+   "has arisen",
+   "",
+   "arisen)"
+  ],
+  "Machi hai halchal halchal halchal (machi hai halchal halchal halchal)": [
+   "Has arisen",
+   "",
+   "turmoil",
+   "turmoil",
+   "turmoil",
+   "(has arisen",
+   "",
+   "turmoil",
+   "turmoil",
+   "turmoil)"
+  ],
+  "Kaise katega pal, har pal, har pal (kaise katega pal, har pal, har pal)": [
+   "How",
+   "will pass",
+   "the moment,",
+   "every",
+   "moment,",
+   "every",
+   "moment",
+   "(how",
+   "will pass",
+   "the moment,",
+   "every",
+   "moment,",
+   "every",
+   "moment)"
+  ],
+  "La la la la la la la la (ha ha ha ha ha ha ha la la)": [
+   "La",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "(ha",
+   "ha",
+   "ha",
+   "ha",
+   "ha",
+   "ha",
+   "ha",
+   "la",
+   "la)"
+  ],
+  "La la la la la la la la (la la la la la la hamm ha)": [
+   "La",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "(la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "la",
+   "hamm",
+   "ha)"
+  ]
+ }
+}

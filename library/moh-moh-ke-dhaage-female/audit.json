@@ -1,0 +1,46 @@
+{
+ "slug": "moh-moh-ke-dhaage-female",
+ "title": "Moh Moh Ke Dhaage (Female)",
+ "lyric_lines": 39,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 0,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 179.4,
+   "t1": 233.61
+  }
+ ],
+ "lyric_coverage": 0.81,
+ "notes": [],
+ "asr": {
+  "matched": 126,
+  "bias_ms": 200,
+  "median_ms": 75,
+  "within300": 0.82,
+  "lines_checked": 28,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 29,
+    "t": 235.08,
+    "off": 0.9,
+    "text": "Ke teri jhoothi baaten main saari maan lun"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 sung stretches without lyrics"
+ ]
+}

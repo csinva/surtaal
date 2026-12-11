@@ -1,0 +1,239 @@
+{
+ "lines": {
+  "Na hai ye paana": "This isn't gaining",
+  "Na khona hi hai": "nor is it losing",
+  "Tera na hona jaane": "Your absence, who knows",
+  "Kyun hona hi hai": "why, feels like presence",
+  "Tum se hi din hota hai": "My day dawns only with you",
+  "Surmayi shaam aati hai": "the dusky evening comes",
+  "Tum se hi tum se hi": "Because of you, only you",
+  "Har ghadi saans aati hai": "every moment I breathe",
+  "Zindagi kehlaati hai": "and it's called life",
+  "Na hai yeh paana": "This isn't gaining",
+  "Aankho mein aankhein teri": "Your eyes in my eyes",
+  "Baahon mein bahein teri": "your arms in my arms",
+  "Mera na mujh me kuchh raha hoona kya": "Nothing of me is left in me, is it?",
+  "Baaton mein baatein teri": "Your words in all my words",
+  "Raatein saugaatein teri": "the nights are your gifts",
+  "Kyun tera sab ye ho gaya hoona kya": "Why has all of me become yours?",
+  "Main kahin bhi jaata hoon": "Wherever I go",
+  "Tum se hi mil jaata hoon": "I end up meeting you",
+  "Shor mein khamoshi hai": "There's silence in the noise",
+  "Thodi si behoshi hai": "a little bit of delirium",
+  "Aadha sa waada kabhi": "Sometimes a half promise",
+  "Aadhe se zyada kabhi": "sometimes more than half",
+  "Jee chahe karloon iss tarah wafa ka": "I want to keep faith like this",
+  "Chhode na chhoote kabhi": "never let go, never slipping away",
+  "Tode na toote kabhi": "never broken, however hard you pull",
+  "Jo dhaaga tum se judd gaya wafa ka": "this thread of faith that ties me to you",
+  "Main tera sarmaya hoon": "I am your treasure",
+  "Jo bhi main bann paya hoon": "whatever I've managed to become",
+  "Raaste mil jaate hain": "Paths are found",
+  "Manzilein mil jaati hain": "destinations are found"
+ },
+ "words": {
+  "Na hai ye paana": [
+   "Neither",
+   "is",
+   "this",
+   "gaining"
+  ],
+  "Na khona hi hai": [
+   "Nor",
+   "losing",
+   "",
+   "is it"
+  ],
+  "Tera na hona jaane": [
+   "Your",
+   "absence",
+   "",
+   "who knows"
+  ],
+  "Kyun hona hi hai": [
+   "Why",
+   "must it",
+   "even",
+   "be?"
+  ],
+  "Tum se hi din hota hai": [
+   "Only with",
+   "you",
+   "",
+   "my day",
+   "dawns",
+   ""
+  ],
+  "Surmayi shaam aati hai": [
+   "Dusky",
+   "evening",
+   "comes",
+   ""
+  ],
+  "Tum se hi tum se hi": [
+   "From",
+   "you",
+   "alone,",
+   "from",
+   "you",
+   "alone"
+  ],
+  "Har ghadi saans aati hai": [
+   "Every",
+   "moment",
+   "breath",
+   "comes",
+   ""
+  ],
+  "Zindagi kehlaati hai": [
+   "Life",
+   "it's called",
+   ""
+  ],
+  "Na hai yeh paana": [
+   "Neither",
+   "is",
+   "this",
+   "gaining"
+  ],
+  "Aankho mein aankhein teri": [
+   "In my eyes",
+   "",
+   "the eyes",
+   "of yours"
+  ],
+  "Baahon mein bahein teri": [
+   "In my arms",
+   "",
+   "the arms",
+   "of yours"
+  ],
+  "Mera na mujh me kuchh raha hoona kya": [
+   "Of mine",
+   "nothing",
+   "in me",
+   "",
+   "",
+   "is left,",
+   "is it",
+   "now?"
+  ],
+  "Baaton mein baatein teri": [
+   "In my words",
+   "",
+   "the words",
+   "of yours"
+  ],
+  "Raatein saugaatein teri": [
+   "Nights",
+   "are gifts",
+   "of yours"
+  ],
+  "Kyun tera sab ye ho gaya hoona kya": [
+   "Why",
+   "yours",
+   "all",
+   "this",
+   "has",
+   "become,",
+   "isn't it",
+   "so?"
+  ],
+  "Main kahin bhi jaata hoon": [
+   "Me,",
+   "wherever",
+   "",
+   "I go",
+   ""
+  ],
+  "Tum se hi mil jaata hoon": [
+   "In you",
+   "",
+   "alone",
+   "I",
+   "am found",
+   ""
+  ],
+  "Shor mein khamoshi hai": [
+   "In the noise",
+   "",
+   "silence",
+   "is"
+  ],
+  "Thodi si behoshi hai": [
+   "A little",
+   "",
+   "delirium",
+   "there is"
+  ],
+  "Aadha sa waada kabhi": [
+   "Half",
+   "a",
+   "promise",
+   "sometimes"
+  ],
+  "Aadhe se zyada kabhi": [
+   "More than half",
+   "",
+   "",
+   "sometimes"
+  ],
+  "Jee chahe karloon iss tarah wafa ka": [
+   "My heart",
+   "wants",
+   "to keep",
+   "such",
+   "",
+   "faith",
+   ""
+  ],
+  "Chhode na chhoote kabhi": [
+   "Let go,",
+   "still",
+   "it slips",
+   "never"
+  ],
+  "Tode na toote kabhi": [
+   "Pull",
+   "as you may,",
+   "it breaks",
+   "never"
+  ],
+  "Jo dhaaga tum se judd gaya wafa ka": [
+   "That",
+   "thread",
+   "to you",
+   "",
+   "",
+   "tied,",
+   "of faith",
+   ""
+  ],
+  "Main tera sarmaya hoon": [
+   "I",
+   "your",
+   "treasure",
+   "am"
+  ],
+  "Jo bhi main bann paya hoon": [
+   "Whatever",
+   "",
+   "I've",
+   "become",
+   "",
+   ""
+  ],
+  "Raaste mil jaate hain": [
+   "Paths",
+   "are found",
+   "",
+   ""
+  ],
+  "Manzilein mil jaati hain": [
+   "Destinations",
+   "are found",
+   "",
+   ""
+  ]
+ }
+}

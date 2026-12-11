@@ -1,0 +1,44 @@
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+sources/
+*.log
+reanalyse.log
+.certs/
+
+# the song library is tracked, but only with its audio encrypted (see surtaal/vault.py):
+# never plain audio, never a key
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.aac
+audio.key
+audio-key.js
+key
+*.key
+
+# songs kept on this computer only (each folder has a LOCAL marker; listed in library/songs-local.js)
+library/songs-local.js
+library/*/LOCAL
+library/blood-doll/
+library/brainpower/
+library/celebrity-skin/
+library/cherub-rock/
+library/day-late-dollar-short/
+library/electric-version/
+library/epic/
+library/flirtin-with-disaster/
+library/gimme-shelter/
+library/next-to-you/
+library/nightmare/
+library/orange-crush/
+library/pleasure-pleasure/
+library/reptilia/
+library/suffragette-city/
+library/time-we-had/
+library/tom-sawyer/
+library/vasoline/
+library/wont-get-fooled-again/

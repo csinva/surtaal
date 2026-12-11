@@ -1,0 +1,55 @@
+{
+ "slug": "pehla-nasha",
+ "title": "Pehla Nasha",
+ "lyric_lines": 32,
+ "integrity": [],
+ "line_starts": {
+  "measured": 21,
+  "median_ms": 10,
+  "within_200ms": 0.95,
+  "flagged": [
+   {
+    "line": 12,
+    "t": 148.0,
+    "err": 0.27,
+    "text": "Ya main jhool jaaun in ghataaon mein kahin"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 4,
+  "median_ms": 10,
+  "within_100ms": 0.75
+ },
+ "silent_words": [
+  {
+   "line": 28,
+   "t": 263.69,
+   "word": "pehla"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.96,
+ "notes": [],
+ "asr": {
+  "matched": 158,
+  "bias_ms": 180,
+  "median_ms": 80,
+  "within300": 0.72,
+  "lines_checked": 30,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 3,
+    "t": 72.93,
+    "off": 0.57,
+    "text": "Pehla nasha, pehla khumaar"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 words shown over silence"
+ ]
+}

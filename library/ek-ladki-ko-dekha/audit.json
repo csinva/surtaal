@@ -1,0 +1,39 @@
+{
+ "slug": "ek-ladki-ko-dekha",
+ "title": "Ek Ladki Ko Dekha",
+ "lyric_lines": 22,
+ "integrity": [],
+ "line_starts": {
+  "measured": 7,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 3,
+  "median_ms": 30,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.98,
+ "notes": [],
+ "asr": {
+  "matched": 128,
+  "bias_ms": 240,
+  "median_ms": 100,
+  "within300": 0.8,
+  "lines_checked": 21,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 8,
+    "t": 124.91,
+    "off": 8.78,
+    "text": "Ek ladkee ko dekha to aisa lagaa"
+   }
+  ]
+ },
+ "verdict": "PASS",
+ "reasons": []
+}

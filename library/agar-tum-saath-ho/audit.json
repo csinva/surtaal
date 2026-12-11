@@ -1,0 +1,98 @@
+{
+ "slug": "agar-tum-saath-ho",
+ "title": "Agar Tum Saath Ho",
+ "lyric_lines": 48,
+ "integrity": [],
+ "line_starts": {
+  "measured": 17,
+  "median_ms": 20,
+  "within_200ms": 0.88,
+  "flagged": [
+   {
+    "line": 20,
+    "t": 137.46,
+    "err": 0.28,
+    "text": "Hoti lafzon ki dhokebaazi"
+   },
+   {
+    "line": 30,
+    "t": 225.74,
+    "err": 0.34,
+    "text": "Aankhon mein tumko bharoon"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 5,
+  "median_ms": 10,
+  "within_100ms": 0.8
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.98,
+ "notes": [],
+ "asr": {
+  "matched": 170,
+  "bias_ms": 220,
+  "median_ms": 185,
+  "within300": 0.6,
+  "lines_checked": 45,
+  "flagged": [
+   {
+    "line": 9,
+    "t": 91.08,
+    "off": 0.87,
+    "text": "Behti Rehti"
+   },
+   {
+    "line": 16,
+    "t": 121.32,
+    "off": 1.09,
+    "text": "Agar tum sath ho"
+   },
+   {
+    "line": 35,
+    "t": 257.03,
+    "off": 0.85,
+    "text": "Tere sapnon mein hai na raazi"
+   },
+   {
+    "line": 42,
+    "t": 290.9,
+    "off": 0.91,
+    "text": "Agar tum sath ho"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 12,
+    "t": 106.89,
+    "off": 0.57,
+    "text": "Meri duniya hai"
+   },
+   {
+    "line": 25,
+    "t": 201.83,
+    "off": -0.61,
+    "text": "Palkein jhapakte hi"
+   },
+   {
+    "line": 33,
+    "t": 247.89,
+    "off": 0.99,
+    "text": "Agar tum sath ho"
+   },
+   {
+    "line": 47,
+    "t": 313.14,
+    "off": 0.75,
+    "text": "Har gham fisal jaaye"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "4 lines disagree with the speech model"
+ ]
+}

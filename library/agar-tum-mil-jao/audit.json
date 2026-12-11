@@ -1,0 +1,50 @@
+{
+ "slug": "agar-tum-mil-jao",
+ "title": "Agar Tum Mil Jao",
+ "lyric_lines": 50,
+ "integrity": [],
+ "line_starts": {
+  "measured": 33,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 1,
+  "median_ms": 480,
+  "within_100ms": 0.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 86.54,
+   "t1": 88.42
+  },
+  {
+   "t0": 187.51,
+   "t1": 194.43
+  }
+ ],
+ "lyric_coverage": 0.75,
+ "notes": [],
+ "asr": {
+  "matched": 158,
+  "bias_ms": 160,
+  "median_ms": 60,
+  "within300": 0.88,
+  "lines_checked": 40,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 55,
+    "t": 333.2,
+    "off": -6.07,
+    "text": "Zamaana chhod denge ham"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 sung stretches without lyrics"
+ ]
+}

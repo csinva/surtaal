@@ -1,0 +1,86 @@
+{
+ "slug": "tu-shayar-hai-main-teri-shayari",
+ "title": "Tu Shayar Hai Main Teri Shayari",
+ "lyric_lines": 34,
+ "integrity": [],
+ "line_starts": {
+  "measured": 11,
+  "median_ms": 20,
+  "within_200ms": 0.91,
+  "flagged": [
+   {
+    "line": 16,
+    "t": 172.12,
+    "err": 0.23,
+    "text": "Tujhe milne ko dil karta hai"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 8,
+  "median_ms": 20,
+  "within_100ms": 0.62
+ },
+ "silent_words": [
+  {
+   "line": 1,
+   "t": 28.95,
+   "word": "main"
+  },
+  {
+   "line": 19,
+   "t": 190.44,
+   "word": "main"
+  },
+  {
+   "line": 29,
+   "t": 290.84,
+   "word": "Tu"
+  },
+  {
+   "line": 29,
+   "t": 290.93,
+   "word": "deevaana,"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 100.93,
+   "t1": 102.47
+  },
+  {
+   "t0": 343.13,
+   "t1": 350.52
+  },
+  {
+   "t0": 351.1,
+   "t1": 352.74
+  }
+ ],
+ "lyric_coverage": 0.82,
+ "notes": [],
+ "asr": {
+  "matched": 177,
+  "bias_ms": 150,
+  "median_ms": 50,
+  "within300": 0.79,
+  "lines_checked": 30,
+  "flagged": [
+   {
+    "line": 32,
+    "t": 311.92,
+    "off": 3.92,
+    "text": "Tujhe milne ko dil karta hai"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "4 words shown over silence",
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

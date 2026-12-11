@@ -1,0 +1,49 @@
+{
+ "slug": "sayonara-sayonara",
+ "title": "Sayonara Sayonara",
+ "lyric_lines": 45,
+ "integrity": [],
+ "line_starts": {
+  "measured": 14,
+  "median_ms": 35,
+  "within_200ms": 1.0,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 9.38,
+    "err": null,
+    "text": "Sayonara, sayonara",
+    "why": "starts in silence"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 1,
+  "median_ms": 30,
+  "within_100ms": 1.0
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 9.38,
+   "word": "Sayonara,"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.98,
+ "notes": [],
+ "asr": {
+  "matched": 62,
+  "bias_ms": 245,
+  "median_ms": 95,
+  "within300": 0.77,
+  "lines_checked": 24,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 words shown over silence"
+ ],
+ "tier": 2
+}

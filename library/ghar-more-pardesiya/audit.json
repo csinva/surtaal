@@ -1,0 +1,73 @@
+{
+ "slug": "ghar-more-pardesiya",
+ "title": "Ghar More Pardesiya",
+ "lyric_lines": 70,
+ "integrity": [],
+ "line_starts": {
+  "measured": 5,
+  "median_ms": 20,
+  "within_200ms": 0.8,
+  "flagged": [
+   {
+    "line": 34,
+    "t": 176.76,
+    "err": 0.38,
+    "text": "Na to maeeya ki lori"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 175,
+  "within_100ms": 0.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.86,
+ "notes": [],
+ "asr": {
+  "matched": 100,
+  "bias_ms": 180,
+  "median_ms": 175,
+  "within300": 0.56,
+  "lines_checked": 33,
+  "flagged": [
+   {
+    "line": 15,
+    "t": 85.92,
+    "off": 0.73,
+    "text": "Ghar more pardesiya"
+   },
+   {
+    "line": 60,
+    "t": 273.84,
+    "off": 14.27,
+    "text": "Gai panghat par bharan bharan paniya, deevaani"
+   },
+   {
+    "line": 68,
+    "t": 297.6,
+    "off": -8.72,
+    "text": "Aao padhaaro piya"
+   },
+   {
+    "line": 69,
+    "t": 301.81,
+    "off": -15.03,
+    "text": "Ghar more pardesiya"
+   },
+   {
+    "line": 70,
+    "t": 306.29,
+    "off": -15.68,
+    "text": "Aao padhaaro piya"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "5 lines disagree with the speech model"
+ ]
+}

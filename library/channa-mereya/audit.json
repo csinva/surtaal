@@ -1,0 +1,68 @@
+{
+ "slug": "channa-mereya",
+ "title": "Channa Mereya",
+ "lyric_lines": 36,
+ "integrity": [],
+ "line_starts": {
+  "measured": 9,
+  "median_ms": 10,
+  "within_200ms": 0.78,
+  "flagged": [
+   {
+    "line": 6,
+    "t": 44.55,
+    "err": 0.28,
+    "text": "Andhera tera maine le liya"
+   },
+   {
+    "line": 31,
+    "t": 203.86,
+    "err": 0.36,
+    "text": "(Channa mereya-mereya, oh, piya)"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 1,
+  "median_ms": 240,
+  "within_100ms": 0.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.88,
+ "notes": [
+  {
+   "line": 2,
+   "t": 22.22,
+   "gap": 0.34,
+   "text": "Achchha chalta hoon, duaon mein yaad rakhna"
+  }
+ ],
+ "asr": {
+  "matched": 120,
+  "bias_ms": 180,
+  "median_ms": 120,
+  "within300": 0.71,
+  "lines_checked": 22,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 13,
+    "t": 92.74,
+    "off": 0.76,
+    "text": "Piya, piya"
+   },
+   {
+    "line": 33,
+    "t": 214.59,
+    "off": 1.65,
+    "text": "Tere rukh se apna raasta mod ke chala"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "1 lines where lyric and note start apart"
+ ]
+}

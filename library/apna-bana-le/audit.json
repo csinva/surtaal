@@ -1,0 +1,71 @@
+{
+ "slug": "apna-bana-le",
+ "title": "Apna Bana Le",
+ "lyric_lines": 36,
+ "integrity": [],
+ "line_starts": {
+  "measured": 4,
+  "median_ms": 15,
+  "within_200ms": 0.75,
+  "flagged": [
+   {
+    "line": 1,
+    "t": 22.17,
+    "err": 0.99,
+    "text": "Tu mera koi na hoke bhi kuchh laage"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 13.54,
+   "t1": 15.57
+  },
+  {
+   "t0": 16.07,
+   "t1": 17.82
+  }
+ ],
+ "lyric_coverage": 0.95,
+ "notes": [],
+ "asr": {
+  "matched": 198,
+  "bias_ms": 180,
+  "median_ms": 100,
+  "within300": 0.75,
+  "lines_checked": 32,
+  "flagged": [
+   {
+    "line": 31,
+    "t": 197.7,
+    "off": -1.32,
+    "text": "Apna bana le, piya, apna bana le, piya"
+   },
+   {
+    "line": 34,
+    "t": 219.46,
+    "off": 0.58,
+    "text": "Badle mein itni to yaari nibha le"
+   },
+   {
+    "line": 37,
+    "t": 247.98,
+    "off": 0.7,
+    "text": "Apna bana le"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "3 lines disagree with the speech model",
+  "2 sung stretches without lyrics"
+ ]
+}

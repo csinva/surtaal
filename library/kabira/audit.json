@@ -1,0 +1,63 @@
+{
+ "slug": "kabira",
+ "title": "Kabira",
+ "lyric_lines": 23,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 10,
+  "within_200ms": 0.9,
+  "flagged": [
+   {
+    "line": 16,
+    "t": 137.86,
+    "err": 0.89,
+    "text": "Doodhon ki malaayi wohi, mitti ki suraahi rasta dekhe"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 19,
+  "median_ms": 10,
+  "within_100ms": 0.95
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.93,
+ "notes": [
+  {
+   "line": 8,
+   "t": 48.9,
+   "gap": 0.34,
+   "text": "Aaja, tujhko pukaare teri parchhaaiyaan"
+  }
+ ],
+ "asr": {
+  "matched": 68,
+  "bias_ms": 160,
+  "median_ms": 105,
+  "within300": 0.68,
+  "lines_checked": 14,
+  "flagged": [
+   {
+    "line": 16,
+    "t": 137.86,
+    "off": 10.9,
+    "text": "Doodhon ki malaayi wohi, mitti ki suraahi rasta dekhe"
+   },
+   {
+    "line": 20,
+    "t": 155.92,
+    "off": 0.61,
+    "text": "Re kabeera, maan ja, re faqeera, maan ja"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "2 lines disagree with the speech model",
+  "1 lines where lyric and note start apart"
+ ]
+}

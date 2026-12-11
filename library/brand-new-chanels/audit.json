@@ -1,0 +1,62 @@
+{
+ "slug": "brand-new-chanels",
+ "title": "Brand New Chanels",
+ "lyric_lines": 43,
+ "integrity": [],
+ "line_starts": {
+  "measured": 2,
+  "median_ms": 352,
+  "within_200ms": 0.5,
+  "flagged": [
+   {
+    "line": 4,
+    "t": 27.07,
+    "err": -0.565,
+    "text": "Was it worth causing all my darkest days?"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 210,
+  "within_100ms": 0.0
+ },
+ "silent_words": [
+  {
+   "line": 4,
+   "t": 27.32,
+   "word": "IT"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.69,
+ "notes": [
+  {
+   "line": 7,
+   "t": 38.83,
+   "gap": 0.81,
+   "text": "Begging you to call me, spin another story"
+  },
+  {
+   "line": 42,
+   "t": 167.34,
+   "gap": 1.03,
+   "text": "I call you on the phone to start a fight"
+  }
+ ],
+ "asr": {
+  "matched": 165,
+  "bias_ms": 170,
+  "median_ms": 160,
+  "within300": 0.7,
+  "lines_checked": 34,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 words shown over silence",
+  "2 lines where lyric and note start apart"
+ ],
+ "tier": 3
+}

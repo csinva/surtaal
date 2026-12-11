@@ -1,0 +1,103 @@
+{
+ "slug": "kal-ho-naa-ho",
+ "title": "Kal Ho Naa Ho",
+ "lyric_lines": 30,
+ "integrity": [],
+ "line_starts": {
+  "measured": 25,
+  "median_ms": 10,
+  "within_200ms": 0.92,
+  "flagged": [
+   {
+    "line": 8,
+    "t": 117.33,
+    "err": 0.36,
+    "text": "Chaahe jo tumhein poore dil se"
+   },
+   {
+    "line": 9,
+    "t": 123.39,
+    "err": 0.39,
+    "text": "Milta hai vo mushkil se"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 7,
+  "median_ms": 10,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 92.92,
+   "t1": 105.16
+  },
+  {
+   "t0": 173.49,
+   "t1": 180.81
+  },
+  {
+   "t0": 181.83,
+   "t1": 186.17
+  },
+  {
+   "t0": 187.29,
+   "t1": 192.76
+  },
+  {
+   "t0": 193.18,
+   "t1": 197.72
+  },
+  {
+   "t0": 202.7,
+   "t1": 209.35
+  },
+  {
+   "t0": 281.46,
+   "t1": 285.52
+  },
+  {
+   "t0": 286.81,
+   "t1": 291.15
+  },
+  {
+   "t0": 292.12,
+   "t1": 298.1
+  },
+  {
+   "t0": 298.52,
+   "t1": 303.1
+  }
+ ],
+ "lyric_coverage": 0.73,
+ "notes": [],
+ "asr": {
+  "matched": 120,
+  "bias_ms": 165,
+  "median_ms": 65,
+  "within300": 0.73,
+  "lines_checked": 26,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 13,
+    "t": 145.28,
+    "off": 0.58,
+    "text": "Vo mehrbaan kal ho na ho"
+   },
+   {
+    "line": 21,
+    "t": 238.88,
+    "off": 0.57,
+    "text": "Vo daastaan kal ho na ho"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "10 sung stretches without lyrics"
+ ],
+ "tier": 1
+}

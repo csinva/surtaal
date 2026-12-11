@@ -1,0 +1,40 @@
+{
+ "slug": "pal-pal-dil-ke-paas",
+ "title": "Pal Pal Dil Ke Paas",
+ "lyric_lines": 24,
+ "integrity": [],
+ "line_starts": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 80,
+  "within_100ms": 0.5
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.75,
+ "notes": [
+  {
+   "line": 15,
+   "t": 177.31,
+   "gap": 0.88,
+   "text": "Jaise keh rahi thi tum, mujhe baandh lo bandhan mein"
+  }
+ ],
+ "asr": {
+  "matched": 152,
+  "bias_ms": 210,
+  "median_ms": 70,
+  "within300": 0.68,
+  "lines_checked": 24,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines where lyric and note start apart"
+ ]
+}

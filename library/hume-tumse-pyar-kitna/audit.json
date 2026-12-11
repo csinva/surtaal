@@ -1,0 +1,79 @@
+{
+ "slug": "hume-tumse-pyar-kitna",
+ "title": "Hume Tumse Pyar Kitna",
+ "lyric_lines": 19,
+ "integrity": [],
+ "line_starts": {
+  "measured": 7,
+  "median_ms": 30,
+  "within_200ms": 0.86,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 17.64,
+    "err": null,
+    "text": "Hamen tumse pyaar kitna, ye ham naheen jaante",
+    "why": "starts in silence"
+   },
+   {
+    "line": 11,
+    "t": 125.72,
+    "err": -0.6,
+    "text": "Hamen tumse pyaar"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 265,
+  "within_100ms": 0.0
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 17.64,
+   "word": "Hamen"
+  },
+  {
+   "line": 2,
+   "t": 35.13,
+   "word": "tumhaare"
+  },
+  {
+   "line": 11,
+   "t": 125.72,
+   "word": "Hamen"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 2.16,
+   "t1": 4.23
+  },
+  {
+   "t0": 7.88,
+   "t1": 11.78
+  },
+  {
+   "t0": 12.73,
+   "t1": 15.44
+  }
+ ],
+ "lyric_coverage": 0.89,
+ "notes": [],
+ "asr": {
+  "matched": 110,
+  "bias_ms": 20,
+  "median_ms": 170,
+  "within300": 0.65,
+  "lines_checked": 19,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "3 words shown over silence",
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

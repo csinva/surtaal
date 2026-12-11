@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1615">
+<meta name="format-detection" content="telephone=no">
+<title>Surtaal</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="application-name" content="Surtaal">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6c6 10 14 14 14 26a14 14 0 0 1-28 0C18 20 26 16 32 6z' fill='%23ffb627'/%3E%3Cpath d='M32 22c3 5 7 7 7 13a7 7 0 0 1-14 0c0-6 4-8 7-13z' fill='%23141210'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css?v=b10c01bbc1">
+</head>
+<body>
+
+<!-- ============================== SONGS -->
+<section class="screen active" id="screen-songs">
+  <header class="topbar">
+    <span></span>
+    <h2>Choose a song</h2>
+    <span></span>
+  </header>
+  <div class="songs-layout">
+    <div class="song-col">
+      <div class="mic-banner" id="mic-banner" hidden>
+        <span id="mic-banner-text">Surtaal needs your microphone to hear you sing.</span>
+        <button class="btn btn-primary btn-sm" id="btn-mic-home">Turn on microphone</button>
+      </div>
+      <div class="song-tools">
+        <input type="search" class="song-search" id="song-search" placeholder="Search by song, singer or film" aria-label="Search songs" autocomplete="off">
+        <span class="song-count" id="song-count" aria-live="polite"></span>
+      </div>
+      <div class="song-grid" id="song-grid"></div>
+      <!-- an extra, out of the way at the very bottom of the list -->
+      <div class="list-foot">
+        <label class="check translate-opt" title="Show an English translation under the lyrics while you sing"><input type="checkbox" id="opt-translate"> Show English translation</label>
+        <button class="btn btn-ghost btn-sm copy-scores" id="btn-copy-scores" type="button" title="Copy a list of your best scores, ready to paste into a message" hidden>Copy my scores</button>
+      </div>
+    </div>
+  </div>
+  <!-- a song's details open over the list, so the list stays where you scrolled it -->
+  <div class="overlay song-modal" id="song-modal" hidden>
+    <div class="song-modal-box" role="dialog" aria-modal="true" aria-label="Song details">
+      <button class="btn-icon song-modal-close" id="song-modal-close" type="button" aria-label="Close">&times;</button>
+      <div id="song-detail"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SETUP / SOUNDCHECK -->
+<section class="screen" id="screen-setup">
+  <header class="topbar">
+    <button class="btn-icon" data-go="songs" aria-label="Back">&#8592;</button>
+    <h2>Settings</h2>
+    <span></span>
+  </header>
+  <div class="setup-layout">
+    <div class="panel setup-main">
+      <h3 id="setup-song-title">Song</h3>
+      <button class="btn btn-primary btn-xl" id="btn-start">Start singing</button>
+    </div>
+
+    <div class="panel setup-mic">
+      <div class="mic-line">
+        <p id="mic-status">Turning on your microphone...</p>
+        <button class="btn btn-primary btn-sm" id="btn-mic" hidden>Enable microphone</button>
+      </div>
+      <div class="tuner" id="tuner">
+        <div class="tuner-note"><span id="tuner-sargam">--</span></div>
+        <div class="range-bar" id="range-bar"><div class="range-marker" id="range-marker"></div></div>
+        <div class="tuner-legend"><span>low</span><span>high</span></div>
+        <div class="level"><div class="level-fill" id="level-fill"></div></div>
+        <p class="hint" id="tuner-hint">Sing low, then high: the marker follows your voice.</p>
+      </div>
+      <div class="headphones">
+        <div><b>Headphones or speakers, both work.</b> On speakers, run the speaker check once and stay quiet for 4 seconds.</div>
+        <div class="speaker-row"><button class="btn btn-ghost btn-sm" id="btn-speaker" type="button">Run speaker check</button><span id="speaker-result"></span></div>
+      </div>
+    </div>
+
+    <details class="panel advanced">
+      <summary>Advanced settings</summary>
+      <div class="opt">
+        <label for="guide-vol">Guide vocals <span id="guide-vol-val"></span></label>
+        <input type="range" id="guide-vol" min="0" max="100" step="1">
+        <p class="hint">Blend in the original singer softly to follow along. The scoring only ever listens to you.</p>
+      </div>
+      <div class="opt">
+        <label id="lyr-label">Lyrics size</label>
+        <div class="seg" id="lyr-seg" role="group" aria-labelledby="lyr-label">
+          <button data-size="0">Normal</button>
+          <button data-size="1">Large</button>
+          <button data-size="2">Extra large</button>
+        </div>
+      </div>
+      <div class="opt">
+        <label for="latency">Voice delay correction <span id="latency-val"></span></label>
+        <input type="range" id="latency" min="0" max="600" step="10">
+        <p class="hint">If every note is scored late, raise this. Bluetooth headphones usually need 0.2 seconds or more. The results screen suggests a value when it notices a steady delay.</p>
+      </div>
+      <div class="opt opt-row">
+        <label class="check"><input type="checkbox" id="opt-duck"> Lower the music while I sing</label>
+      </div>
+      <div class="adv-actions">
+        <button class="btn btn-ghost" id="btn-demo">Demo</button>
+        <button class="btn btn-ghost" id="btn-practice">Practice mode</button>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ============================== PLAY -->
+<section class="screen" id="screen-play">
+  <div class="hud">
+    <div class="hud-left">
+      <div class="hud-song"><b id="hud-title"></b><span id="hud-diff"></span></div>
+      <div class="progress"><div class="progress-fill" id="hud-progress"></div></div>
+    </div>
+    <div class="hud-meters">
+      <div class="meter mehfil" title="How the audience feels about your singing">
+        <span class="meter-label">Crowd</span>
+        <div class="mehfil-gauge"><div class="mehfil-marker" id="mehfil-marker"></div></div>
+      </div>
+    </div>
+    <div class="hud-score" title="How much of the melody so far you sang in tune">
+      <div class="overall-label">Overall score</div>
+      <div class="score" id="hud-acc">--</div>
+      <div class="josh"><span id="hud-score">0</span> pts<span id="hud-josh"></span></div>
+    </div>
+    <button class="btn-icon pause-btn" id="btn-pause" aria-label="Pause">&#10074;&#10074;</button>
+  </div>
+  <div class="stage">
+    <canvas id="lane"></canvas>
+    <div class="mic-pill" id="mic-pill" data-s="silent">Listening</div>
+    <div class="rating-pop" id="rating-pop"></div>
+    <div class="live-hint" id="live-hint"></div>
+    <button class="skip-chip" id="skip-chip" hidden>Instrumental <span id="skip-left"></span> &middot; Skip &#9656;</button>
+    <div class="countdown" id="countdown"></div>
+    <div class="practice-bar" id="practice-bar">
+      <button class="btn btn-ghost btn-sm" id="pr-prev">&#8592; Previous line</button>
+      <div class="pr-info"><span class="pr-mode" id="pr-mode" data-mode="listen">Listen first</span> <span id="pr-line-no"></span> <span id="pr-last"></span></div>
+      <button class="btn btn-ghost btn-sm" id="pr-next">Next line &#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PAUSE -->
+<div class="overlay" id="pause-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+    <h2 id="pause-title">Paused</h2>
+    <button class="btn btn-primary" id="btn-resume">Resume</button>
+    <button class="btn btn-ghost" id="btn-end">End song and see feedback</button>
+    <button class="btn btn-ghost" id="btn-restart">Restart song</button>
+    <button class="btn btn-ghost" id="btn-to-practice">Switch to practice mode</button>
+    <button class="btn btn-ghost" id="btn-quit">Quit to song list</button>
+    <div class="nudge" role="group" aria-labelledby="nudge-label">
+      <span id="nudge-label">Lyrics timing</span>
+      <div class="nudge-ctl">
+        <button class="btn btn-ghost btn-sm" id="lyr-later" type="button" aria-label="Show the lyrics later">Later</button>
+        <b id="lyr-shift-val" aria-live="polite">on time</b>
+        <button class="btn btn-ghost btn-sm" id="lyr-earlier" type="button" aria-label="Show the lyrics earlier">Earlier</button>
+      </div>
+    </div>
+    <!-- the same choices as before the song, changeable mid-song (saved like there) -->
+    <div class="pause-settings" role="group" aria-label="Song settings">
+      <div class="key-row">
+        <span class="key-label">Key</span>
+        <button class="btn-icon key-btn" data-d="-1" type="button" aria-label="Lower the key">&minus;</button>
+        <b class="key-val" id="pause-key-val"></b>
+        <button class="btn-icon key-btn" data-d="1" type="button" aria-label="Raise the key">+</button>
+        <span class="key-note" id="pause-key-note"></span>
+      </div>
+      <div class="seg-row" id="pause-vocals" role="group" aria-label="Singer's voice"><span class="key-label">Vocals</span></div>
+      <label class="check" id="pause-translate-row"><input type="checkbox" id="pause-translate"> Show English translation</label>
+      <label class="check"><input type="checkbox" id="pause-lyrics-only"> Lyrics only (hide the pitch graph)</label>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== FAIL -->
+<div class="overlay" id="fail-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="fail-title">
+    <h2 id="fail-title">The crowd walked out</h2>
+    <p class="muted">The crowd lost interest. Try practice mode on the tricky lines, or turn on No-fail.</p>
+    <button class="btn btn-primary" id="btn-fail-results">See your feedback</button>
+    <button class="btn btn-ghost" id="btn-fail-retry">Try again</button>
+  </div>
+</div>
+
+<!-- ============================== RESULTS -->
+<section class="screen" id="screen-results">
+  <header class="topbar">
+    <button class="btn-icon" data-go="songs" aria-label="Back">&#8592;</button>
+    <h2 id="results-title">Your performance</h2>
+    <span></span>
+  </header>
+  <div class="results" id="results"></div>
+</section>
+
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="js/surtaal.js?v=b10c01bbc1" defer></script>
+</body>
+</html>

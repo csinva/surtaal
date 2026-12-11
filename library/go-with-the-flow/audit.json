@@ -1,0 +1,101 @@
+{
+ "slug": "go-with-the-flow",
+ "title": "Go with the Flow",
+ "lyric_lines": 32,
+ "integrity": [],
+ "line_starts": {
+  "measured": 15,
+  "median_ms": 10,
+  "within_200ms": 0.73,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 40.72,
+    "err": null,
+    "text": "And I can't wash you off my skin",
+    "why": "starts in silence"
+   },
+   {
+    "line": 8,
+    "t": 59.49,
+    "err": 0.97,
+    "text": "With the flow"
+   },
+   {
+    "line": 18,
+    "t": 108.36,
+    "err": 0.63,
+    "text": "I want something good to die for"
+   },
+   {
+    "line": 22,
+    "t": 131.0,
+    "err": 0.25,
+    "text": "I can go"
+   },
+   {
+    "line": 28,
+    "t": 146.15,
+    "err": 0.37,
+    "text": "I can go"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 7,
+  "median_ms": 330,
+  "within_100ms": 0.14
+ },
+ "silent_words": [
+  {
+   "line": 3,
+   "t": 40.72,
+   "word": "And"
+  },
+  {
+   "line": 3,
+   "t": 41.05,
+   "word": "I"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.85,
+ "notes": [
+  {
+   "line": 3,
+   "t": 40.72,
+   "gap": 1.11,
+   "text": "And I can't wash you off my skin"
+  }
+ ],
+ "asr": {
+  "matched": 129,
+  "bias_ms": 190,
+  "median_ms": 100,
+  "within300": 0.73,
+  "lines_checked": 28,
+  "flagged": [
+   {
+    "line": 26,
+    "t": 140.79,
+    "off": -7.24,
+    "text": "I can go"
+   },
+   {
+    "line": 27,
+    "t": 143.51,
+    "off": -6.24,
+    "text": "With the flow"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "5/32 line starts off",
+  "2 lines disagree with the speech model",
+  "2 words shown over silence",
+  "1 lines where lyric and note start apart"
+ ],
+ "tier": 3
+}

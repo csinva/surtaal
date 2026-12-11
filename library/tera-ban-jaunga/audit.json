@@ -1,0 +1,74 @@
+{
+ "slug": "tera-ban-jaunga",
+ "title": "Tera Ban Jaunga",
+ "lyric_lines": 31,
+ "integrity": [],
+ "line_starts": {
+  "measured": 17,
+  "median_ms": 10,
+  "within_200ms": 0.94,
+  "flagged": [
+   {
+    "line": 10,
+    "t": 66.2,
+    "err": 0.26,
+    "text": "Tujhe har vaari apna banaaunga"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 20,
+  "within_100ms": 0.67
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 81.95,
+   "t1": 83.97
+  },
+  {
+   "t0": 84.63,
+   "t1": 86.4
+  }
+ ],
+ "lyric_coverage": 0.88,
+ "notes": [
+  {
+   "line": 35,
+   "t": 220.1,
+   "gap": 0.27,
+   "text": "Ishq mera tu beshak hai"
+  }
+ ],
+ "asr": {
+  "matched": 139,
+  "bias_ms": 170,
+  "median_ms": 70,
+  "within300": 0.71,
+  "lines_checked": 27,
+  "flagged": [
+   {
+    "line": 28,
+    "t": 172.52,
+    "off": 5.01,
+    "text": "Main tera ban jaaunga, main tera ban jaaunga"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 3,
+    "t": 25.79,
+    "off": 10.17,
+    "text": "Tujhpe hi to mera haq hai"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "1 lines where lyric and note start apart",
+  "2 sung stretches without lyrics"
+ ]
+}

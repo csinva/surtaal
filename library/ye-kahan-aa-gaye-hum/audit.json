@@ -1,0 +1,107 @@
+{
+ "slug": "ye-kahan-aa-gaye-hum",
+ "title": "Ye Kahan Aa Gaye Hum",
+ "lyric_lines": 50,
+ "integrity": [],
+ "line_starts": {
+  "measured": 38,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 20,
+  "median_ms": 10,
+  "within_100ms": 0.9
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 32.58,
+   "t1": 34.43
+  },
+  {
+   "t0": 203.75,
+   "t1": 205.43
+  },
+  {
+   "t0": 298.39,
+   "t1": 301.54
+  },
+  {
+   "t0": 302.03,
+   "t1": 304.49
+  },
+  {
+   "t0": 305.08,
+   "t1": 306.66
+  },
+  {
+   "t0": 307.06,
+   "t1": 309.22
+  },
+  {
+   "t0": 315.92,
+   "t1": 324.15
+  }
+ ],
+ "lyric_coverage": 0.79,
+ "notes": [
+  {
+   "line": 18,
+   "t": 168.34,
+   "gap": 0.3,
+   "text": "Hai chaandni ya tumhaari nazron se meri raate dhuli hui hain"
+  },
+  {
+   "line": 19,
+   "t": 173.8,
+   "gap": 0.34,
+   "text": "Ye chaand hai ya tumhaara kangan"
+  },
+  {
+   "line": 20,
+   "t": 178.21,
+   "gap": 0.33,
+   "text": "Sitaare hain ya tumhaara aanchal"
+  },
+  {
+   "line": 22,
+   "t": 187.34,
+   "gap": 0.48,
+   "text": "Ye pattiyon ki hai sarasraahat"
+  },
+  {
+   "line": 25,
+   "t": 197.33,
+   "gap": 0.39,
+   "text": "Ki jabki mujhko bhi ye khabar hai"
+  },
+  {
+   "line": 41,
+   "t": 374.42,
+   "gap": 0.33,
+   "text": "Majboor ye haalaat idhar bhi hai, udhar bhi"
+  },
+  {
+   "line": 49,
+   "t": 406.24,
+   "gap": 0.31,
+   "text": "Ab dil mein yahi baat idhar bhi hai, udhar bhi"
+  }
+ ],
+ "asr": {
+  "matched": 271,
+  "bias_ms": 110,
+  "median_ms": 50,
+  "within300": 0.79,
+  "lines_checked": 44,
+  "flagged": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "7 lines where lyric and note start apart",
+  "7 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

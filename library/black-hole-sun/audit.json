@@ -1,0 +1,156 @@
+{
+ "slug": "black-hole-sun",
+ "title": "Black Hole Sun",
+ "lyric_lines": 68,
+ "integrity": [],
+ "line_starts": {
+  "measured": 36,
+  "median_ms": 15,
+  "within_200ms": 0.83,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 24.06,
+    "err": -0.54,
+    "text": "Hides the face"
+   },
+   {
+    "line": 5,
+    "t": 29.69,
+    "err": 0.23,
+    "text": "And the sun in my disgrace"
+   },
+   {
+    "line": 17,
+    "t": 68.12,
+    "err": 0.27,
+    "text": "Won't you come"
+   },
+   {
+    "line": 33,
+    "t": 118.14,
+    "err": -0.92,
+    "text": "And wash away the rain?"
+   },
+   {
+    "line": 41,
+    "t": 143.37,
+    "err": 0.27,
+    "text": "Won't you come"
+   },
+   {
+    "line": 57,
+    "t": 241.32,
+    "err": 0.61,
+    "text": "And wash away the rain?"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 4,
+  "median_ms": 105,
+  "within_100ms": 0.5
+ },
+ "silent_words": [
+  {
+   "line": 33,
+   "t": 118.14,
+   "word": "And"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.91,
+ "notes": [
+  {
+   "line": 21,
+   "t": 79.71,
+   "gap": 0.27,
+   "text": "Steal the warm wind, tired friend"
+  },
+  {
+   "line": 31,
+   "t": 113.44,
+   "gap": 0.54,
+   "text": "Black hole sun"
+  },
+  {
+   "line": 33,
+   "t": 118.14,
+   "gap": -0.42,
+   "text": "And wash away the rain?"
+  }
+ ],
+ "asr": {
+  "matched": 202,
+  "bias_ms": 280,
+  "median_ms": 180,
+  "within300": 0.63,
+  "lines_checked": 63,
+  "flagged": [
+   {
+    "line": 18,
+    "t": 71.14,
+    "off": 0.69,
+    "text": "Won't you come"
+   },
+   {
+    "line": 44,
+    "t": 158.29,
+    "off": 5.18,
+    "text": "Won't you come (Black hole sun, black hole sun)"
+   },
+   {
+    "line": 45,
+    "t": 165.66,
+    "off": 7.14,
+    "text": "Won't you come? (Black hole sun, black hole sun)"
+   },
+   {
+    "line": 56,
+    "t": 238.19,
+    "off": -0.56,
+    "text": "Won't you come"
+   },
+   {
+    "line": 63,
+    "t": 269.21,
+    "off": -19.95,
+    "text": "Won't you come (Black hole sun, black hole sun)"
+   },
+   {
+    "line": 64,
+    "t": 275.69,
+    "off": -20.81,
+    "text": "Won't you come (Black hole sun, black hole sun)"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 39,
+    "t": 137.2,
+    "off": 0.76,
+    "text": "And wash away the rain?"
+   },
+   {
+    "line": 51,
+    "t": 223.21,
+    "off": 0.51,
+    "text": "And wash away the rain?"
+   },
+   {
+    "line": 60,
+    "t": 249.2,
+    "off": 0.83,
+    "text": "Won't you come (Black hole sun, black hole sun)"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "6 line starts off",
+  "6 lines disagree with the speech model",
+  "1 words shown over silence",
+  "3 lines where lyric and note start apart"
+ ],
+ "tier": 2
+}

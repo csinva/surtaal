@@ -1,0 +1,93 @@
+{
+ "slug": "chura-liya-hai-tumne",
+ "title": "Chura Liya Hai Tumne",
+ "lyric_lines": 46,
+ "integrity": [],
+ "line_starts": {
+  "measured": 17,
+  "median_ms": 90,
+  "within_200ms": 0.82,
+  "flagged": [
+   {
+    "line": 20,
+    "t": 131.26,
+    "err": 0.25,
+    "text": "Tum mere ho"
+   },
+   {
+    "line": 29,
+    "t": 204.02,
+    "err": 0.28,
+    "text": "Lahu jigar ka doonga"
+   },
+   {
+    "line": 42,
+    "t": 257.36,
+    "err": 0.32,
+    "text": "Le liya dil"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 1,
+  "median_ms": 20,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.95,
+ "notes": [
+  {
+   "line": 36,
+   "t": 224.37,
+   "gap": 0.29,
+   "text": "Is jahaan ko"
+  },
+  {
+   "line": 37,
+   "t": 227.04,
+   "gap": 0.45,
+   "text": "Ek din dikhlaadoonga main deevaana"
+  }
+ ],
+ "asr": {
+  "matched": 158,
+  "bias_ms": 180,
+  "median_ms": 80,
+  "within300": 0.78,
+  "lines_checked": 40,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 56.88,
+    "off": 0.81,
+    "text": "Kahi badal na jaana sanam"
+   },
+   {
+    "line": 23,
+    "t": 140.8,
+    "off": 0.79,
+    "text": "Chura liya... chura liya hai tumne jo dil ko"
+   },
+   {
+    "line": 31,
+    "t": 209.97,
+    "off": 0.56,
+    "text": "Sajaaoonga loot kar bhi"
+   },
+   {
+    "line": 42,
+    "t": 257.36,
+    "off": 0.86,
+    "text": "Le liya dil"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "3 line starts off",
+  "4 lines disagree with the speech model",
+  "2 lines where lyric and note start apart"
+ ]
+}

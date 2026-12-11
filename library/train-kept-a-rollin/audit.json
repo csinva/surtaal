@@ -1,0 +1,167 @@
+{
+ "slug": "train-kept-a-rollin",
+ "title": "Train Kept A-Rollin'",
+ "lyric_lines": 45,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 240,
+  "within_200ms": 0.23,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 29.07,
+    "err": -0.89,
+    "text": "She was pretty, from New York City"
+   },
+   {
+    "line": 10,
+    "t": 50.15,
+    "err": 0.27,
+    "text": "But I just couldn't tell her so, no, no, no"
+   },
+   {
+    "line": 11,
+    "t": 66.22,
+    "err": 0.38,
+    "text": "Well, get along"
+   },
+   {
+    "line": 12,
+    "t": 68.03,
+    "err": 0.24,
+    "text": "Sweet little woman, get along on your way"
+   },
+   {
+    "line": 13,
+    "t": 72.72,
+    "err": 0.23,
+    "text": "Sweet little woman, get along on your way"
+   },
+   {
+    "line": 14,
+    "t": 76.1,
+    "err": -0.88,
+    "text": "I'm in heat, I'm in love"
+   },
+   {
+    "line": 16,
+    "t": 169.99,
+    "err": 0.22,
+    "text": "Well, on a train, I met a dame"
+   },
+   {
+    "line": 19,
+    "t": 177.82,
+    "err": 0.24,
+    "text": "I'm walkin' down that old fair lane"
+   },
+   {
+    "line": 32,
+    "t": 220.81,
+    "err": 0.41,
+    "text": "Sweet little woman, get along on your way"
+   },
+   {
+    "line": 36,
+    "t": 253.84,
+    "err": null,
+    "text": "Well, we made a stop in Albuquerque",
+    "why": "starts in silence"
+   },
+   {
+    "line": 37,
+    "t": 280.63,
+    "err": -0.62,
+    "text": "She must've thought I was a real cool jerk"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 14,
+  "median_ms": 290,
+  "within_100ms": 0.29
+ },
+ "silent_words": [
+  {
+   "line": 36,
+   "t": 253.84,
+   "word": "Well,"
+  },
+  {
+   "line": 36,
+   "t": 254.28,
+   "word": "we"
+  },
+  {
+   "line": 36,
+   "t": 254.34,
+   "word": "made"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 70.25,
+   "t1": 72.04
+  },
+  {
+   "t0": 236.56,
+   "t1": 238.06
+  },
+  {
+   "t0": 248.68,
+   "t1": 250.3
+  },
+  {
+   "t0": 325.52,
+   "t1": 338.61
+  }
+ ],
+ "lyric_coverage": 0.74,
+ "notes": [
+  {
+   "line": 6,
+   "t": 38.06,
+   "gap": 0.66,
+   "text": "I said train kept a-rollin' all night long"
+  }
+ ],
+ "asr": {
+  "matched": 156,
+  "bias_ms": 310,
+  "median_ms": 170,
+  "within300": 0.69,
+  "lines_checked": 32,
+  "flagged": [
+   {
+    "line": 8,
+    "t": 45.69,
+    "off": 2.33,
+    "text": "Train kept a-rollin' all night long"
+   },
+   {
+    "line": 9,
+    "t": 47.91,
+    "off": 0.6,
+    "text": "With a heave, and a ho"
+   },
+   {
+    "line": 18,
+    "t": 175.32,
+    "off": 0.54,
+    "text": "She was pretty, from New York City"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "line starts off by 240 ms (median)",
+  "11/45 line starts off",
+  "3 lines disagree with the speech model",
+  "3 words shown over silence",
+  "1 lines where lyric and note start apart",
+  "4 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

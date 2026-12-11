@@ -1,0 +1,119 @@
+{
+ "slug": "o-paalanhaare",
+ "title": "O Paalanhaare",
+ "lyric_lines": 38,
+ "integrity": [],
+ "line_starts": {
+  "measured": 16,
+  "median_ms": 20,
+  "within_200ms": 0.75,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 6.98,
+    "err": null,
+    "text": "O, paalanhaare, nirgun aur nyaare",
+    "why": "starts in silence"
+   },
+   {
+    "line": 3,
+    "t": 51.72,
+    "err": 0.96,
+    "text": "Hamri uljhan suljhaao bhagvan"
+   },
+   {
+    "line": 6,
+    "t": 71.28,
+    "err": -0.8,
+    "text": "Tumhen hamre rakhvaale"
+   },
+   {
+    "line": 12,
+    "t": 126.26,
+    "err": 0.77,
+    "text": "Ye gagan hai magan tumhen to die ho ise taare"
+   },
+   {
+    "line": 21,
+    "t": 215.55,
+    "err": -0.52,
+    "text": "(bhakti ko shakti do)"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 11,
+  "median_ms": 30,
+  "within_100ms": 1.0
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 6.98,
+   "word": "O,"
+  },
+  {
+   "line": 0,
+   "t": 7.16,
+   "word": "paalanhaare,"
+  },
+  {
+   "line": 21,
+   "t": 215.55,
+   "word": "(bhakti"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 2.66,
+   "t1": 5.73
+  }
+ ],
+ "lyric_coverage": 0.88,
+ "notes": [
+  {
+   "line": 0,
+   "t": 6.98,
+   "gap": 1.45,
+   "text": "O, paalanhaare, nirgun aur nyaare"
+  },
+  {
+   "line": 20,
+   "t": 210.42,
+   "gap": 0.37,
+   "text": "Bhakti ko shakti do"
+  }
+ ],
+ "asr": {
+  "matched": 125,
+  "bias_ms": 200,
+  "median_ms": 70,
+  "within300": 0.77,
+  "lines_checked": 28,
+  "flagged": [
+   {
+    "line": 23,
+    "t": 227.44,
+    "off": 0.58,
+    "text": "Itni to araj suno"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 28,
+    "t": 256.96,
+    "off": 0.5,
+    "text": "Hamri uljhan suljhaao bhagvan"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "5 line starts off",
+  "1 lines disagree with the speech model",
+  "3 words shown over silence",
+  "2 lines where lyric and note start apart",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

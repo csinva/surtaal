@@ -1,0 +1,122 @@
+{
+ "slug": "piya-tose-naina-lage-re",
+ "title": "Piya Tose Naina Lage Re",
+ "lyric_lines": 50,
+ "integrity": [],
+ "line_starts": {
+  "measured": 12,
+  "median_ms": 20,
+  "within_200ms": 0.83,
+  "flagged": [
+   {
+    "line": 1,
+    "t": 14.21,
+    "err": 0.8,
+    "text": "Piya, tohse naina laage re, naina laage re"
+   },
+   {
+    "line": 48,
+    "t": 445.31,
+    "err": 0.4,
+    "text": "Main kahun, \"mat karo chanda, is gali ka phera\""
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 35,
+  "within_100ms": 0.83
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 7.69,
+   "t1": 10.84
+  },
+  {
+   "t0": 31.38,
+   "t1": 36.67
+  },
+  {
+   "t0": 48.82,
+   "t1": 54.21
+  },
+  {
+   "t0": 248.96,
+   "t1": 253.03
+  },
+  {
+   "t0": 290.97,
+   "t1": 305.77
+  },
+  {
+   "t0": 309.97,
+   "t1": 312.19
+  },
+  {
+   "t0": 313.02,
+   "t1": 318.83
+  }
+ ],
+ "lyric_coverage": 0.67,
+ "notes": [],
+ "asr": {
+  "matched": 98,
+  "bias_ms": 190,
+  "median_ms": 170,
+  "within300": 0.59,
+  "lines_checked": 25,
+  "flagged": [
+   {
+    "line": 22,
+    "t": 221.45,
+    "off": -0.85,
+    "text": "Ho, jaane kyun baj uthe kangna"
+   },
+   {
+    "line": 25,
+    "t": 232.41,
+    "off": -43.85,
+    "text": "Piya, tohse naina laage re, naina laage re"
+   },
+   {
+    "line": 26,
+    "t": 238.68,
+    "off": -43.84,
+    "text": "Jaane kya ho ab aage re"
+   },
+   {
+    "line": 36,
+    "t": 348.56,
+    "off": 0.56,
+    "text": "Bin tere holi bhi na bhaae, haay"
+   },
+   {
+    "line": 48,
+    "t": 445.31,
+    "off": -15.76,
+    "text": "Main kahun, \"mat karo chanda, is gali ka phera\""
+   }
+  ],
+  "overruled": [
+   {
+    "line": 0,
+    "t": 1.61,
+    "off": 0.59,
+    "text": "Piya, tohse naina laage re"
+   },
+   {
+    "line": 47,
+    "t": 439.05,
+    "off": -15.63,
+    "text": "Raat ko jab chaand chamke, jal uthe tan mera"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "5 lines disagree with the speech model",
+  "7 sung stretches without lyrics"
+ ]
+}

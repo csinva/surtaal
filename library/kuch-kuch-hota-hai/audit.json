@@ -1,0 +1,41 @@
+{
+ "slug": "kuch-kuch-hota-hai",
+ "title": "Kuch Kuch Hota Hai",
+ "lyric_lines": 34,
+ "integrity": [],
+ "line_starts": {
+  "measured": 12,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 17,
+  "median_ms": 10,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.79,
+ "notes": [],
+ "asr": {
+  "matched": 170,
+  "bias_ms": 200,
+  "median_ms": 110,
+  "within300": 0.72,
+  "lines_checked": 31,
+  "flagged": [
+   {
+    "line": 27,
+    "t": 215.94,
+    "off": 0.79,
+    "text": "Yeh ishq jaane kaisa hua"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines disagree with the speech model"
+ ]
+}

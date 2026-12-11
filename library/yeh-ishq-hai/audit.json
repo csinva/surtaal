@@ -1,0 +1,88 @@
+{
+ "slug": "yeh-ishq-hai",
+ "title": "Ye Ishq Hai",
+ "lyric_lines": 42,
+ "integrity": [],
+ "line_starts": {
+  "measured": 23,
+  "median_ms": 10,
+  "within_200ms": 0.87,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 29.08,
+    "err": -0.71,
+    "text": "Ye havaaon mein hai kya"
+   },
+   {
+    "line": 6,
+    "t": 46.2,
+    "err": 0.65,
+    "text": "Poochho na poochho"
+   },
+   {
+    "line": 26,
+    "t": 169.56,
+    "err": -0.54,
+    "text": "Mujhe to mila tu hi"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 15,
+  "median_ms": 60,
+  "within_100ms": 0.53
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 21.39,
+   "word": "hai"
+  },
+  {
+   "line": 44,
+   "t": 262.58,
+   "word": "haan"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 13.79,
+   "t1": 19.35
+  },
+  {
+   "t0": 78.29,
+   "t1": 82.82
+  }
+ ],
+ "lyric_coverage": 0.82,
+ "notes": [
+  {
+   "line": 15,
+   "t": 106.51,
+   "gap": 0.42,
+   "text": "Dekho na dekho"
+  },
+  {
+   "line": 29,
+   "t": 181.82,
+   "gap": 0.33,
+   "text": "Dekho na dekho"
+  }
+ ],
+ "asr": {
+  "matched": 160,
+  "bias_ms": 130,
+  "median_ms": 60,
+  "within300": 0.81,
+  "lines_checked": 32,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "3 line starts off",
+  "2 words shown over silence",
+  "2 lines where lyric and note start apart",
+  "2 sung stretches without lyrics"
+ ]
+}

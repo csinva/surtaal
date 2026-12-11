@@ -1,0 +1,47 @@
+{
+ "slug": "yeh-shaam-mastani",
+ "title": "Yeh Shaam Mastani",
+ "lyric_lines": 21,
+ "integrity": [],
+ "line_starts": {
+  "measured": 1,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 268.09,
+   "t1": 276.16
+  }
+ ],
+ "lyric_coverage": 0.7,
+ "notes": [],
+ "asr": {
+  "matched": 102,
+  "bias_ms": 140,
+  "median_ms": 80,
+  "within300": 0.66,
+  "lines_checked": 20,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 26.69,
+    "off": 0.91,
+    "text": "Ye shaam mastaani madahosh kiye jae"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines disagree with the speech model",
+  "1 sung stretches without lyrics"
+ ]
+}

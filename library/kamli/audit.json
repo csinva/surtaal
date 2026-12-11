@@ -1,0 +1,81 @@
+{
+ "slug": "kamli",
+ "title": "Kamli",
+ "lyric_lines": 53,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 40,
+  "within_200ms": 0.6,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 19.47,
+    "err": 0.26,
+    "text": "Tad main \"kamli\" kahilaavaangi"
+   },
+   {
+    "line": 7,
+    "t": 51.78,
+    "err": 0.74,
+    "text": "Mere maaheea, sanam, jaanam"
+   },
+   {
+    "line": 49,
+    "t": 216.42,
+    "err": 0.32,
+    "text": "Ni main kamli-kamli"
+   },
+   {
+    "line": 50,
+    "t": 219.48,
+    "err": 0.71,
+    "text": "Ni main kamli-kamli, ni main kamli-kamli"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 4,
+  "median_ms": 135,
+  "within_100ms": 0.5
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.83,
+ "notes": [],
+ "asr": {
+  "matched": 77,
+  "bias_ms": 160,
+  "median_ms": 60,
+  "within300": 0.75,
+  "lines_checked": 23,
+  "flagged": [
+   {
+    "line": 40,
+    "t": 186.17,
+    "off": -5.47,
+    "text": "Shab guzri te jagg soia, ni main jagia, nami daanam"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 2,
+    "t": 12.08,
+    "off": 1.02,
+    "text": "Jad paththar-raanjha pighlega"
+   },
+   {
+    "line": 41,
+    "t": 191.71,
+    "off": -21.58,
+    "text": "Mere maaheea, sanam, jaanam"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "4 line starts off",
+  "1 lines disagree with the speech model"
+ ],
+ "tier": 3
+}

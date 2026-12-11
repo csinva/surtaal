@@ -1,0 +1,62 @@
+{
+ "slug": "deewani-mastani",
+ "title": "Deewani Mastani",
+ "lyric_lines": 51,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 10,
+  "within_200ms": 0.92,
+  "flagged": [
+   {
+    "line": 17,
+    "t": 113.92,
+    "err": 0.49,
+    "text": "Kehte hain, \"Yeh deewani, mastani ho gyi\""
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 4,
+  "median_ms": 300,
+  "within_100ms": 0.25
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 51.04,
+   "t1": 62.55
+  }
+ ],
+ "lyric_coverage": 0.92,
+ "notes": [],
+ "asr": {
+  "matched": 102,
+  "bias_ms": 160,
+  "median_ms": 40,
+  "within300": 0.82,
+  "lines_checked": 21,
+  "flagged": [
+   {
+    "line": 31,
+    "t": 231.16,
+    "off": 0.55,
+    "text": "(Kehte hain, \"Yeh deewani, mastani ho gyi\")"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 13,
+    "t": 87.05,
+    "off": 0.63,
+    "text": "Deewani, haan, deewani, deewani ho gyi"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "1 sung stretches without lyrics"
+ ]
+}
