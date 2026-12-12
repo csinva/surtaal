@@ -1,0 +1,159 @@
+{
+ "slug": "all-i-want-for-christmas-is-you",
+ "title": "All I Want for Christmas Is You",
+ "lyric_lines": 43,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 270,
+  "within_200ms": 0.15,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 7.83,
+    "err": 0.41,
+    "text": "I don't want a lot for Christmas"
+   },
+   {
+    "line": 2,
+    "t": 18.5,
+    "err": 0.23,
+    "text": "I don't care about the presents underneath the Christmas tree"
+   },
+   {
+    "line": 4,
+    "t": 29.78,
+    "err": 0.24,
+    "text": "More than you could ever know"
+   },
+   {
+    "line": 7,
+    "t": 39.47,
+    "err": -0.5,
+    "text": "All I want for Christmas is you"
+   },
+   {
+    "line": 10,
+    "t": 58.6,
+    "err": 0.56,
+    "text": "I don't want a lot for Christmas"
+   },
+   {
+    "line": 12,
+    "t": 71.01,
+    "err": 0.22,
+    "text": "I don't need to hang my stocking there upon the fireplace"
+   },
+   {
+    "line": 14,
+    "t": 83.97,
+    "err": 0.27,
+    "text": "I just want you for my own"
+   },
+   {
+    "line": 18,
+    "t": 99.82,
+    "err": 0.24,
+    "text": "You, baby"
+   },
+   {
+    "line": 20,
+    "t": 106.25,
+    "err": 0.28,
+    "text": "I won't even wish for snow (and I)"
+   },
+   {
+    "line": 22,
+    "t": 122.64,
+    "err": 0.56,
+    "text": "I won't even stay awake to hear those magic reindeer click"
+   },
+   {
+    "line": 28,
+    "t": 144.85,
+    "err": 0.5,
+    "text": "You, baby"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 355,
+  "within_100ms": 0.17
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 9.07,
+   "word": "don't"
+  },
+  {
+   "line": 5,
+   "t": 33.13,
+   "word": "Make"
+  },
+  {
+   "line": 7,
+   "t": 42.13,
+   "word": "for"
+  },
+  {
+   "line": 7,
+   "t": 50.17,
+   "word": "you"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.8,
+ "notes": [
+  {
+   "line": 43,
+   "t": 208.65,
+   "gap": 0.68,
+   "text": "All I want for Christmas is you, baby"
+  },
+  {
+   "line": 44,
+   "t": 215.05,
+   "gap": 0.81,
+   "text": "All I want for Christmas is you, baby"
+  },
+  {
+   "line": 46,
+   "t": 227.81,
+   "gap": 1.4,
+   "text": "All I want for Christmas (all I really want) is you, baby"
+  }
+ ],
+ "asr": {
+  "matched": 285,
+  "bias_ms": 310,
+  "median_ms": 150,
+  "within300": 0.66,
+  "lines_checked": 43,
+  "flagged": [
+   {
+    "line": 15,
+    "t": 87.07,
+    "off": 0.51,
+    "text": "More than you could ever know"
+   },
+   {
+    "line": 35,
+    "t": 172.49,
+    "off": -0.52,
+    "text": "Oh, I don't want a lot for Christmas"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "line starts off by 270 ms (median)",
+  "11/43 line starts off",
+  "2 lines disagree with the speech model",
+  "4 words shown over silence",
+  "3 lines where lyric and note start apart"
+ ],
+ "tier": 3
+}

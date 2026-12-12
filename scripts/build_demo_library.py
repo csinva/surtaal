@@ -77,6 +77,7 @@ SONGS = [
     dict(slug="this-is-me", title="This Is Me", artist="Demi Lovato", film="The Greatest Showman", group="English"),
     dict(slug="love-is-an-open-door", title="Love Is an Open Door", artist="Kristen Bell", film="Frozen", group="English"),
     dict(slug="brand-new-chanels", title="Brand New Chanels", artist="Slayyyter", group="English"),
+    dict(slug="all-i-want-for-christmas-is-you", title="All I Want for Christmas Is You", artist="Mariah Carey", group="English"),
     # Hindi classics
     dict(slug="tu-shayar-hai-main-teri-shayari", title="Tu Shayar Hai Main Teri Shayari", artist="Alka Yagnik", film="Saajan"),
     dict(slug="rahe-na-rahe-hum", title="Rahe Na Rahe Hum", artist="Lata Mangeshkar", film="Mamta"),

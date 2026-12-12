@@ -1298,6 +1298,28 @@ surtaalData("songs", [
   "tier": 2
  },
  {
+  "slug": "all-i-want-for-christmas-is-you",
+  "title": "All I Want for Christmas Is You",
+  "artist": "Mariah Carey",
+  "film": "",
+  "duration": 239.76,
+  "tonic": 7,
+  "tonic_name": "G",
+  "mode": "major",
+  "range": [
+   43,
+   85
+  ],
+  "has_cover": null,
+  "lyrics_source": "lrclib:38396891",
+  "processed_at": "2026-12-12 12:57",
+  "group": "English",
+  "n_lines": 47,
+  "n_notes": 602,
+  "has_album": 1797097893,
+  "tier": 3
+ },
+ {
   "slug": "are-you-gonna-be-my-girl",
   "title": "Are You Gonna Be My Girl",
   "artist": "Jet",
