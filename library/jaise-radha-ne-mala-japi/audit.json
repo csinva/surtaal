@@ -1,0 +1,87 @@
+{
+ "slug": "jaise-radha-ne-mala-japi",
+ "title": "Jaise Radha Ne Mala Japi",
+ "lyric_lines": 35,
+ "integrity": [],
+ "line_starts": {
+  "measured": 19,
+  "median_ms": 20,
+  "within_200ms": 0.79,
+  "flagged": [
+   {
+    "line": 5,
+    "t": 30.94,
+    "err": 0.36,
+    "text": "Mainne orhi chunriya tere naam ki"
+   },
+   {
+    "line": 22,
+    "t": 153.52,
+    "err": 0.41,
+    "text": "Sharm aayi kaise kahun baat shaam ki?"
+   },
+   {
+    "line": 25,
+    "t": 179.57,
+    "err": 0.63,
+    "text": "Pa liya tujhe, pa liya"
+   },
+   {
+    "line": 30,
+    "t": 208.18,
+    "err": 0.36,
+    "text": "Subah-shaam ki ye pyaas bade kaam ki"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 18,
+  "median_ms": 20,
+  "within_100ms": 0.61
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 7.31,
+   "word": "ne"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 175.31,
+   "t1": 181.99
+  }
+ ],
+ "lyric_coverage": 0.94,
+ "notes": [],
+ "asr": {
+  "matched": 142,
+  "bias_ms": 210,
+  "median_ms": 85,
+  "within300": 0.76,
+  "lines_checked": 31,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 19.2,
+    "off": -9.6,
+    "text": "Mainne orhi chunriya tere naam ki"
+   },
+   {
+    "line": 5,
+    "t": 30.94,
+    "off": -1.17,
+    "text": "Mainne orhi chunriya tere naam ki"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "4 line starts off",
+  "2 lines disagree with the speech model",
+  "1 words shown over silence",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

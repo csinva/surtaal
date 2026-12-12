@@ -1,0 +1,102 @@
+{
+ "slug": "i-think-im-paranoid",
+ "title": "I Think I'm Paranoid",
+ "lyric_lines": 45,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 240,
+  "within_200ms": 0.46,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 8.62,
+    "err": 0.37,
+    "text": "You can look but you can't touch"
+   },
+   {
+    "line": 15,
+    "t": 72.02,
+    "err": 0.38,
+    "text": "I fall down just to give you a thrill"
+   },
+   {
+    "line": 20,
+    "t": 92.02,
+    "err": 0.28,
+    "text": "Manipulated"
+   },
+   {
+    "line": 21,
+    "t": 96.5,
+    "err": 0.51,
+    "text": "I think I'm paranoid"
+   },
+   {
+    "line": 37,
+    "t": 164.32,
+    "err": 0.42,
+    "text": "Steal me, deal me, any way you heal me"
+   },
+   {
+    "line": 38,
+    "t": 172.9,
+    "err": 0.37,
+    "text": "Maim me, tame me, you can never change me"
+   },
+   {
+    "line": 41,
+    "t": 198.46,
+    "err": 0.24,
+    "text": "Bend me, break me"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 7,
+  "median_ms": 30,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 132.26,
+   "t1": 134.03
+  },
+  {
+   "t0": 142.12,
+   "t1": 144.63
+  }
+ ],
+ "lyric_coverage": 0.87,
+ "notes": [
+  {
+   "line": 2,
+   "t": 16.33,
+   "gap": 0.55,
+   "text": "Heaven knows what a girl can do"
+  },
+  {
+   "line": 6,
+   "t": 32.43,
+   "gap": 0.87,
+   "text": "I think I'm paranoid"
+  }
+ ],
+ "asr": {
+  "matched": 164,
+  "bias_ms": 290,
+  "median_ms": 170,
+  "within300": 0.71,
+  "lines_checked": 30,
+  "flagged": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "line starts off by 240 ms (median)",
+  "7/45 line starts off",
+  "2 lines where lyric and note start apart",
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

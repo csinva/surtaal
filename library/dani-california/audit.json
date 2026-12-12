@@ -1,0 +1,82 @@
+{
+ "slug": "dani-california",
+ "title": "Dani California",
+ "lyric_lines": 46,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 10,
+  "within_200ms": 0.8,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 16.55,
+    "err": 0.32,
+    "text": "Gettin' born in the state of Mississippi"
+   },
+   {
+    "line": 31,
+    "t": 142.27,
+    "err": 0.4,
+    "text": "Who knew what others died to prove?"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 320,
+  "within_100ms": 0.17
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.91,
+ "notes": [
+  {
+   "line": 6,
+   "t": 36.12,
+   "gap": 0.31,
+   "text": "Black bandana, sweet Louisiana"
+  },
+  {
+   "line": 19,
+   "t": 93.96,
+   "gap": -0.32,
+   "text": "Shoulda seen her coming when it got a little brighter"
+  },
+  {
+   "line": 29,
+   "t": 127.63,
+   "gap": 0.59,
+   "text": "She's my priestess, I'm your priest, yeah, yeah"
+  },
+  {
+   "line": 34,
+   "t": 156.85,
+   "gap": 0.3,
+   "text": "Push the fader, gifted animator"
+  }
+ ],
+ "asr": {
+  "matched": 250,
+  "bias_ms": 140,
+  "median_ms": 100,
+  "within300": 0.8,
+  "lines_checked": 46,
+  "flagged": [
+   {
+    "line": 11,
+    "t": 51.5,
+    "off": 0.51,
+    "text": "Just another way to survive"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "1 lines disagree with the speech model",
+  "4 lines where lyric and note start apart"
+ ],
+ "tier": 3
+}

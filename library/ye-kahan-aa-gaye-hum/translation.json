@@ -1,0 +1,377 @@
+{
+ "lines": {
+  "Main aur meri tanhaai, aksar ye baaten karte hain": "My loneliness and I often talk like this",
+  "Tum hoti to kaisa hota": "If you were here, how would it be",
+  "Tum ye kahti, tum vo kahti": "You would say this, you would say that",
+  "Tum us baat pe kitni hansti": "How much you would laugh at that",
+  "Tum hoti to aisa hota": "If you were here, it would be like this",
+  "Ye kahaan a gaye ham": "Where have we come to",
+  "Yoonhi saath-saath chalte": "Just walking along together",
+  "Teri baahon mein hai jaanam": "In your arms, my darling",
+  "Mere jism-o-jaan pighalte": "My body and soul melt",
+  "Yoonhi saath saath chalte": "Just walking along together",
+  "Ye raat hai ya tumhaari zulfen khuli hui hain": "Is this the night, or your tresses let loose",
+  "Hai chaandni ya tumhaari nazron se meri raate dhuli hui hain": "Is it moonlight, or are my nights washed by your gaze",
+  "Ye chaand hai ya tumhaara kangan": "Is this the moon, or your bracelet",
+  "Sitaare hain ya tumhaara aanchal": "Are these stars, or your veil",
+  "Hava ka jhonka hai ya tumhaare badan ki khushbu": "Is it a gust of wind, or the fragrance of your body",
+  "Ye pattiyon ki hai sarasraahat": "Is this the rustling of leaves",
+  "Ke tumne chupke se kuchh kaha hai": "Or have you quietly said something",
+  "Ye sochta hun main kabse gumsum": "I have been thinking this, silent, for so long",
+  "Ki jabki mujhko bhi ye khabar hai": "Even though I too know this",
+  "Ki tum naheen ho, kaheen naheen ho": "That you are not here, you are nowhere",
+  "Tum yaheen ho, yaheen kaheen ho": "You are here, somewhere right here",
+  "Tu badan hai, main hun chhaaya, tu na ho to main kahaan hun": "You are the body, I am the shadow; without you, where am I",
+  "Mujhe pyaar karne vaale, tu jahaan hai, main vahaan hun": "O you who love me, wherever you are, there I am",
+  "Hamen milna hi tha hamdam, isi raah pe nikalte": "We were bound to meet, my companion, setting out on this very path",
+  "Meri saans, saans mahke koi bheena-bheena chandan": "My every breath is fragrant like moist sandalwood",
+  "Tera pyaar chaandni hai, mera dil hai jaise aangan": "Your love is moonlight, my heart is like a courtyard",
+  "Hui aur bhi mulaayam meri shaam dhalat-dhalte": "My evening grew even softer as it faded",
+  "Majboor ye haalaat idhar bhi hai, udhar bhi": "These helpless circumstances are here too, and there too",
+  "Tanhaai ki ye raat idhar bhi hai, udhar bhi": "This night of loneliness is here too, and there too",
+  "Kahne ko bahut kuchh hai, magar kisse kahen ham": "There is so much to say, but whom can we tell",
+  "Kab tak yoonhi khaamosh rahen aur sahen ham": "How long shall we stay silent like this and endure",
+  "Dil kahta hai duniya ki har 1 rasm utha den": "The heart says, let us cast aside every single custom of the world",
+  "Deevaar jo ham dono mein hai, aaj gira den": "The wall that stands between us two, let us tear it down today",
+  "Kyon dil mein sulagte rahen, logon ko bata den": "Why keep smoldering inside, let us tell everyone",
+  "Haan hamko mohabbat hai, mohabbat hai, mohabbat": "Yes, we are in love, in love, in love",
+  "Ab dil mein yahi baat idhar bhi hai, udhar bhi": "Now this same feeling is in the heart, here and there too"
+ },
+ "words": {
+  "Main aur meri tanhaai, aksar ye baaten karte hain": [
+   "I",
+   "and",
+   "my",
+   "loneliness,",
+   "often",
+   "these",
+   "talks",
+   "have",
+   ""
+  ],
+  "Tum hoti to kaisa hota": [
+   "If you",
+   "were here,",
+   "then",
+   "how",
+   "would it be"
+  ],
+  "Tum ye kahti, tum vo kahti": [
+   "You'd",
+   "say this,",
+   "",
+   "you'd",
+   "say that",
+   ""
+  ],
+  "Tum us baat pe kitni hansti": [
+   "You'd laugh",
+   "at that",
+   "remark",
+   "",
+   "so",
+   "much"
+  ],
+  "Tum hoti to aisa hota": [
+   "If you",
+   "were here,",
+   "then",
+   "like this",
+   "it would be"
+  ],
+  "Ye kahaan a gaye ham": [
+   "Oh,",
+   "where have",
+   "we come",
+   "",
+   ""
+  ],
+  "Yoonhi saath-saath chalte": [
+   "Just",
+   "together",
+   "walking"
+  ],
+  "Teri baahon mein hai jaanam": [
+   "In your",
+   "arms",
+   "",
+   "",
+   "darling"
+  ],
+  "Mere jism-o-jaan pighalte": [
+   "My",
+   "body and soul",
+   "melt"
+  ],
+  "Yoonhi saath saath chalte": [
+   "Just",
+   "together",
+   "",
+   "walking"
+  ],
+  "Ye raat hai ya tumhaari zulfen khuli hui hain": [
+   "Is this",
+   "night",
+   "",
+   "or",
+   "your",
+   "tresses",
+   "let loose",
+   "",
+   ""
+  ],
+  "Hai chaandni ya tumhaari nazron se meri raate dhuli hui hain": [
+   "Is it",
+   "moonlight",
+   "or",
+   "by your",
+   "gaze",
+   "",
+   "my",
+   "nights",
+   "are washed",
+   "",
+   ""
+  ],
+  "Ye chaand hai ya tumhaara kangan": [
+   "Is this",
+   "the moon",
+   "",
+   "or",
+   "your",
+   "bracelet"
+  ],
+  "Sitaare hain ya tumhaara aanchal": [
+   "Are these stars",
+   "",
+   "or",
+   "your",
+   "veil"
+  ],
+  "Hava ka jhonka hai ya tumhaare badan ki khushbu": [
+   "Of wind",
+   "",
+   "a gust",
+   "is it",
+   "or",
+   "your",
+   "body's",
+   "",
+   "fragrance"
+  ],
+  "Ye pattiyon ki hai sarasraahat": [
+   "Is this",
+   "of leaves",
+   "",
+   "",
+   "the rustle"
+  ],
+  "Ke tumne chupke se kuchh kaha hai": [
+   "Or",
+   "you",
+   "quietly",
+   "",
+   "something",
+   "have said",
+   ""
+  ],
+  "Ye sochta hun main kabse gumsum": [
+   "This",
+   "I ponder",
+   "",
+   "",
+   "since long,",
+   "silent"
+  ],
+  "Ki jabki mujhko bhi ye khabar hai": [
+   "Even",
+   "though",
+   "I",
+   "too",
+   "this",
+   "know",
+   ""
+  ],
+  "Ki tum naheen ho, kaheen naheen ho": [
+   "That",
+   "you",
+   "are",
+   "not,",
+   "nowhere",
+   "",
+   "are you"
+  ],
+  "Tum yaheen ho, yaheen kaheen ho": [
+   "You",
+   "are here,",
+   "",
+   "right here",
+   "somewhere",
+   "you are"
+  ],
+  "Tu badan hai, main hun chhaaya, tu na ho to main kahaan hun": [
+   "You",
+   "are the body,",
+   "",
+   "I",
+   "am",
+   "the shadow,",
+   "if you",
+   "aren't",
+   "",
+   "then",
+   "",
+   "where",
+   "am I"
+  ],
+  "Mujhe pyaar karne vaale, tu jahaan hai, main vahaan hun": [
+   "My",
+   "loving",
+   "",
+   "one,",
+   "where",
+   "you",
+   "are,",
+   "I",
+   "am there",
+   ""
+  ],
+  "Hamen milna hi tha hamdam, isi raah pe nikalte": [
+   "We",
+   "had to meet",
+   "indeed,",
+   "",
+   "companion,",
+   "on this very",
+   "path",
+   "",
+   "setting out"
+  ],
+  "Meri saans, saans mahke koi bheena-bheena chandan": [
+   "My",
+   "breath,",
+   "breath",
+   "is fragrant",
+   "like some",
+   "moist",
+   "sandalwood"
+  ],
+  "Tera pyaar chaandni hai, mera dil hai jaise aangan": [
+   "Your",
+   "love is",
+   "moonlight",
+   "",
+   "my",
+   "heart",
+   "is",
+   "like",
+   "a courtyard"
+  ],
+  "Hui aur bhi mulaayam meri shaam dhalat-dhalte": [
+   "Became",
+   "even",
+   "more",
+   "soft",
+   "my",
+   "evening",
+   "as it faded"
+  ],
+  "Majboor ye haalaat idhar bhi hai, udhar bhi": [
+   "Helpless are",
+   "these",
+   "circumstances",
+   "here",
+   "too,",
+   "",
+   "there",
+   "too"
+  ],
+  "Tanhaai ki ye raat idhar bhi hai, udhar bhi": [
+   "Of loneliness",
+   "",
+   "this",
+   "night",
+   "is here",
+   "too,",
+   "",
+   "there",
+   "too"
+  ],
+  "Kahne ko bahut kuchh hai, magar kisse kahen ham": [
+   "To say",
+   "",
+   "so",
+   "much",
+   "there is,",
+   "but",
+   "to whom",
+   "shall",
+   "we say"
+  ],
+  "Kab tak yoonhi khaamosh rahen aur sahen ham": [
+   "How long",
+   "shall we",
+   "thus",
+   "silent",
+   "remain",
+   "and",
+   "endure",
+   ""
+  ],
+  "Dil kahta hai duniya ki har 1 rasm utha den": [
+   "The heart",
+   "says",
+   "",
+   "of the world",
+   "",
+   "every",
+   "single",
+   "custom",
+   "let's cast",
+   "aside"
+  ],
+  "Deevaar jo ham dono mein hai, aaj gira den": [
+   "The wall",
+   "that",
+   "between us",
+   "two",
+   "",
+   "stands,",
+   "today",
+   "let's tear",
+   "down"
+  ],
+  "Kyon dil mein sulagte rahen, logon ko bata den": [
+   "Why",
+   "in our hearts",
+   "",
+   "smolder",
+   "on,",
+   "the people",
+   "",
+   "let's",
+   "tell"
+  ],
+  "Haan hamko mohabbat hai, mohabbat hai, mohabbat": [
+   "Yes,",
+   "we",
+   "are in love,",
+   "",
+   "in love",
+   "we are,",
+   "love"
+  ],
+  "Ab dil mein yahi baat idhar bhi hai, udhar bhi": [
+   "Now",
+   "in the heart",
+   "",
+   "this same",
+   "thing",
+   "is here",
+   "too,",
+   "",
+   "there",
+   "too"
+  ]
+ }
+}

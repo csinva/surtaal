@@ -1,0 +1,78 @@
+{
+ "slug": "khaike-paan-banaraswala",
+ "title": "Khaike Paan Banaraswala",
+ "lyric_lines": 45,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 25,
+  "within_200ms": 0.8,
+  "flagged": [
+   {
+    "line": 5,
+    "t": 41.76,
+    "err": 0.3,
+    "text": "O khaike paan banaaras vaala"
+   },
+   {
+    "line": 32,
+    "t": 188.87,
+    "err": 0.48,
+    "text": "Arre kaisi gori gori, vo teekhi teekhi chhori"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 290,
+  "within_100ms": 0.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 0.2,
+   "t1": 4.35
+  },
+  {
+   "t0": 157.87,
+   "t1": 160.03
+  }
+ ],
+ "lyric_coverage": 0.84,
+ "notes": [],
+ "asr": {
+  "matched": 131,
+  "bias_ms": 260,
+  "median_ms": 180,
+  "within300": 0.58,
+  "lines_checked": 30,
+  "flagged": [
+   {
+    "line": 16,
+    "t": 103.29,
+    "off": 0.52,
+    "text": "Kaise chakkar mein pad gaya, haay haay haay"
+   },
+   {
+    "line": 30,
+    "t": 182.02,
+    "off": -7.1,
+    "text": "Kaisi gori gori, vo teekhi teekhi chhori"
+   },
+   {
+    "line": 40,
+    "t": 218.2,
+    "off": 6.72,
+    "text": "Khuli jaae band akal ka taala"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "3 lines disagree with the speech model",
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

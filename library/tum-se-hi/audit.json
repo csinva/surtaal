@@ -1,0 +1,67 @@
+{
+ "slug": "tum-se-hi",
+ "title": "Tum Se Hi",
+ "lyric_lines": 42,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 20,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 45,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 0.64,
+   "t1": 36.96
+  },
+  {
+   "t0": 111.38,
+   "t1": 125.97
+  },
+  {
+   "t0": 181.77,
+   "t1": 183.42
+  },
+  {
+   "t0": 185.05,
+   "t1": 188.1
+  }
+ ],
+ "lyric_coverage": 0.66,
+ "notes": [],
+ "asr": {
+  "matched": 162,
+  "bias_ms": 230,
+  "median_ms": 150,
+  "within300": 0.76,
+  "lines_checked": 40,
+  "flagged": [
+   {
+    "line": 11,
+    "t": 89.36,
+    "off": 1.53,
+    "text": "Na khona hi hai"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 2,
+    "t": 44.0,
+    "off": 0.5,
+    "text": "Tera na hona jaane"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines disagree with the speech model",
+  "4 sung stretches without lyrics"
+ ],
+ "tier": 1
+}

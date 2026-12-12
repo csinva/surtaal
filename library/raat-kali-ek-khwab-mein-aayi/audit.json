@@ -1,0 +1,71 @@
+{
+ "slug": "raat-kali-ek-khwab-mein-aayi",
+ "title": "Raat Kali Ek Khwab Mein Aayi",
+ "lyric_lines": 24,
+ "integrity": [],
+ "line_starts": {
+  "measured": 13,
+  "median_ms": 10,
+  "within_200ms": 0.77,
+  "flagged": [
+   {
+    "line": 15,
+    "t": 184.33,
+    "err": 0.32,
+    "text": "Jab se ye mukhda dil mein khila hai, duniya meri gulzaar hui"
+   },
+   {
+    "line": 19,
+    "t": 240.96,
+    "err": 0.25,
+    "text": "Yun to haseenon ke, maahajbeenon ke hote hain roz nazaare"
+   },
+   {
+    "line": 21,
+    "t": 259.68,
+    "err": 0.52,
+    "text": "Baanhon mein le lun aisi tamanna ek naheen, kai baar hui"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 12,
+  "median_ms": 30,
+  "within_100ms": 0.83
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 0.2,
+   "t1": 4.79
+  },
+  {
+   "t0": 301.82,
+   "t1": 305.74
+  }
+ ],
+ "lyric_coverage": 0.92,
+ "notes": [
+  {
+   "line": 8,
+   "t": 93.14,
+   "gap": 0.27,
+   "text": "Ye kya hua mujhe? mujh ko khabar naheen, ho sake tumheen bata do"
+  }
+ ],
+ "asr": {
+  "matched": 233,
+  "bias_ms": 220,
+  "median_ms": 120,
+  "within300": 0.79,
+  "lines_checked": 24,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "3 line starts off",
+  "1 lines where lyric and note start apart",
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

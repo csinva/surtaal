@@ -1,0 +1,71 @@
+{
+ "slug": "rimjhim-gire-sawan",
+ "title": "Rimjhim Gire Sawan",
+ "lyric_lines": 31,
+ "integrity": [],
+ "line_starts": {
+  "measured": 3,
+  "median_ms": 170,
+  "within_200ms": 0.67,
+  "flagged": [
+   {
+    "line": 12,
+    "t": 114.32,
+    "err": 0.32,
+    "text": "Jab ghungharuon ki, bajti hain boondein"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [
+  {
+   "line": 31,
+   "t": 241.32,
+   "word": "sawan"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 0.2,
+   "t1": 4.88
+  }
+ ],
+ "lyric_coverage": 0.83,
+ "notes": [
+  {
+   "line": 25,
+   "t": 212.38,
+   "gap": 0.29,
+   "text": "Bheege aaj iss mausam mein"
+  }
+ ],
+ "asr": {
+  "matched": 82,
+  "bias_ms": 180,
+  "median_ms": 80,
+  "within300": 0.74,
+  "lines_checked": 25,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 39.61,
+    "off": 0.58,
+    "text": "Sulagh Sulagh jaye mann"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 line starts off",
+  "1 lines disagree with the speech model",
+  "1 words shown over silence",
+  "1 lines where lyric and note start apart",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

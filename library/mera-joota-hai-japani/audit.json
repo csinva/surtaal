@@ -1,0 +1,62 @@
+{
+ "slug": "mera-joota-hai-japani",
+ "title": "Mera Joota Hai Japani",
+ "lyric_lines": 50,
+ "integrity": [],
+ "line_starts": {
+  "measured": 7,
+  "median_ms": 20,
+  "within_200ms": 0.71,
+  "flagged": [
+   {
+    "line": 1,
+    "t": 34.3,
+    "err": -0.99,
+    "text": "Ye patalun englishtani"
+   },
+   {
+    "line": 23,
+    "t": 128.28,
+    "err": 0.35,
+    "text": "Upar neeche, neeche upar"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 4,
+  "median_ms": 10,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 5.06,
+   "t1": 8.06
+  }
+ ],
+ "lyric_coverage": 0.87,
+ "notes": [],
+ "asr": {
+  "matched": 167,
+  "bias_ms": 160,
+  "median_ms": 70,
+  "within300": 0.85,
+  "lines_checked": 42,
+  "flagged": [
+   {
+    "line": 16,
+    "t": 100.44,
+    "off": 0.5,
+    "text": "Phir bhi dil he hindustani"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "1 lines disagree with the speech model",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

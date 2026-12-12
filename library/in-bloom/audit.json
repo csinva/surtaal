@@ -1,0 +1,167 @@
+{
+ "slug": "in-bloom",
+ "title": "In Bloom",
+ "lyric_lines": 49,
+ "integrity": [],
+ "line_starts": {
+  "measured": 36,
+  "median_ms": 120,
+  "within_200ms": 0.56,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 25.31,
+    "err": 0.22,
+    "text": "Sell the kids for food"
+   },
+   {
+    "line": 6,
+    "t": 52.08,
+    "err": -0.8,
+    "text": "Who likes all our pretty songs"
+   },
+   {
+    "line": 7,
+    "t": 55.32,
+    "err": -0.62,
+    "text": "And he likes to sing along"
+   },
+   {
+    "line": 8,
+    "t": 58.43,
+    "err": -0.62,
+    "text": "And he likes to shoot his gun"
+   },
+   {
+    "line": 12,
+    "t": 70.4,
+    "err": -0.85,
+    "text": "Who likes all our pretty songs"
+   },
+   {
+    "line": 14,
+    "t": 76.4,
+    "err": -0.94,
+    "text": "And he likes to shoot his gun"
+   },
+   {
+    "line": 15,
+    "t": 79.77,
+    "err": -0.68,
+    "text": "But he knows not what it means"
+   },
+   {
+    "line": 24,
+    "t": 125.96,
+    "err": -0.85,
+    "text": "Who likes all our pretty songs"
+   },
+   {
+    "line": 25,
+    "t": 129.16,
+    "err": -0.71,
+    "text": "And he likes to sing along"
+   },
+   {
+    "line": 26,
+    "t": 132.06,
+    "err": -0.79,
+    "text": "And he likes to shoot his gun"
+   },
+   {
+    "line": 30,
+    "t": 144.31,
+    "err": -0.72,
+    "text": "Who likes all our pretty songs"
+   },
+   {
+    "line": 31,
+    "t": 147.44,
+    "err": -0.64,
+    "text": "And he likes to sing along"
+   },
+   {
+    "line": 32,
+    "t": 150.08,
+    "err": -0.94,
+    "text": "And he likes to shoot his gun"
+   },
+   {
+    "line": 38,
+    "t": 202.46,
+    "err": -0.74,
+    "text": "And he likes to sing along"
+   },
+   {
+    "line": 43,
+    "t": 217.55,
+    "err": -0.77,
+    "text": "Who likes all our pretty songs"
+   },
+   {
+    "line": 48,
+    "t": 233.63,
+    "err": 0.31,
+    "text": "Knows not what it means"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 28,
+  "median_ms": 320,
+  "within_100ms": 0.21
+ },
+ "silent_words": [
+  {
+   "line": 40,
+   "t": 208.97,
+   "word": "knows"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 242.49,
+   "t1": 244.25
+  }
+ ],
+ "lyric_coverage": 0.84,
+ "notes": [
+  {
+   "line": 14,
+   "t": 76.4,
+   "gap": 0.3,
+   "text": "And he likes to shoot his gun"
+  },
+  {
+   "line": 37,
+   "t": 199.1,
+   "gap": 0.3,
+   "text": "Who likes all our pretty songs"
+  }
+ ],
+ "asr": {
+  "matched": 226,
+  "bias_ms": 160,
+  "median_ms": 130,
+  "within300": 0.74,
+  "lines_checked": 42,
+  "flagged": [
+   {
+    "line": 8,
+    "t": 58.4,
+    "off": 0.55,
+    "text": "And he likes to shoot his gun"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "16/49 line starts off",
+  "1 lines disagree with the speech model",
+  "1 words shown over silence",
+  "2 lines where lyric and note start apart",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

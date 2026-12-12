@@ -1,0 +1,50 @@
+{
+ "slug": "meri-maa-ke-barabar-koi-nahi",
+ "title": "Meri Maa Ke Barabar Koi Nahi",
+ "lyric_lines": 53,
+ "integrity": [],
+ "line_starts": {
+  "measured": 4,
+  "median_ms": 10,
+  "within_200ms": 1.0,
+  "flagged": []
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.87,
+ "notes": [
+  {
+   "line": 39,
+   "t": 207.76,
+   "gap": 0.43,
+   "text": "Mamta se teri barh ke, maiya"
+  }
+ ],
+ "asr": {
+  "matched": 227,
+  "bias_ms": 160,
+  "median_ms": 60,
+  "within300": 0.88,
+  "lines_checked": 44,
+  "flagged": [
+   {
+    "line": 55,
+    "t": 260.56,
+    "off": -23.4,
+    "text": "Maan, meri maan"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "1 lines disagree with the speech model",
+  "1 lines where lyric and note start apart"
+ ],
+ "tier": 2
+}

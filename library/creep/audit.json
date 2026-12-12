@@ -1,0 +1,105 @@
+{
+ "slug": "creep",
+ "title": "Creep",
+ "lyric_lines": 37,
+ "integrity": [],
+ "line_starts": {
+  "measured": 35,
+  "median_ms": 10,
+  "within_200ms": 0.91,
+  "flagged": [
+   {
+    "line": 10,
+    "t": 70.81,
+    "err": -0.53,
+    "text": "What the hell am I doin' here?"
+   },
+   {
+    "line": 20,
+    "t": 124.13,
+    "err": 0.53,
+    "text": "But I'm a creep"
+   },
+   {
+    "line": 26,
+    "t": 157.11,
+    "err": 0.22,
+    "text": "She's running out"
+   },
+   {
+    "line": 29,
+    "t": 184.61,
+    "err": null,
+    "text": "Whatever makes you happy",
+    "why": "starts in silence"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 2,
+  "median_ms": 450,
+  "within_100ms": 0.0
+ },
+ "silent_words": [
+  {
+   "line": 10,
+   "t": 70.81,
+   "word": "What"
+  },
+  {
+   "line": 29,
+   "t": 184.61,
+   "word": "Whatever"
+  },
+  {
+   "line": 29,
+   "t": 186.01,
+   "word": "makes"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.91,
+ "notes": [
+  {
+   "line": 7,
+   "t": 55.92,
+   "gap": 0.37,
+   "text": "You're so fuckin' special"
+  },
+  {
+   "line": 10,
+   "t": 70.81,
+   "gap": -0.36,
+   "text": "What the hell am I doin' here?"
+  },
+  {
+   "line": 32,
+   "t": 196.63,
+   "gap": 0.31,
+   "text": "You're so fuckin' special"
+  }
+ ],
+ "asr": {
+  "matched": 150,
+  "bias_ms": 230,
+  "median_ms": 150,
+  "within300": 0.73,
+  "lines_checked": 33,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 36,
+    "t": 217.31,
+    "off": 0.51,
+    "text": "What the hell am I doin' here?"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "4 line starts off",
+  "3 words shown over silence",
+  "3 lines where lyric and note start apart"
+ ],
+ "tier": 2
+}

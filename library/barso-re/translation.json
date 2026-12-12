@@ -1,0 +1,266 @@
+{
+ "lines": {
+  "Na re, na re, na re, na re": "Na re, na re, na re, na re",
+  "Na-na-na re, na re, na re, na re": "Na-na-na re, na re, na re, na re",
+  "Na-na re, na-na re, na-na re, na-na re": "Na-na re, na-na re, na-na re, na-na re",
+  "Barso re, megha-megha, barso re, megha-megha": "Pour down, O clouds, pour down, O clouds",
+  "Barso re, megha, barso": "Pour down, O cloud, pour down",
+  "Meetha hai, kosa hai, baarish ka bosa hai": "It's sweet, it's warm, a kiss from the rain",
+  "Kosa hai, kosa hai, baarish ka bosa hai": "It's warm, it's warm, a kiss from the rain",
+  "Jal, jal, jal, jal, jal": "Water, water, water, water, water",
+  "Jal-thal, jal-thal": "Water and land, water and land",
+  "Chal, chal, chal, chal, chal, chal": "Flow, flow, flow, flow, flow, flow",
+  "Chal, chal, bahta chal": "Flow on, keep flowing",
+  "Hey, barso re": "Hey, pour down",
+  "Barso re, megha, barso re, megha-megha": "Pour down, O cloud, pour down, O clouds",
+  "Va vaaya ne vaadad umatya": "The wind has stirred, the clouds have gathered",
+  "Gokudma tahukya mor manva": "In Gokul the peacock of my heart calls out",
+  "Geeli, geeli, geeli, haan": "Wet, wet, wet, yes",
+  "Haan-haan-haan-haan, haan-haan-haan-haan": "Haan-haan-haan-haan, haan-haan-haan-haan",
+  "Geeli-geeli maati": "Wet, wet earth",
+  "Geeli maati ke chal gharaunde banayenge re": "Come, let's build little houses from wet earth",
+  "Hari-bhari ambi, ambi ki daali": "Lush green mango tree, the mango's branch",
+  "Mil ke jhoole jhulayenge re, ho": "Together we'll swing on its swings",
+  "Dhan, baiju, gajni, hal jote sab ne": "Paddy, millet, all have ploughed their fields",
+  "Bailon ki ghanti baji aur taal lage bharne": "The oxen's bells rang and the rhythm began",
+  "Re tair ke chali, main toh paar chali": "I set off swimming, I'm crossing over",
+  "Paar wale par le kinaar chali, re megha": "Taking the far shore with me, O cloud",
+  "Kaali-kaali raatein": "Dark, dark nights",
+  "Kaali raaton mein yeh badarwa baras jaayega": "In the dark nights this cloud will pour",
+  "Gali-gali mujhko megha dhoondega": "The cloud will search for me lane by lane",
+  "Aur garaj ke palat jaayega": "And thunder, then turn back",
+  "Ghar, aangan, angna aur paani ka jharna": "Home, courtyard, and the waterfall",
+  "Bhool na jaana mujhe, sab poochenge warna": "Don't forget me, or everyone will ask",
+  "Re beh ke chali, main toh beh ke chali": "I flowed away, I'm flowing on",
+  "Re kehti chali, main toh keh ke chali, re megha": "I go on saying, I said it as I went, O cloud",
+  "Na-na re (na-na re), na-na re (na-na re)": "Na-na re (na-na re), na-na re (na-na re)",
+  "Na-na re, na-re, na-re, na-re": "Na-na re, na-re, na-re, na-re"
+ },
+ "words": {
+  "Barso re, megha-megha, barso re, megha-megha": [
+   "Pour down",
+   "O",
+   "clouds,",
+   "pour down",
+   "O",
+   "clouds"
+  ],
+  "Barso re, megha, barso": [
+   "Pour down",
+   "O",
+   "cloud,",
+   "pour down"
+  ],
+  "Meetha hai, kosa hai, baarish ka bosa hai": [
+   "Sweet",
+   "it is,",
+   "warm",
+   "it is,",
+   "the rain's",
+   "",
+   "kiss",
+   "it is"
+  ],
+  "Kosa hai, kosa hai, baarish ka bosa hai": [
+   "Warm",
+   "it is,",
+   "warm",
+   "it is,",
+   "the rain's",
+   "",
+   "kiss",
+   "it is"
+  ],
+  "Jal, jal, jal, jal, jal": [
+   "Water,",
+   "water,",
+   "water,",
+   "water,",
+   "water"
+  ],
+  "Jal-thal, jal-thal": [
+   "Water and land,",
+   "water and land"
+  ],
+  "Chal, chal, chal, chal, chal, chal": [
+   "Flow,",
+   "flow,",
+   "flow,",
+   "flow,",
+   "flow,",
+   "flow"
+  ],
+  "Chal, chal, bahta chal": [
+   "Flow,",
+   "flow,",
+   "flowing",
+   "on"
+  ],
+  "Hey, barso re": [
+   "Hey,",
+   "pour",
+   "down"
+  ],
+  "Barso re, megha, barso re, megha-megha": [
+   "Pour down",
+   "O",
+   "cloud,",
+   "pour down",
+   "O",
+   "clouds"
+  ],
+  "Va vaaya ne vaadad umatya": [
+   "Oh",
+   "the wind",
+   "and",
+   "clouds",
+   "gathered"
+  ],
+  "Gokudma tahukya mor manva": [
+   "In Gokul",
+   "called out",
+   "the peacock",
+   "of my heart"
+  ],
+  "Geeli, geeli, geeli, haan": [
+   "Wet,",
+   "wet,",
+   "wet,",
+   "yes"
+  ],
+  "Geeli-geeli maati": [
+   "Wet, wet",
+   "earth"
+  ],
+  "Geeli maati ke chal gharaunde banayenge re": [
+   "Of wet",
+   "earth",
+   "",
+   "come,",
+   "little houses",
+   "we'll build",
+   "oh"
+  ],
+  "Hari-bhari ambi, ambi ki daali": [
+   "Lush green",
+   "mango,",
+   "the mango's",
+   "",
+   "branch"
+  ],
+  "Mil ke jhoole jhulayenge re, ho": [
+   "Together",
+   "",
+   "on swings",
+   "we'll swing",
+   "oh,",
+   "ho"
+  ],
+  "Dhan, baiju, gajni, hal jote sab ne": [
+   "Paddy,",
+   "millet,",
+   "sorghum,",
+   "ploughs",
+   "were yoked",
+   "by all",
+   ""
+  ],
+  "Bailon ki ghanti baji aur taal lage bharne": [
+   "The oxen's",
+   "",
+   "bells",
+   "rang",
+   "and",
+   "rhythm",
+   "began",
+   "to fill"
+  ],
+  "Re tair ke chali, main toh paar chali": [
+   "Oh",
+   "swimming",
+   "",
+   "I set off,",
+   "I'm",
+   "",
+   "crossing",
+   "over"
+  ],
+  "Paar wale par le kinaar chali, re megha": [
+   "To the far",
+   "side",
+   "",
+   "taking",
+   "the shore",
+   "I go,",
+   "O",
+   "cloud"
+  ],
+  "Kaali-kaali raatein": [
+   "Dark, dark",
+   "nights"
+  ],
+  "Kaali raaton mein yeh badarwa baras jaayega": [
+   "In dark",
+   "nights",
+   "",
+   "this",
+   "cloud",
+   "will pour",
+   ""
+  ],
+  "Gali-gali mujhko megha dhoondega": [
+   "Lane by lane",
+   "for me",
+   "the cloud",
+   "will search"
+  ],
+  "Aur garaj ke palat jaayega": [
+   "And",
+   "after thundering",
+   "",
+   "will turn",
+   "back"
+  ],
+  "Ghar, aangan, angna aur paani ka jharna": [
+   "Home,",
+   "courtyard,",
+   "yard",
+   "and",
+   "water",
+   "",
+   "falls"
+  ],
+  "Bhool na jaana mujhe, sab poochenge warna": [
+   "Don't forget",
+   "",
+   "",
+   "me,",
+   "all",
+   "will ask",
+   "otherwise"
+  ],
+  "Re beh ke chali, main toh beh ke chali": [
+   "Oh",
+   "drifting",
+   "",
+   "I went,",
+   "I",
+   "",
+   "drifted",
+   "",
+   "away"
+  ],
+  "Re kehti chali, main toh keh ke chali, re megha": [
+   "Oh",
+   "saying it",
+   "I went,",
+   "I",
+   "",
+   "said it",
+   "",
+   "as I went,",
+   "O",
+   "cloud"
+  ]
+ }
+}

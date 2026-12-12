@@ -1,0 +1,173 @@
+{
+ "slug": "im-so-sick",
+ "title": "I'm So Sick",
+ "lyric_lines": 41,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 375,
+  "within_200ms": 0.3,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 5.5,
+    "err": -0.53,
+    "text": "I will break into your thoughts"
+   },
+   {
+    "line": 4,
+    "t": 30.98,
+    "err": -0.42,
+    "text": "I'm so sick infected with where I live"
+   },
+   {
+    "line": 8,
+    "t": 46.51,
+    "err": 0.38,
+    "text": "I'm so sick"
+   },
+   {
+    "line": 9,
+    "t": 50.37,
+    "err": 0.27,
+    "text": "If you want more of this"
+   },
+   {
+    "line": 20,
+    "t": 90.73,
+    "err": 0.97,
+    "text": "I'm so sick"
+   },
+   {
+    "line": 28,
+    "t": 118.74,
+    "err": -0.37,
+    "text": "You sink into my clothes"
+   },
+   {
+    "line": 35,
+    "t": 146.36,
+    "err": 0.51,
+    "text": "I'm so sick"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 0,
+  "median_ms": 0,
+  "within_100ms": 1.0
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 5.5,
+   "word": "I"
+  },
+  {
+   "line": 4,
+   "t": 30.98,
+   "word": "I'm"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 25.67,
+   "t1": 27.77
+  }
+ ],
+ "lyric_coverage": 0.83,
+ "notes": [
+  {
+   "line": 0,
+   "t": 5.5,
+   "gap": 0.95,
+   "text": "I will break into your thoughts"
+  },
+  {
+   "line": 4,
+   "t": 30.98,
+   "gap": 0.5,
+   "text": "I'm so sick infected with where I live"
+  },
+  {
+   "line": 8,
+   "t": 46.51,
+   "gap": 1.12,
+   "text": "I'm so sick"
+  },
+  {
+   "line": 10,
+   "t": 55.76,
+   "gap": 0.47,
+   "text": "We can push out, sell out, die out"
+  },
+  {
+   "line": 12,
+   "t": 65.36,
+   "gap": 1.15,
+   "text": "And stay sleeping"
+  },
+  {
+   "line": 21,
+   "t": 93.88,
+   "gap": 0.57,
+   "text": "Hear it"
+  },
+  {
+   "line": 23,
+   "t": 98.7,
+   "gap": 1.07,
+   "text": "You're heeding to it now"
+  },
+  {
+   "line": 26,
+   "t": 111.16,
+   "gap": 1.25,
+   "text": "You tremble at this sound"
+  },
+  {
+   "line": 28,
+   "t": 118.74,
+   "gap": 0.62,
+   "text": "You sink into my clothes"
+  }
+ ],
+ "asr": {
+  "matched": 142,
+  "bias_ms": 320,
+  "median_ms": 155,
+  "within300": 0.64,
+  "lines_checked": 37,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 17.2,
+    "off": -1.99,
+    "text": "I will break"
+   },
+   {
+    "line": 5,
+    "t": 37.77,
+    "off": 0.59,
+    "text": "Let me live without this empty bliss"
+   },
+   {
+    "line": 34,
+    "t": 143.28,
+    "off": 0.59,
+    "text": "I'm so..."
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "line starts off by 375 ms (median)",
+  "7/41 line starts off",
+  "9 lines where lyric and note start apart",
+  "3 lines disagree with the speech model",
+  "2 words shown over silence",
+  "1 sung stretches without lyrics"
+ ],
+ "tier": 3
+}

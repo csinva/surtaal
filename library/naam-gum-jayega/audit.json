@@ -1,0 +1,78 @@
+{
+ "slug": "naam-gum-jayega",
+ "title": "Naam Gum Jayega",
+ "lyric_lines": 22,
+ "integrity": [],
+ "line_starts": {
+  "measured": 7,
+  "median_ms": 30,
+  "within_200ms": 0.71,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 3.42,
+    "err": 0.48,
+    "text": "Naam gum jaaega, chehra ye badal jaaega"
+   },
+   {
+    "line": 2,
+    "t": 32.28,
+    "err": -0.95,
+    "text": "Naam gum jaaega, chehra ye badal jaaega"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 225,
+  "within_100ms": 0.17
+ },
+ "silent_words": [
+  {
+   "line": 1,
+   "t": 28.38,
+   "word": "'gar"
+  },
+  {
+   "line": 3,
+   "t": 51.25,
+   "word": "'gar"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 51.81,
+   "t1": 61.92
+  },
+  {
+   "t0": 134.66,
+   "t1": 141.77
+  }
+ ],
+ "lyric_coverage": 0.91,
+ "notes": [],
+ "asr": {
+  "matched": 90,
+  "bias_ms": 200,
+  "median_ms": 90,
+  "within300": 0.7,
+  "lines_checked": 22,
+  "flagged": [
+   {
+    "line": 14,
+    "t": 185.76,
+    "off": -0.5,
+    "text": "Ho, naam gum jaaega, chehra ye badal jaaega"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "1 lines disagree with the speech model",
+  "2 words shown over silence",
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

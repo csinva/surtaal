@@ -1,0 +1,225 @@
+{
+ "lines": {
+  "Haan, hai koi to vazah": "Yes, there's some reason",
+  "Jo jeene ka maza yun aane laga": "Why living has become such a joy",
+  "Ye havaaon mein hai kya": "What is it in the air",
+  "Thoda sa jo nasha yun chhaane laga": "That a little intoxication is spreading",
+  "Poochho na poochho": "Ask me or don't",
+  "Mujhe kya hua hai teri raahon mein aakar (poochho na, poochho na)": "What's happened to me since coming your way (ask me, ask me)",
+  "Mujhe kya milega teri baanhon mein aakar": "What will I find coming into your arms",
+  "Ye ishq, haay, baithe-bithaae jannat dikhaae, haan": "This love, oh, shows heaven without even trying, yes",
+  "O, raama, ye ishq, haay, baithe-bithaae jannat dikhaae, haan": "Oh Rama, this love, oh, shows heaven without even trying, yes",
+  "Todi mainne saare hi bandhan zamaane tere": "I broke all the world's chains for you",
+  "Todoongi na main vaada": "I won't break my promise",
+  "Aadha hissa mere to dil ki kahaani ka tu": "You're half of the story of my heart",
+  "Piya, main baaqi aadha": "My love, I'm the other half",
+  "Dekho na dekho": "Look or don't",
+  "Mujhe kya hua hai teri yaadon mein kho kar": "What's happened to me, lost in your memories",
+  "Mujhe kya hua hai teri baaton mein ji kar": "What's happened to me, living in your words",
+  "Mere jaise laakhon mile honge tujhko, piya": "You must have met millions like me, my love",
+  "Mujhe to mila tu hi": "But I found only you",
+  "Tu hi mere honthon ki khilti hui si hansi": "You're the laughter blooming on my lips",
+  "Gila bhi, piya, tu hi": "And my complaint, my love, is you too",
+  "Mujhe kya hua hai tujhe sapnon mein laakar (dekho na, dekho na)": "What's happened to me, bringing you into my dreams (look, look)",
+  "Mujhe kya hua hai teri baaton mein aakar": "What's happened to me, falling for your words"
+ },
+ "words": {
+  "Haan, hai koi to vazah": [
+   "Yes,",
+   "there is",
+   "some",
+   "surely",
+   "reason"
+  ],
+  "Jo jeene ka maza yun aane laga": [
+   "Why",
+   "living's",
+   "",
+   "joy",
+   "so",
+   "has come",
+   ""
+  ],
+  "Ye havaaon mein hai kya": [
+   "This",
+   "in the air",
+   "",
+   "is",
+   "what?"
+  ],
+  "Thoda sa jo nasha yun chhaane laga": [
+   "A little",
+   "",
+   "that",
+   "intoxication",
+   "so",
+   "has spread",
+   ""
+  ],
+  "Poochho na poochho": [
+   "Ask",
+   "or don't",
+   "ask"
+  ],
+  "Mujhe kya hua hai teri raahon mein aakar (poochho na, poochho na)": [
+   "To me",
+   "what",
+   "has happened",
+   "",
+   "into your",
+   "paths",
+   "",
+   "coming?",
+   "(ask",
+   "me,",
+   "ask",
+   "me)"
+  ],
+  "Mujhe kya milega teri baanhon mein aakar": [
+   "For me",
+   "what",
+   "awaits",
+   "in your",
+   "arms",
+   "",
+   "once I come?"
+  ],
+  "Ye ishq, haay, baithe-bithaae jannat dikhaae, haan": [
+   "This",
+   "love,",
+   "oh,",
+   "effortlessly",
+   "heaven",
+   "shows,",
+   "yes"
+  ],
+  "O, raama, ye ishq, haay, baithe-bithaae jannat dikhaae, haan": [
+   "Oh,",
+   "Rama,",
+   "this",
+   "love,",
+   "oh,",
+   "effortlessly",
+   "heaven",
+   "shows,",
+   "yes"
+  ],
+  "Todi mainne saare hi bandhan zamaane tere": [
+   "Broke",
+   "I",
+   "all",
+   "",
+   "the bonds",
+   "of the world",
+   "for you"
+  ],
+  "Todoongi na main vaada": [
+   "Break",
+   "never",
+   "will I",
+   "my promise"
+  ],
+  "Aadha hissa mere to dil ki kahaani ka tu": [
+   "Half",
+   "the part",
+   "of my",
+   "",
+   "heart's",
+   "",
+   "story",
+   "",
+   "are you"
+  ],
+  "Piya, main baaqi aadha": [
+   "Love,",
+   "I'm",
+   "the remaining",
+   "half"
+  ],
+  "Dekho na dekho": [
+   "Look",
+   "or don't",
+   "look"
+  ],
+  "Mujhe kya hua hai teri yaadon mein kho kar": [
+   "To me",
+   "what",
+   "has happened,",
+   "",
+   "in your",
+   "memories",
+   "",
+   "lost",
+   ""
+  ],
+  "Mujhe kya hua hai teri baaton mein ji kar": [
+   "To me",
+   "what",
+   "has happened,",
+   "",
+   "in your",
+   "words",
+   "",
+   "living",
+   ""
+  ],
+  "Mere jaise laakhon mile honge tujhko, piya": [
+   "Like me",
+   "",
+   "millions",
+   "",
+   "you must have met,",
+   "",
+   "love"
+  ],
+  "Mujhe to mila tu hi": [
+   "But I",
+   "",
+   "found",
+   "you",
+   "alone"
+  ],
+  "Tu hi mere honthon ki khilti hui si hansi": [
+   "You",
+   "are",
+   "my",
+   "lips'",
+   "",
+   "blooming",
+   "",
+   "",
+   "laughter"
+  ],
+  "Gila bhi, piya, tu hi": [
+   "My complaint",
+   "too,",
+   "love,",
+   "is you",
+   "alone"
+  ],
+  "Mujhe kya hua hai tujhe sapnon mein laakar (dekho na, dekho na)": [
+   "To me",
+   "what",
+   "has happened,",
+   "",
+   "you",
+   "into dreams",
+   "",
+   "bringing",
+   "(look",
+   "now,",
+   "look",
+   "now)"
+  ],
+  "Mujhe kya hua hai teri baaton mein aakar": [
+   "To me",
+   "what",
+   "has happened,",
+   "",
+   "by your",
+   "words",
+   "",
+   "swayed"
+  ]
+ }
+}

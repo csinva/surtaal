@@ -1,0 +1,155 @@
+{
+ "slug": "you-belong-with-me",
+ "title": "You Belong With Me",
+ "lyric_lines": 60,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 40,
+  "within_200ms": 0.6,
+  "flagged": [
+   {
+    "line": 3,
+    "t": 22.78,
+    "err": 0.31,
+    "text": "I'm in the room, it's a typical Tuesday night"
+   },
+   {
+    "line": 16,
+    "t": 70.68,
+    "err": 0.29,
+    "text": "Walk in the streets with you in your worn-out jeans"
+   },
+   {
+    "line": 39,
+    "t": 158.04,
+    "err": 0.78,
+    "text": "Oh, I remember you driving to my house"
+   },
+   {
+    "line": 57,
+    "t": 210.78,
+    "err": 0.34,
+    "text": "Have you ever thought just maybe"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 5,
+  "median_ms": 310,
+  "within_100ms": 0.4
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.94,
+ "notes": [
+  {
+   "line": 1,
+   "t": 11.87,
+   "gap": 0.29,
+   "text": "She's going off about something that you said"
+  },
+  {
+   "line": 12,
+   "t": 54.42,
+   "gap": -0.3,
+   "text": "Who understands you"
+  },
+  {
+   "line": 13,
+   "t": 58.06,
+   "gap": 0.72,
+   "text": "So, why can't you see?"
+  },
+  {
+   "line": 23,
+   "t": 91.52,
+   "gap": -0.28,
+   "text": "Since she brought you down"
+  },
+  {
+   "line": 27,
+   "t": 102.52,
+   "gap": 1.03,
+   "text": "I wear sneakers"
+  },
+  {
+   "line": 47,
+   "t": 175.54,
+   "gap": 0.51,
+   "text": "Can't you see that I'm the one"
+  }
+ ],
+ "asr": {
+  "matched": 367,
+  "bias_ms": 140,
+  "median_ms": 80,
+  "within300": 0.83,
+  "lines_checked": 59,
+  "flagged": [
+   {
+    "line": 14,
+    "t": 62.73,
+    "off": 1.17,
+    "text": "You belong with me"
+   },
+   {
+    "line": 33,
+    "t": 121.34,
+    "off": 1.75,
+    "text": "So, why can't you see?"
+   },
+   {
+    "line": 36,
+    "t": 134.21,
+    "off": 2.34,
+    "text": "All this time how could you not know, baby?"
+   },
+   {
+    "line": 37,
+    "t": 139.57,
+    "off": 0.64,
+    "text": "You belong with me"
+   },
+   {
+    "line": 54,
+    "t": 200.49,
+    "off": 0.83,
+    "text": "You belong with me"
+   },
+   {
+    "line": 55,
+    "t": 203.41,
+    "off": 0.6,
+    "text": "You belong with me"
+   },
+   {
+    "line": 57,
+    "t": 210.78,
+    "off": 1.55,
+    "text": "Have you ever thought just maybe"
+   },
+   {
+    "line": 58,
+    "t": 215.26,
+    "off": 1.55,
+    "text": "You belong with me?"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 56,
+    "t": 207.72,
+    "off": 0.62,
+    "text": "You belong with me"
+   }
+  ]
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "8/60 lines disagree with the speech model",
+  "4 line starts off",
+  "6 lines where lyric and note start apart"
+ ],
+ "tier": 3
+}

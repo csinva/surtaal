@@ -1,0 +1,81 @@
+# Publishes the site to GitHub Pages.
+# The site is close to 1 GB (the songs' audio), and GitHub's own deploy step gives up and cancels
+# after 10 minutes, which a busy day can exceed. This does the same deployment through the Pages
+# API but waits up to an hour for it, and never cancels it.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: read
+
+# one deploy at a time; a newer push waits for the current one instead of cancelling it
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/configure-pages@v6
+
+      - id: upload
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+      - id: deploy
+        name: Deploy (retries a sync that stalls)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          set -uo pipefail
+          api="repos/$GITHUB_REPOSITORY/pages/deployments"
+          # GitHub's Pages servers stop syncing a deployment after about 10 minutes (it then sits with an
+          # empty status for good). Syncs usually take 3 to 6 minutes, so a stalled one is cancelled and
+          # tried again, up to 4 times.
+          for attempt in 1 2 3 4; do
+            echo "== attempt $attempt"
+            oidc=$(curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -r .value)
+            # Pages takes one deployment at a time: if another is still going, wait for it (up to 40 minutes)
+            dep=""
+            for i in $(seq 1 80); do
+              if dep=$(gh api -X POST "$api" -F artifact_id="$ARTIFACT_ID" -f pages_build_version="$GITHUB_SHA" -f oidc_token="$oidc" 2>err.txt); then break; fi
+              cat err.txt; dep=""
+              grep -q "in progress deployment" err.txt || exit 1
+              echo "Another deployment is still running; trying again in 30 s"; sleep 30
+            done
+            [ -n "$dep" ] || { echo "::error::Could not start a deployment"; exit 1; }
+            id=$(jq -r '.id // empty' <<<"$dep"); [ -n "$id" ] || id="$GITHUB_SHA"
+            echo "page_url=$(jq -r '.page_url // empty' <<<"$dep")" >> "$GITHUB_OUTPUT"
+            end=$(( $(date +%s) + 720 ))
+            st=""
+            while [ "$(date +%s)" -lt "$end" ]; do
+              sleep 20
+              st=$(gh api "$api/$id" --jq .status 2>/dev/null || echo unknown_status)
+              echo "$(date -u +%H:%M:%S) status: ${st:-(none)}"
+              case "$st" in
+                succeed) echo "Deployed."; exit 0 ;;
+                deployment_failed|deployment_content_failed|deployment_cancelled|deployment_lost) break ;;
+              esac
+            done
+            echo "Attempt $attempt did not finish (last status: ${st:-none}); cancelling it"
+            gh api -X POST "$api/$id/cancel" >/dev/null 2>&1 || true
+            sleep 30
+          done
+          echo "::error::Pages did not finish syncing after 4 attempts"
+          exit 1

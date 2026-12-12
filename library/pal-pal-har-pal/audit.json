@@ -1,0 +1,93 @@
+{
+ "slug": "pal-pal-har-pal",
+ "title": "Pal Pal Har Pal",
+ "lyric_lines": 51,
+ "integrity": [],
+ "line_starts": {
+  "measured": 12,
+  "median_ms": 10,
+  "within_200ms": 0.83,
+  "flagged": [
+   {
+    "line": 10,
+    "t": 63.06,
+    "err": 0.6,
+    "text": "Ha ha ha ha ha ha la la la la la la"
+   },
+   {
+    "line": 26,
+    "t": 131.56,
+    "err": -0.93,
+    "text": "Ha ha ha ha la la la la la la hamm hamm"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 20,
+  "within_100ms": 0.83
+ },
+ "silent_words": [
+  {
+   "line": 30,
+   "t": 167.84,
+   "word": "kate"
+  },
+  {
+   "line": 30,
+   "t": 168.0,
+   "word": "na"
+  },
+  {
+   "line": 30,
+   "t": 168.06,
+   "word": "kabhi"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.93,
+ "notes": [
+  {
+   "line": 6,
+   "t": 46.05,
+   "gap": 0.28,
+   "text": "Kaise katega pal, har pal, har pal"
+  },
+  {
+   "line": 10,
+   "t": 63.06,
+   "gap": 0.42,
+   "text": "Ha ha ha ha ha ha la la la la la la"
+  }
+ ],
+ "asr": {
+  "matched": 137,
+  "bias_ms": 200,
+  "median_ms": 60,
+  "within300": 0.8,
+  "lines_checked": 26,
+  "flagged": [
+   {
+    "line": 2,
+    "t": 31.65,
+    "off": -24.64,
+    "text": "Pal pal pal pal, har pal, har pal"
+   },
+   {
+    "line": 3,
+    "t": 35.47,
+    "off": -22.24,
+    "text": "Kaise katega pal, har pal, har pal"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "2 lines disagree with the speech model",
+  "3 words shown over silence",
+  "2 lines where lyric and note start apart"
+ ],
+ "tier": 2
+}

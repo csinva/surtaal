@@ -1,0 +1,141 @@
+{
+ "slug": "this-is-me",
+ "title": "This Is Me",
+ "lyric_lines": 47,
+ "integrity": [],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 185,
+  "within_200ms": 0.5,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 5.08,
+    "err": -0.37,
+    "text": "I've always been the kind of girl"
+   },
+   {
+    "line": 9,
+    "t": 31.68,
+    "err": 0.58,
+    "text": "This is real, this is me"
+   },
+   {
+    "line": 15,
+    "t": 52.82,
+    "err": 0.49,
+    "text": "This is me"
+   },
+   {
+    "line": 18,
+    "t": 63.85,
+    "err": 0.35,
+    "text": "To dream about a life"
+   },
+   {
+    "line": 24,
+    "t": 81.86,
+    "err": 0.27,
+    "text": "This is real, this is me"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 1,
+  "median_ms": 30,
+  "within_100ms": 1.0
+ },
+ "silent_words": [
+  {
+   "line": 0,
+   "t": 5.08,
+   "word": "I've"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.79,
+ "notes": [
+  {
+   "line": 0,
+   "t": 5.08,
+   "gap": 0.51,
+   "text": "I've always been the kind of girl"
+  },
+  {
+   "line": 3,
+   "t": 13.79,
+   "gap": 0.26,
+   "text": "What I've got to say"
+  },
+  {
+   "line": 4,
+   "t": 16.24,
+   "gap": 0.37,
+   "text": "But I have this dream"
+  },
+  {
+   "line": 17,
+   "t": 61.18,
+   "gap": 0.52,
+   "text": "To feel so in the dark?"
+  },
+  {
+   "line": 21,
+   "t": 71.68,
+   "gap": 0.5,
+   "text": "Like it's too far away"
+  },
+  {
+   "line": 22,
+   "t": 74.42,
+   "gap": 0.3,
+   "text": "I have to believe in myself"
+  },
+  {
+   "line": 30,
+   "t": 102.37,
+   "gap": 0.3,
+   "text": "This is me"
+  },
+  {
+   "line": 32,
+   "t": 107.85,
+   "gap": 0.45,
+   "text": "You're the voice I hear inside my head"
+  },
+  {
+   "line": 35,
+   "t": 119.09,
+   "gap": 0.41,
+   "text": "You're the missing piece I need"
+  },
+  {
+   "line": 46,
+   "t": 163.71,
+   "gap": 1.05,
+   "text": "There's no way to hold it in"
+  },
+  {
+   "line": 48,
+   "t": 171.09,
+   "gap": 0.81,
+   "text": "This is me"
+  }
+ ],
+ "asr": {
+  "matched": 232,
+  "bias_ms": 190,
+  "median_ms": 60,
+  "within300": 0.88,
+  "lines_checked": 41,
+  "flagged": []
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "line starts off by 185 ms (median)",
+  "11 lines where lyric and note start apart",
+  "5 line starts off",
+  "1 words shown over silence"
+ ],
+ "tier": 3
+}

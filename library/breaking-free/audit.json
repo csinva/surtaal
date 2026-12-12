@@ -1,0 +1,131 @@
+{
+ "slug": "breaking-free",
+ "title": "Breaking Free",
+ "lyric_lines": 67,
+ "integrity": [],
+ "line_starts": {
+  "measured": 22,
+  "median_ms": 25,
+  "within_200ms": 0.68,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 12.07,
+    "err": 0.21,
+    "text": "We're soarin', flyin'"
+   },
+   {
+    "line": 14,
+    "t": 66.45,
+    "err": -0.43,
+    "text": "If we're trying"
+   },
+   {
+    "line": 19,
+    "t": 79.58,
+    "err": 0.34,
+    "text": "Like a wave the ocean just can't control"
+   },
+   {
+    "line": 25,
+    "t": 96.06,
+    "err": -0.42,
+    "text": "So every one can see"
+   },
+   {
+    "line": 37,
+    "t": 125.02,
+    "err": -0.54,
+    "text": "To be all that we can be"
+   },
+   {
+    "line": 38,
+    "t": 129.43,
+    "err": 0.44,
+    "text": "Now's the time"
+   },
+   {
+    "line": 66,
+    "t": 195.38,
+    "err": 0.26,
+    "text": "In a way that's different than who we are"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 8,
+  "median_ms": 115,
+  "within_100ms": 0.38
+ },
+ "silent_words": [
+  {
+   "line": 25,
+   "t": 96.06,
+   "word": "So"
+  },
+  {
+   "line": 65,
+   "t": 194.56,
+   "word": "us"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 200.75,
+   "t1": 203.81
+  },
+  {
+   "t0": 208.28,
+   "t1": 210.5
+  }
+ ],
+ "lyric_coverage": 0.81,
+ "notes": [
+  {
+   "line": 14,
+   "t": 66.45,
+   "gap": 0.77,
+   "text": "If we're trying"
+  },
+  {
+   "line": 25,
+   "t": 96.06,
+   "gap": 0.67,
+   "text": "So every one can see"
+  },
+  {
+   "line": 39,
+   "t": 131.66,
+   "gap": 0.64,
+   "text": "So breaking free"
+  },
+  {
+   "line": 40,
+   "t": 134.19,
+   "gap": 0.37,
+   "text": "We're breaking free"
+  },
+  {
+   "line": 45,
+   "t": 140.54,
+   "gap": 0.29,
+   "text": "This is fate"
+  }
+ ],
+ "asr": {
+  "matched": 220,
+  "bias_ms": 150,
+  "median_ms": 90,
+  "within300": 0.78,
+  "lines_checked": 60,
+  "flagged": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "7 line starts off",
+  "2 words shown over silence",
+  "5 lines where lyric and note start apart",
+  "2 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

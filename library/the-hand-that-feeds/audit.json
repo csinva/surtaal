@@ -1,0 +1,153 @@
+{
+ "slug": "the-hand-that-feeds",
+ "title": "The Hand That Feeds",
+ "lyric_lines": 39,
+ "integrity": [
+  "line 24: a character that is not an English letter ('ï')"
+ ],
+ "line_starts": {
+  "measured": 10,
+  "median_ms": 215,
+  "within_200ms": 0.5,
+  "flagged": [
+   {
+    "line": 0,
+    "t": 13.92,
+    "err": 0.35,
+    "text": "You're keeping in step"
+   },
+   {
+    "line": 1,
+    "t": 16.3,
+    "err": 0.26,
+    "text": "In the line"
+   },
+   {
+    "line": 12,
+    "t": 58.67,
+    "err": 0.39,
+    "text": "What if this whole crusade's"
+   },
+   {
+    "line": 25,
+    "t": 115.74,
+    "err": 0.47,
+    "text": "I keep holding on to what I want to believe"
+   },
+   {
+    "line": 27,
+    "t": 150.27,
+    "err": 0.61,
+    "text": "Will you bite the hand that feeds you?"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 3,
+  "median_ms": 20,
+  "within_100ms": 0.67
+ },
+ "silent_words": [],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.84,
+ "notes": [
+  {
+   "line": 2,
+   "t": 18.15,
+   "gap": 0.48,
+   "text": "Got your chin held high and you feel just fine"
+  },
+  {
+   "line": 10,
+   "t": 46.32,
+   "gap": 0.4,
+   "text": "Are you brave enough to see?"
+  },
+  {
+   "line": 24,
+   "t": 113.26,
+   "gap": 0.41,
+   "text": "So naïve"
+  }
+ ],
+ "asr": {
+  "matched": 208,
+  "bias_ms": 140,
+  "median_ms": 160,
+  "within300": 0.6,
+  "lines_checked": 36,
+  "flagged": [
+   {
+    "line": 26,
+    "t": 123.09,
+    "off": 0.6,
+    "text": "But I keep holding on and on and on and on"
+   },
+   {
+    "line": 28,
+    "t": 153.85,
+    "off": -15.08,
+    "text": "Will you stay down on your knees?"
+   },
+   {
+    "line": 29,
+    "t": 157.83,
+    "off": -14.76,
+    "text": "Will you bite the hand that feeds you?"
+   },
+   {
+    "line": 31,
+    "t": 165.3,
+    "off": -14.83,
+    "text": "Will you bite the hand that feeds you?"
+   },
+   {
+    "line": 32,
+    "t": 169.03,
+    "off": -14.91,
+    "text": "Will you stay down on your knees?"
+   },
+   {
+    "line": 34,
+    "t": 176.57,
+    "off": -14.98,
+    "text": "Will you stay down on your knees?"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 30,
+    "t": 161.55,
+    "off": -14.78,
+    "text": "Will you stay down on your knees?"
+   },
+   {
+    "line": 33,
+    "t": 172.7,
+    "off": -14.82,
+    "text": "Will you bite the hand that feeds you?"
+   },
+   {
+    "line": 35,
+    "t": 180.22,
+    "off": -14.78,
+    "text": "Will you stay down on your knees?"
+   },
+   {
+    "line": 37,
+    "t": 195.27,
+    "off": -3.97,
+    "text": "Will you stay down on your knees?"
+   }
+  ]
+ },
+ "verdict": "FAIL",
+ "reasons": [
+  "1 data problems",
+  "line starts off by 215 ms (median)",
+  "6/39 lines disagree with the speech model",
+  "5 line starts off",
+  "3 lines where lyric and note start apart"
+ ],
+ "tier": 3
+}

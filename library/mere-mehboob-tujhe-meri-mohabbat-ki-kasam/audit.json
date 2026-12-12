@@ -1,0 +1,114 @@
+{
+ "slug": "mere-mehboob-tujhe-meri-mohabbat-ki-kasam",
+ "title": "Mere Mehboob Tujhe Meri Mohabbat Ki Kasam",
+ "lyric_lines": 44,
+ "integrity": [],
+ "line_starts": {
+  "measured": 11,
+  "median_ms": 10,
+  "within_200ms": 0.82,
+  "flagged": [
+   {
+    "line": 9,
+    "t": 94.6,
+    "err": -0.7,
+    "text": "Saaz-e-dil ko unheen geeton ka sahaara de-de"
+   },
+   {
+    "line": 26,
+    "t": 224.84,
+    "err": 0.45,
+    "text": "A, mujhe phir unheen haathon ka sahaara de-de"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 5,
+  "median_ms": 30,
+  "within_100ms": 0.6
+ },
+ "silent_words": [
+  {
+   "line": 9,
+   "t": 94.6,
+   "word": "Saaz-e-dil"
+  }
+ ],
+ "missing_lyrics": [],
+ "lyric_coverage": 0.92,
+ "notes": [
+  {
+   "line": 44,
+   "t": 395.34,
+   "gap": 0.48,
+   "text": "Ek yahi mera ilaaj-e-gham-e-tanhaai hai"
+  },
+  {
+   "line": 46,
+   "t": 413.79,
+   "gap": 0.4,
+   "text": "Ab to mil ja ki meri jaan pe ban aai hai"
+  }
+ ],
+ "asr": {
+  "matched": 258,
+  "bias_ms": 275,
+  "median_ms": 190,
+  "within300": 0.62,
+  "lines_checked": 39,
+  "flagged": [
+   {
+    "line": 8,
+    "t": 84.56,
+    "off": -69.61,
+    "text": "Main vo naghme teri aavaaz ko de aaya tha"
+   },
+   {
+    "line": 9,
+    "t": 94.6,
+    "off": -69.33,
+    "text": "Saaz-e-dil ko unheen geeton ka sahaara de-de"
+   },
+   {
+    "line": 10,
+    "t": 104.68,
+    "off": -69.07,
+    "text": "Mera khoya hua rangeen nazaara de-de"
+   },
+   {
+    "line": 11,
+    "t": 113.7,
+    "off": -69.59,
+    "text": "Mere mahboob, tujhe meri mohabbat ki qasam"
+   }
+  ],
+  "overruled": [
+   {
+    "line": 5,
+    "t": 57.25,
+    "off": -69.24,
+    "text": "Bhool sakti naheen aankhen vo suhaana manzar"
+   },
+   {
+    "line": 6,
+    "t": 67.61,
+    "off": -68.44,
+    "text": "Jab tera husn mere ishq se takraaya tha"
+   },
+   {
+    "line": 7,
+    "t": 76.44,
+    "off": -70.14,
+    "text": "Aur phir raah mein bikhre the hazaaron naghme"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "2 line starts off",
+  "4 lines disagree with the speech model",
+  "1 words shown over silence",
+  "2 lines where lyric and note start apart"
+ ],
+ "tier": 2
+}

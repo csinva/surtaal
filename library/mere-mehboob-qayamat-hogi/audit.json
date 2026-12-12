@@ -1,0 +1,81 @@
+{
+ "slug": "mere-mehboob-qayamat-hogi",
+ "title": "Mere Mehboob Qayamat Hogi",
+ "lyric_lines": 35,
+ "integrity": [],
+ "line_starts": {
+  "measured": 17,
+  "median_ms": 20,
+  "within_200ms": 0.82,
+  "flagged": [
+   {
+    "line": 1,
+    "t": 28.8,
+    "err": 0.44,
+    "text": "Aaj rusva teri galiyon mein mohabbat hogi"
+   },
+   {
+    "line": 17,
+    "t": 145.38,
+    "err": -0.26,
+    "text": "Tujhse suna na jaata, sanam"
+   },
+   {
+    "line": 26,
+    "t": 204.97,
+    "err": 0.42,
+    "text": "Aur rahe vo tujh se pare"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 6,
+  "median_ms": 340,
+  "within_100ms": 0.0
+ },
+ "silent_words": [],
+ "missing_lyrics": [
+  {
+   "t0": 11.32,
+   "t1": 17.3
+  },
+  {
+   "t0": 124.47,
+   "t1": 127.48
+  },
+  {
+   "t0": 182.44,
+   "t1": 189.94
+  }
+ ],
+ "lyric_coverage": 0.87,
+ "notes": [],
+ "asr": {
+  "matched": 164,
+  "bias_ms": 350,
+  "median_ms": 280,
+  "within300": 0.54,
+  "lines_checked": 34,
+  "flagged": [],
+  "overruled": [
+   {
+    "line": 5,
+    "t": 61.9,
+    "off": -0.58,
+    "text": "Mere sanam ke dar se agar"
+   },
+   {
+    "line": 22,
+    "t": 176.34,
+    "off": 0.52,
+    "text": "Mere mahboob"
+   }
+  ]
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "3 line starts off",
+  "3 sung stretches without lyrics"
+ ],
+ "tier": 2
+}

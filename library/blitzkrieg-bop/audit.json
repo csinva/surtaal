@@ -1,0 +1,110 @@
+{
+ "slug": "blitzkrieg-bop",
+ "title": "Blitzkrieg Bop",
+ "lyric_lines": 33,
+ "integrity": [],
+ "line_starts": {
+  "measured": 31,
+  "median_ms": 10,
+  "within_200ms": 0.87,
+  "flagged": [
+   {
+    "line": 4,
+    "t": 40.26,
+    "err": -0.87,
+    "text": "Blitzkrieg Bop"
+   },
+   {
+    "line": 9,
+    "t": 55.71,
+    "err": -0.31,
+    "text": "Hey ho, let's go"
+   },
+   {
+    "line": 13,
+    "t": 65.53,
+    "err": -0.5,
+    "text": "They're forming in a straight line"
+   },
+   {
+    "line": 28,
+    "t": 106.91,
+    "err": 0.7,
+    "text": "Blitzkrieg Bop"
+   }
+  ]
+ },
+ "word_entries": {
+  "measured": 15,
+  "median_ms": 30,
+  "within_100ms": 0.6
+ },
+ "silent_words": [
+  {
+   "line": 9,
+   "t": 55.71,
+   "word": "Hey"
+  },
+  {
+   "line": 28,
+   "t": 107.46,
+   "word": "Bop"
+  }
+ ],
+ "missing_lyrics": [
+  {
+   "t0": 24.51,
+   "t1": 26.63
+  },
+  {
+   "t0": 27.27,
+   "t1": 29.38
+  },
+  {
+   "t0": 122.13,
+   "t1": 124.25
+  },
+  {
+   "t0": 124.87,
+   "t1": 126.96
+  },
+  {
+   "t0": 127.59,
+   "t1": 129.59
+  }
+ ],
+ "lyric_coverage": 0.76,
+ "notes": [
+  {
+   "line": 21,
+   "t": 87.82,
+   "gap": 0.45,
+   "text": "Hey ho, let's go"
+  }
+ ],
+ "asr": {
+  "matched": 69,
+  "bias_ms": 110,
+  "median_ms": 70,
+  "within300": 0.8,
+  "lines_checked": 16,
+  "flagged": [
+   {
+    "line": 24,
+    "t": 96.02,
+    "off": 0.54,
+    "text": "They're all revved up and ready to go"
+   }
+  ],
+  "overruled": []
+ },
+ "verdict": "WARN",
+ "reasons": [
+  "4 line starts off",
+  "1 lines disagree with the speech model",
+  "2 words shown over silence",
+  "1 lines where lyric and note start apart",
+  "5 sung stretches without lyrics"
+ ],
+ "tier": 3
+}
